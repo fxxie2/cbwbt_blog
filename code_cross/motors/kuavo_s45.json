@@ -1,0 +1,264 @@
+{
+ "robot": "kuavo_s45",
+ "source_model": "GMR/assets/kuavo_s45/biped_s45_collision.xml",
+ "joints": [
+  {
+   "name": "leg_l1_joint",
+   "effort": 180.0,
+   "speed": 23.55,
+   "armature": 0.12,
+   "frictionloss": 0.05,
+   "actuator": "Motorevo (Ruiwo) PA100-20-18, KV60 high-speed winding, 18:1"
+  },
+  {
+   "name": "leg_l2_joint",
+   "effort": 100.0,
+   "speed": 41.3433333333333,
+   "armature": 0.0508,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA100-20-10, high-speed winding, 10:1"
+  },
+  {
+   "name": "leg_l3_joint",
+   "effort": 100.0,
+   "speed": 41.3433333333333,
+   "armature": 0.0508,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA100-20-10, high-speed winding, 10:1"
+  },
+  {
+   "name": "leg_l4_joint",
+   "effort": 180.0,
+   "speed": 23.55,
+   "armature": 0.12,
+   "frictionloss": 0.05,
+   "actuator": "Motorevo (Ruiwo) PA100-20-18, KV60 high-speed winding, 18:1"
+  },
+  {
+   "name": "leg_l5_joint",
+   "effort": 72.0,
+   "speed": 23.0266666666667,
+   "armature": 0.05,
+   "frictionloss": 0.05,
+   "actuator": "'CK' (Leju motor code; maker/datasheet not found) x2 via parallel ankle linkage",
+   "effort_source": "Corrected 2026-12-30 from 36: 36 N·m in the URDF/MJCF is the limit of one motor; the ankle pitch is driven by two motors through cranks and push-rods. Leju's training configs for the same ankle hardware (LejuLab-Train leju.py KuavoS46ArticulationCfg; S42 kuavo.py) use 72 N·m pitch / 36 N·m roll; the linkage geometry gives 74 N·m pitch at 27 N·m per motor (kuavo.json) and 99 at 36. Details: the notes above"
+  },
+  {
+   "name": "leg_l6_joint",
+   "effort": 36.0,
+   "speed": 23.0266666666667,
+   "armature": 0.05,
+   "frictionloss": 0.05,
+   "actuator": "'CK' (Leju motor code; maker/datasheet not found) x2 via parallel ankle linkage"
+  },
+  {
+   "name": "leg_r1_joint",
+   "effort": 180.0,
+   "speed": 23.55,
+   "armature": 0.12,
+   "frictionloss": 0.05,
+   "actuator": "Motorevo (Ruiwo) PA100-20-18, KV60 high-speed winding, 18:1"
+  },
+  {
+   "name": "leg_r2_joint",
+   "effort": 100.0,
+   "speed": 41.3433333333333,
+   "armature": 0.0508,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA100-20-10, high-speed winding, 10:1"
+  },
+  {
+   "name": "leg_r3_joint",
+   "effort": 100.0,
+   "speed": 41.3433333333333,
+   "armature": 0.0508,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA100-20-10, high-speed winding, 10:1"
+  },
+  {
+   "name": "leg_r4_joint",
+   "effort": 180.0,
+   "speed": 23.55,
+   "armature": 0.12,
+   "frictionloss": 0.05,
+   "actuator": "Motorevo (Ruiwo) PA100-20-18, KV60 high-speed winding, 18:1"
+  },
+  {
+   "name": "leg_r5_joint",
+   "effort": 72.0,
+   "speed": 23.0266666666667,
+   "armature": 0.05,
+   "frictionloss": 0.05,
+   "actuator": "'CK' (Leju motor code; maker/datasheet not found) x2 via parallel ankle linkage",
+   "effort_source": "Corrected 2026-12-30 from 36: 36 N·m in the URDF/MJCF is the limit of one motor; the ankle pitch is driven by two motors through cranks and push-rods. Leju's training configs for the same ankle hardware (LejuLab-Train leju.py KuavoS46ArticulationCfg; S42 kuavo.py) use 72 N·m pitch / 36 N·m roll; the linkage geometry gives 74 N·m pitch at 27 N·m per motor (kuavo.json) and 99 at 36. Details: the notes above"
+  },
+  {
+   "name": "leg_r6_joint",
+   "effort": 36.0,
+   "speed": 23.0266666666667,
+   "armature": 0.05,
+   "frictionloss": 0.05,
+   "actuator": "'CK' (Leju motor code; maker/datasheet not found) x2 via parallel ankle linkage"
+  },
+  {
+   "name": "zarm_l1_joint",
+   "effort": 100.0,
+   "speed": 41.3433333333333,
+   "armature": 0.05,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA100-20-10, high-speed winding, 10:1"
+  },
+  {
+   "name": "zarm_l2_joint",
+   "effort": 75.0,
+   "speed": 8.0,
+   "armature": 0.05,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA72-10-36, KV50, 36:1"
+  },
+  {
+   "name": "zarm_l3_joint",
+   "effort": 57.0,
+   "speed": 7.5,
+   "armature": 0.05,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA60-13-36, KV50, 36:1"
+  },
+  {
+   "name": "zarm_l4_joint",
+   "effort": 75.0,
+   "speed": 8.0,
+   "armature": 0.05,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA72-10-36, KV50, 36:1"
+  },
+  {
+   "name": "zarm_l5_joint",
+   "effort": 14.1,
+   "speed": 17.5,
+   "armature": 0.05,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA43-10-25, KV70 ('PREV' revision), 25:1"
+  },
+  {
+   "name": "zarm_l6_joint",
+   "effort": 14.1,
+   "speed": 17.5,
+   "armature": 0.05,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA43-10-25, KV70 ('PREV' revision), 25:1"
+  },
+  {
+   "name": "zarm_l7_joint",
+   "effort": 14.1,
+   "speed": 17.5,
+   "armature": 0.05,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA43-10-25, KV70 ('PREV' revision), 25:1"
+  },
+  {
+   "name": "zarm_r1_joint",
+   "effort": 100.0,
+   "speed": 41.3433333333333,
+   "armature": 0.05,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA100-20-10, high-speed winding, 10:1"
+  },
+  {
+   "name": "zarm_r2_joint",
+   "effort": 75.0,
+   "speed": 8.0,
+   "armature": 0.05,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA72-10-36, KV50, 36:1"
+  },
+  {
+   "name": "zarm_r3_joint",
+   "effort": 57.0,
+   "speed": 7.5,
+   "armature": 0.05,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA60-13-36, KV50, 36:1"
+  },
+  {
+   "name": "zarm_r4_joint",
+   "effort": 75.0,
+   "speed": 8.0,
+   "armature": 0.05,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA72-10-36, KV50, 36:1"
+  },
+  {
+   "name": "zarm_r5_joint",
+   "effort": 14.1,
+   "speed": 17.5,
+   "armature": 0.05,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA43-10-25, KV70 ('PREV' revision), 25:1"
+  },
+  {
+   "name": "zarm_r6_joint",
+   "effort": 14.1,
+   "speed": 17.5,
+   "armature": 0.05,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA43-10-25, KV70 ('PREV' revision), 25:1"
+  },
+  {
+   "name": "zarm_r7_joint",
+   "effort": 14.1,
+   "speed": 17.5,
+   "armature": 0.05,
+   "frictionloss": 0.02,
+   "actuator": "Motorevo (Ruiwo) PA43-10-25, KV70 ('PREV' revision), 25:1"
+  },
+  {
+   "name": "zhead_1_joint",
+   "effort": 1.5,
+   "speed": 5.23333333333333,
+   "armature": 0.05,
+   "frictionloss": 0.02,
+   "actuator": "unverified (kuavo.json lists ruiwoPA43_10_25_KV70_PREV; the 1.5 N.m limit does not match that motor)"
+  },
+  {
+   "name": "zhead_2_joint",
+   "effort": 12.0,
+   "speed": 5.23333333333333,
+   "armature": 0.05,
+   "frictionloss": 0.02,
+   "actuator": "unverified (kuavo.json lists ruiwoPA43_10_25_KV70_PREV)"
+  }
+ ],
+ "total_mass_kg_mjcf": 51.71459,
+ "vendor_mass_kg": 55.0,
+ "vendor_height_m": 1.66,
+ "sources": [
+  "GMR/assets/kuavo_s45/biped_s45_collision.xml: actuatorfrcrange (= motor ctrlrange) leg 180/100/100/180/36/36, arm 100/50/39/50/12/12/12, head 1.5/12 N.m; armature 0.12 (leg 1,4), 0.0508 (leg 2,3), 0.05 (leg 5,6, explicit) and 0.05 (arms, head: file-wide default); frictionloss 0.05/0.02/0.02/0.05/0.05/0.05 (legs), 0.02 default (arms, head); damping 2/0.5/0.5/2/1/1 (legs), 0.2 (arms, head); total mass 51.715 kg.",
+  "GMR/assets/kuavo_s45/biped_s45.urdf: same effort values as the MJCF; velocity leg 23.55/41.343/41.343/23.55/23.027/23.027, arm 41.343/19.154/18.84/18.84/21.666/21.666/21.666, head 5.2333 rad/s; mass 51.715 kg.",
+  "https://github.com/LejuRobotics/Leju-GMR (master) assets/kuavo_s45/biped_s45_collision.xml and biped_s45.urdf: byte-identical to the two local files (official origin of the source model); same URDF also at kuavo-ros-opensource src/kuavo_pico_gmr/assets/kuavo_s45/.",
+  "https://github.com/LejuRobotics/kuavo-ros-opensource (main) src/kuavo_assets/config/kuavo_v45/kuavo.json: MOTORS_TYPE per joint (leg: PA100_20_18_KV60, PA100_10, PA100_10, PA100_20_18_KV60, CK, CK; arm: PA100_10, ruiwoPA72_10_36_KV50, ruiwoPA60_13_36_KV50, ruiwoPA72_10_36_KV50, ruiwoPA43_10_25_KV70_PREV x3; head: ruiwoPA43_10_25_KV70_PREV x2); joint_peak_torque_limits leg 127/22.2/72/135/27/27, arm 66.67/75/57/75/14.1/14.1/14.1 (head entries 200 are placeholders); joint_torque_limits = 0.7 x those; joint_peak_velocity_limits leg 23/46/46/23/23/23, arm 46/8/7.5/8/7/7/7; joint_velocity_limits leg 10.46/10.46/20.93/11.62/10.46/10.46, arm 18.8/6/6.5/6/10/10/10; current-to-torque constants PA100_10 1.2, PA100_20_18_KV60 2.08, CK 2.1, PA72 ~5.0, PA60 ~5.0, PA43 ~4.3-4.9 N.m/A; ankle_solver_type 4gen_pro.",
+  "https://github.com/LejuRobotics/kuavo-ros-opensource (main) src/kuavo_assets/models/biped_s45/urdf/biped_s45.urdf and xml/biped_s45.xml: effort leg 180 (left) / 127 (right) /22.2/72/135/46/30, arm 66.67/75/57/75/14.1/14.1/14.1, head 1.5/12; velocity leg 10.46/10.46/20.93/11.62/10.46/10.46, arm 18.8/8.0/7.5/8.0/17.5/17.5/17.5, head 5.2333; URDF mass 58.016 kg; MJCF armature 0.05, damping 0.02, frictionloss 0.02 on every joint (MJCF leg_l1 = 127).",
+  "https://github.com/LejuRobotics/kuavo-ros-opensource (main) docs/1产品介绍/KUAVO_4PRO产品介绍.md (official product doc): height 1.66 m, weight 55 kg, 28 body DOF; long-arm joint table with RATED torque / RATED speed: hip roll 40 N.m/120 rpm, hip yaw 20/120, hip pitch 20/120, knee 40/120, ankle 12/77, shoulder pitch 20/120, shoulder roll 22/30, arm yaw 12/50, elbow 22/30, wrist 6/50, head pitch 6/50, head yaw 0.5/50; battery working voltage 60 V.",
+  "https://www.motorevo.cn/product/pa100-20-18.html (actuator maker): standard 60 N.m rated / 300 N.m peak (>3 s) / peak speed 106 rpm, Kt 3.3 N.m/A, 40 rpm/V, ratio 18, 1675 g; high-speed version 41 N.m @ 80 rpm rated, 180 N.m peak, 156 rpm peak speed; rotor inertia field empty.",
+  "https://www.motorevo.cn/product/pa100-20-10.html: standard 40 N.m rated / 170 N.m peak / 192 rpm, Kt 1.86, ratio 10, 1350 g; high-speed version 23 N.m @ 150 rpm rated, 100 N.m peak, 280 rpm peak speed; rotor inertia field empty.",
+  "https://www.motorevo.cn/product/pa72-10-36.html: 27 N.m @ 30 rpm rated, 82 N.m peak (>3 s), 64 rpm peak speed, peak current 17 A rms, Kt 5 N.m/A, 50 rpm/V, ratio 36, 630 g (high-speed version 18 N.m @ 70 rpm, 60 N.m peak, 133 rpm); rotor inertia field empty.",
+  "https://www.motorevo.cn/product/pa60-13-36.html: 16 N.m @ 50 rpm rated, 50 N.m peak, 67 rpm peak speed, peak current 20 A rms, Kt 2.29 N.m/A, 50 rpm/V, ratio 36, 610 g; rotor inertia field empty.",
+  "https://www.motorevo.cn/product/pa43-10-25.html: 6 N.m @ 100 rpm rated, 18 N.m peak, 140 rpm peak speed, peak current 3 A rms, Kt 4.71 N.m/A, ratio 25, 263 g; rotor inertia field empty. Electrical ratings on all Motorevo pages are at 48 V (motor range 12-72 V).",
+  "https://github.com/LejuRobotics/LejuLab-Train (master) source/leju_robot/leju_robot/assets/leju.py, KuavoS46ArticulationCfg (a DIFFERENT Kuavo variant, S46, used only as context): effort leg 180/100/100/180/72/36, arm 100/50/36/50/12/12/12; velocity leg 14/23/23/14/10/10, arm 23; armature leg 0.05/0.025/0.025/0.05/0.05/0.05, arm 0.025/0.02/0.02/0.02/0.01/0.01/0.01."
+ ],
+ "disagreements": [
+  "Hip roll / knee (leg 1,4, PA100-20-18 KV60): 180 N.m in source MJCF, local URDF and the Motorevo high-speed-version datasheet; Leju kuavo.json joint_peak_torque_limits 127 (hip roll) and 135 (knee), which the main-repo biped_s45.urdf repeats (but with leg_l1 = 180 and leg_r1 = 127, an internal inconsistency). Chosen 180 (MJCF = URDF = actuator datasheet); the lower values are the vendor's controller limits.",
+  "Hip yaw / hip pitch (leg 2,3, PA100-20-10 high-speed): 100 N.m in source MJCF, local URDF and the Motorevo datasheet; kuavo.json / main-repo URDF 22.2 (yaw) and 72 (pitch). Chosen 100.",
+  "Shoulder pitch (zarm 1, PA100-20-10): 100 N.m in MJCF, local URDF and datasheet; kuavo.json / main-repo URDF 66.67. Chosen 100.",
+  "Ankle (leg 5,6, 'CK' motors, parallel linkage): 36/36 N.m in source MJCF and local URDF; main-repo URDF/MJCF 46 (pitch) / 30 (roll) at joint level; kuavo.json 27 per motor; S46 RL config 72 / 36. No actuator datasheet found. Chosen 36/36 (source MJCF = local URDF), unverified.",
+  "Shoulder roll / elbow (zarm 2,4, PA72-10-36 KV50): 50 N.m in source MJCF and local URDF; 75 in kuavo.json and main-repo URDF/MJCF; 82 peak in the Motorevo datasheet (60 for its high-speed version). Chosen 75 (robot maker's joint peak limit for kuavo_v45, in two vendor files, within 9% of the actuator datasheet).",
+  "Arm yaw (zarm 3, PA60-13-36 KV50): 39 N.m in source MJCF and local URDF; 57 in kuavo.json and main-repo URDF/MJCF; 50 peak in the Motorevo datasheet (whose Kt 2.29 does not match Leju's ~5.0 N.m/A for this motor, so the catalogue variant may differ). Chosen 57.",
+  "Wrist (zarm 5,6,7, PA43-10-25 KV70 'PREV'): 12 N.m in source MJCF and local URDF; 14.1 in kuavo.json and main-repo URDF/MJCF (= datasheet Kt 4.71 x peak current 3 A); 18 headline peak in the Motorevo datasheet. Chosen 14.1.",
+  "Arm speeds: local URDF gives 19.154 (zarm 2), 18.84 (zarm 3,4), 21.666 (zarm 5-7) rad/s; kuavo.json joint_peak_velocity_limits and main-repo URDF give 8.0 / 7.5 / 8.0 for zarm 2/3/4; main-repo URDF gives 17.5 for zarm 5-7 while kuavo.json gives 7.0 (peak) / 10.0 (limit); Motorevo peak speed at 48 V is 6.70 (PA72), 7.02 (PA60), 14.66 (PA43) rad/s. Chosen 8.0 / 7.5 / 8.0 / 17.5 (main-repo URDF, consistent with the KV50/KV70 datasheets at a 55-60 V bus); the local URDF arm speeds would need a different (high-speed) winding.",
+  "Leg / shoulder-pitch speeds: local URDF 23.55 (PA100-20-18) and 41.343 (PA100-20-10) rad/s; kuavo.json peak velocity limits 23 and 46; Motorevo peak speed at 48 V 156 rpm = 16.34 and 280 rpm = 29.32 rad/s (the URDF values equal the datasheet scaled to about 67 V, the full-charge voltage of the 60 V pack); kuavo.json / main-repo URDF operating limits 10.46 / 10.46 / 20.93 / 11.62 (legs) and 18.8 (zarm 1). Chosen the local URDF values.",
+  "Head: effort 1.5 (yaw) / 12 (pitch) and 5.2333 rad/s (50 rpm) agree in source MJCF, local URDF and main-repo URDF; the product doc gives RATED 0.5 / 6 N.m at 50 rpm; kuavo.json head entries (200 N.m, 1800) are placeholders.",
+  "Armature: source MJCF 0.12 (leg 1,4), 0.0508 (leg 2,3), 0.05 (everything else, arms/head only via the file default); main-repo biped_s45.xml 0.05 on every joint; S46 RL config 0.05/0.025/0.025/0.05/0.05/0.05 (legs) and 0.025/0.02/0.02/0.02/0.01/0.01/0.01 (arms). Motorevo publishes no rotor inertia. Values listed are the source MJCF's and are unverified.",
+  "Mass: source MJCF and local URDF 51.715 kg; main-repo biped_s45.urdf 58.016 kg; vendor product doc 55 kg, height 1.66 m (Kuavo 4 Pro)."
+ ],
+ "notes": "Actuator identities come from Leju's kuavo.json for kuavo_v45 (ankle_solver_type 4gen_pro, i.e. Kuavo 4 Pro); matching to Motorevo catalogue variants uses the torque constants and KV in that file and is an inference for PA60-13-36 and the 'PREV' PA43. effort: MJCF/URDF value where the actuator datasheet confirms it (legs 1-4, zarm 1: Motorevo high-speed windings 180 and 100 N.m); source MJCF = local URDF for ankles and head (no datasheet); Leju's kuavo_v45 joint peak limits for zarm 2-7 where the source MJCF (50/39/50/12) is not confirmed by the datasheet. Leju's controller limits for the legs (127/22.2/72/135) are lower than the hardware peaks listed here. speed: legs, ankles and zarm 1 are local-URDF velocity limits, consistent with no-load speed at full battery voltage (about 67 V) rather than the 48 V datasheet figure; zarm 2-7 are main-repo URDF limits (no-load at roughly 55-60 V); head 5.2333 rad/s is the vendor RATED speed (50 rpm). No manufacturer torque-speed curve was obtained (Motorevo pages carry an unlabelled 'analysis' image that was not read), so 'stall' is omitted. armature: copied from the source MJCF. Leg values 0.12 / 0.0508 are explicit per joint but are not mutually consistent for the same PA100-20 motor at 18:1 and 10:1 (3.7e-4 vs 5.08e-4 kg.m2 rotor) and are not backed by any datasheet; the 0.05 on arms and head is only the MJCF's global default (also the uniform value in the vendor's other MJCF) and should be treated as a placeholder, not a measured reflected inertia. frictionloss: from the source MJCF (explicit on legs, 0.02 default on arms and head); the MJCF also sets joint damping 2/0.5/0.5/2/1/1 (legs) and 0.2 (arms, head), not part of this table. Ankle pitch/roll (leg 5,6) are driven by two 'CK' motors through a parallel linkage; the listed ankle values are the serial-joint numbers of the MJCF/URDF with no linkage ratio applied (unverified). The LejuLab-Train S46 config is a different robot variant and was used only as context. 2026-12-30 correction: ankle pitch effort 36 -> 72 N·m (two-motor linkage; vendor training configs 72/36; geometry 74-99). Ankle roll, speed and armature unchanged: evidence insufficient."
+}

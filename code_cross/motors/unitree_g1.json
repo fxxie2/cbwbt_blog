@@ -1,0 +1,289 @@
+{
+ "robot": "unitree_g1",
+ "source_model": "GMR/assets/unitree_g1/g1_mocap_29dof.xml",
+ "joints": [
+  {
+   "name": "left_hip_pitch_joint",
+   "effort": 88.0,
+   "speed": 35.52,
+   "armature": 0.01017752,
+   "frictionloss": 0.0,
+   "stall": 195.6493,
+   "actuator": "N7520-14.3"
+  },
+  {
+   "name": "left_hip_roll_joint",
+   "effort": 139.0,
+   "speed": 22.7,
+   "armature": 0.025101925,
+   "frictionloss": 0.0,
+   "stall": 307.2805,
+   "actuator": "N7520-22.5"
+  },
+  {
+   "name": "left_hip_yaw_joint",
+   "effort": 88.0,
+   "speed": 35.52,
+   "armature": 0.01017752,
+   "frictionloss": 0.0,
+   "stall": 195.6493,
+   "actuator": "N7520-14.3"
+  },
+  {
+   "name": "left_knee_joint",
+   "effort": 139.0,
+   "speed": 22.7,
+   "armature": 0.025101925,
+   "frictionloss": 0.0,
+   "stall": 307.2805,
+   "actuator": "N7520-22.5"
+  },
+  {
+   "name": "left_ankle_pitch_joint",
+   "effort": 50.0,
+   "speed": 37.0,
+   "armature": 0.00721945,
+   "frictionloss": 0.0,
+   "actuator": "2x N5020-16 via parallel linkage (joint-level limits; linkage geometry not published)"
+  },
+  {
+   "name": "left_ankle_roll_joint",
+   "effort": 50.0,
+   "speed": 37.0,
+   "armature": 0.00721945,
+   "frictionloss": 0.0,
+   "actuator": "2x N5020-16 via parallel linkage (joint-level limits; linkage geometry not published)"
+  },
+  {
+   "name": "right_hip_pitch_joint",
+   "effort": 88.0,
+   "speed": 35.52,
+   "armature": 0.01017752,
+   "frictionloss": 0.0,
+   "stall": 195.6493,
+   "actuator": "N7520-14.3"
+  },
+  {
+   "name": "right_hip_roll_joint",
+   "effort": 139.0,
+   "speed": 22.7,
+   "armature": 0.025101925,
+   "frictionloss": 0.0,
+   "stall": 307.2805,
+   "actuator": "N7520-22.5"
+  },
+  {
+   "name": "right_hip_yaw_joint",
+   "effort": 88.0,
+   "speed": 35.52,
+   "armature": 0.01017752,
+   "frictionloss": 0.0,
+   "stall": 195.6493,
+   "actuator": "N7520-14.3"
+  },
+  {
+   "name": "right_knee_joint",
+   "effort": 139.0,
+   "speed": 22.7,
+   "armature": 0.025101925,
+   "frictionloss": 0.0,
+   "stall": 307.2805,
+   "actuator": "N7520-22.5"
+  },
+  {
+   "name": "right_ankle_pitch_joint",
+   "effort": 50.0,
+   "speed": 37.0,
+   "armature": 0.00721945,
+   "frictionloss": 0.0,
+   "actuator": "2x N5020-16 via parallel linkage (joint-level limits; linkage geometry not published)"
+  },
+  {
+   "name": "right_ankle_roll_joint",
+   "effort": 50.0,
+   "speed": 37.0,
+   "armature": 0.00721945,
+   "frictionloss": 0.0,
+   "actuator": "2x N5020-16 via parallel linkage (joint-level limits; linkage geometry not published)"
+  },
+  {
+   "name": "waist_yaw_joint",
+   "effort": 88.0,
+   "speed": 35.52,
+   "armature": 0.01017752,
+   "frictionloss": 0.0,
+   "stall": 195.6493,
+   "actuator": "N7520-14.3"
+  },
+  {
+   "name": "waist_roll_joint",
+   "effort": 50.0,
+   "speed": 37.0,
+   "armature": 0.00721945,
+   "frictionloss": 0.0,
+   "actuator": "2x N5020-16 via parallel linkage (joint-level limits; linkage geometry not published)"
+  },
+  {
+   "name": "waist_pitch_joint",
+   "effort": 50.0,
+   "speed": 37.0,
+   "armature": 0.00721945,
+   "frictionloss": 0.0,
+   "actuator": "2x N5020-16 via parallel linkage (joint-level limits; linkage geometry not published)"
+  },
+  {
+   "name": "left_shoulder_pitch_joint",
+   "effort": 25.0,
+   "speed": 40.13,
+   "armature": 0.003609725,
+   "frictionloss": 0.0,
+   "stall": 107.3597,
+   "actuator": "N5020-16"
+  },
+  {
+   "name": "left_shoulder_roll_joint",
+   "effort": 25.0,
+   "speed": 40.13,
+   "armature": 0.003609725,
+   "frictionloss": 0.0,
+   "stall": 107.3597,
+   "actuator": "N5020-16"
+  },
+  {
+   "name": "left_shoulder_yaw_joint",
+   "effort": 25.0,
+   "speed": 40.13,
+   "armature": 0.003609725,
+   "frictionloss": 0.0,
+   "stall": 107.3597,
+   "actuator": "N5020-16"
+  },
+  {
+   "name": "left_elbow_joint",
+   "effort": 25.0,
+   "speed": 40.13,
+   "armature": 0.003609725,
+   "frictionloss": 0.0,
+   "stall": 107.3597,
+   "actuator": "N5020-16"
+  },
+  {
+   "name": "left_wrist_roll_joint",
+   "effort": 25.0,
+   "speed": 40.13,
+   "armature": 0.003609725,
+   "frictionloss": 0.0,
+   "stall": 107.3597,
+   "actuator": "N5020-16"
+  },
+  {
+   "name": "left_wrist_pitch_joint",
+   "effort": 5.0,
+   "speed": 24.76,
+   "armature": 0.00425,
+   "frictionloss": 0.0,
+   "stall": 12.5632,
+   "actuator": "W4010-25"
+  },
+  {
+   "name": "left_wrist_yaw_joint",
+   "effort": 5.0,
+   "speed": 24.76,
+   "armature": 0.00425,
+   "frictionloss": 0.0,
+   "stall": 12.5632,
+   "actuator": "W4010-25"
+  },
+  {
+   "name": "right_shoulder_pitch_joint",
+   "effort": 25.0,
+   "speed": 40.13,
+   "armature": 0.003609725,
+   "frictionloss": 0.0,
+   "stall": 107.3597,
+   "actuator": "N5020-16"
+  },
+  {
+   "name": "right_shoulder_roll_joint",
+   "effort": 25.0,
+   "speed": 40.13,
+   "armature": 0.003609725,
+   "frictionloss": 0.0,
+   "stall": 107.3597,
+   "actuator": "N5020-16"
+  },
+  {
+   "name": "right_shoulder_yaw_joint",
+   "effort": 25.0,
+   "speed": 40.13,
+   "armature": 0.003609725,
+   "frictionloss": 0.0,
+   "stall": 107.3597,
+   "actuator": "N5020-16"
+  },
+  {
+   "name": "right_elbow_joint",
+   "effort": 25.0,
+   "speed": 40.13,
+   "armature": 0.003609725,
+   "frictionloss": 0.0,
+   "stall": 107.3597,
+   "actuator": "N5020-16"
+  },
+  {
+   "name": "right_wrist_roll_joint",
+   "effort": 25.0,
+   "speed": 40.13,
+   "armature": 0.003609725,
+   "frictionloss": 0.0,
+   "stall": 107.3597,
+   "actuator": "N5020-16"
+  },
+  {
+   "name": "right_wrist_pitch_joint",
+   "effort": 5.0,
+   "speed": 24.76,
+   "armature": 0.00425,
+   "frictionloss": 0.0,
+   "stall": 12.5632,
+   "actuator": "W4010-25"
+  },
+  {
+   "name": "right_wrist_yaw_joint",
+   "effort": 5.0,
+   "speed": 24.76,
+   "armature": 0.00425,
+   "frictionloss": 0.0,
+   "stall": 12.5632,
+   "actuator": "W4010-25"
+  }
+ ],
+ "total_mass_kg_mjcf": 34.3771,
+ "vendor_mass_kg": 35.0,
+ "vendor_height_m": 1.32,
+ "sources": [
+  "GMR/assets/unitree_g1/g1_mocap_29dof.xml: joint names and order (29 hinges); actuatorfrcrange 88 (hip pitch, hip yaw, waist yaw), 139 (hip roll, knee), 50 (ankle pitch/roll, waist roll/pitch), 25 (shoulder pitch/roll/yaw, elbow, wrist roll), 5 (wrist pitch/yaw) N·m; motors have ctrlrange ±1 with gear 1 (normalised, not a torque limit); no armature, frictionloss or damping on any joint (all 0); total mass 34.3771 kg",
+  "GMR/assets/unitree_g1/g1_custom_collision_29dof.urdf: <limit effort velocity> = 88/32 (hip pitch, hip yaw, waist yaw), 139/20 (hip roll, knee), 50/37 (ankle pitch/roll, waist roll/pitch), 25/37 (shoulder x3, elbow, wrist roll), 5/22 (wrist pitch/yaw); effort equal to the MJCF for all 29 joints; link mass sum 33.3401 kg",
+  "https://github.com/unitreerobotics/unitree_rl_lab (main, commit 4960b84, 2025-11-19) source/unitree_rl_lab/unitree_rl_lab/assets/robots/unitree_actuators.py: Unitree's actuator models with a torque-speed curve (X1 = max speed at full torque, X2 = no-load speed test, Y1 = peak torque test with torque and speed in the same direction, Y2 = peak torque test in the opposite direction, Fs/Fd = static/dynamic friction, armature with rotor and gear-stage inertias): N7520-14.3 X1 22.63 X2 35.52 Y1 71 Y2 83.3 Fs 1.6 Fd 0.16 armature 0.01017752; N7520-22.5 X1 14.5 X2 22.7 Y1 111 Y2 131 Fs 2.4 Fd 0.24 armature 0.025101925; N5020-16 X1 30.86 X2 40.13 Y1 24.8 Y2 31.9 Fs 0.6 Fd 0.06 armature 0.003609725; W4010-25 X1 15.3 X2 24.76 Y1 4.8 Y2 8.6 Fs 0.6 Fd 0.06 armature 0.00425. Source of speed, stall and armature",
+  "https://github.com/unitreerobotics/unitree_rl_lab source/unitree_rl_lab/unitree_rl_lab/assets/robots/unitree.py: UNITREE_G1_29DOF_MIMIC_CFG (g1_29dof_rev_1_0) uses effort/velocity limits 88/32 (hip pitch, hip yaw, waist yaw), 139/20 (hip roll, knee), 50/37 (ankles, waist roll/pitch), 25/37 (shoulders, elbow, wrist roll), 5/22 (wrist pitch/yaw) and armature 0.01017752 / 0.025101925 / 0.003609725 / 0.00425, with 2 x 0.003609725 for ankles and waist roll/pitch; joint-to-motor assignment (N7520-14.3, N7520-22.5, N5020-16, W4010-25). UNITREE_G1_29DOF_CFG (velocity task) uses the same efforts except 25/37 for ankles and waist roll/pitch, and a blanket armature 0.01. Neither G1 config uses the torque-speed actuator class",
+  "https://github.com/unitreerobotics/unitree_ros (master, commit aba18f4, 2026-12-28) robots/g1_description/g1_29dof_rev_1_0.xml: actuatorfrcrange identical to the source MJCF (88/139/88/139/50/50 leg, 88/50/50 waist, 25 arm, 5 wrist pitch/yaw); no armature or frictionloss; inertial mass sum 33.3411 kg",
+  "https://github.com/unitreerobotics/unitree_ros robots/g1_description/g1_29dof_rev_1_0.urdf: effort/velocity as the local URDF except ankle pitch/roll and waist roll/pitch = 35/30 (changed from 50/37 in commit 5ae4fa5 'update joint limit', 2025-03-27, which touched 13 G1 URDFs; the mode_11/13/15/16 URDFs also have 35/30); link mass sum 33.3411 kg. README: g1_29dof_rev_1_0 is mode_machine 5, hip pitch gear 14.3, hip roll gear 22.5, 4010 wrist motors",
+  "https://github.com/unitreerobotics/unitree_rl_gym (main, commit 276801e, 2025-07-25) resources/robots/g1_description/g1_29dof_rev_1_0.urdf and .xml: same limits as the local files (ankle and waist roll/pitch 50/37)",
+  "https://github.com/unitreerobotics/unitree_mujoco (main, commit 1eb6642, 2026-09-07) unitree_robots/g1/g1_29dof.xml (older hardware revision, hip roll 88 N·m): motor ctrlrange = actuatorfrcrange 88/88/88/139/50/50, 88/50/50, 25, 5; joint defaults armature 0.01, damping 0.05, frictionloss 0.2 (0.1 on wrist pitch/yaw); inertial mass sum 35.1121 kg",
+  "mjlab/asset_zoo/robots/unitree_g1/g1_constants.py: rotor/gear-stage inertias and gear ratios (5020: 0.139e-4, 0.017e-4, 0.169e-4 kg·m², ratios 1+46/18 and 1+56/16; 7520-14: 0.489e-4, 0.098e-4, 0.533e-4, ratios 4.5 and 1+48/22; 7520-22: 0.489e-4, 0.109e-4, 0.738e-4, ratios 4.5 and 5; 4010: 0.068e-4, ratios 5 and 5); armature = J2 + J1*i2² + Jr*(i1*i2)² reproduces Unitree's four values exactly (recomputed); effort/velocity 25/37, 88/32, 139/20, 5/22; ankles and waist roll/pitch = 2 x 5020 ('nominal 1:1 gear ratio' assumption, linkage geometry unknown). The xmls/g1.xml there has no armature, frictionloss or force limits; mass 33.3411 kg",
+  "https://www.unitree.com/g1/ (official product page): standing size 1320 x 450 x 200 mm, weight with battery about 35 kg (EDU 'about 35 kg+'), knee joint maximum torque 90 N·m (G1) / 120 N·m (G1 EDU); no per-joint torque or speed table",
+  "https://github.com/unitreerobotics/unitree_ros robots/g1_description/motor_info.md (2026-09-30): motor table for the newer G1+ hardware only (5010-16 13.4 N·m/41.5 rad/s, 5019-16 41/34.1, 6010-32 60/30.6, 7519-14.3 77/34.9, 7519-22.5 121/22.1); different motors, not used here"
+ ],
+ "disagreements": [
+  "Effort, description files vs Unitree's actuator test data: the source MJCF, both URDFs, Unitree's official MJCF/URDF and Unitree's own G1 training configs give 88 / 139 / 25 / 5 N·m (N7520-14.3 / N7520-22.5 / N5020-16 / W4010-25); Unitree's torque-speed actuator models give a measured peak of 71 / 111 / 24.8 / 4.8 N·m when torque and speed have the same sign (Y1) and 83.3 / 131 / 31.9 / 8.6 N·m when they are opposite (Y2). The description-file limits are used for effort (they are what Unitree's own G1 configs clamp at, and the source MJCF, local URDF, unitree_ros, unitree_rl_gym and unitree_rl_lab agree on them); the measured Y1 values are 19 to 20 % lower on the two 7520 motors.",
+  "Vendor headline torque: the product page gives knee maximum torque 120 N·m for G1 EDU (90 N·m for the base G1); the description files give 139 N·m for the knee and the actuator test data 111 (same direction) / 131 (opposite direction) N·m.",
+  "Speed, URDF limit vs no-load test: the URDFs and Unitree's G1 configs give velocity limits 32 / 20 / 37 / 22 rad/s; Unitree's actuator models give no-load speeds 35.52 / 22.7 / 40.13 / 24.76 rad/s and full-torque (knee-point) speeds 22.63 / 14.5 / 30.86 / 15.3 rad/s. The no-load speeds are used for the single-motor joints so that speed and stall describe the same line.",
+  "Ankle pitch/roll and waist roll/pitch effort and speed: 50 N·m / 37 rad/s in the source MJCF, the local URDF, Unitree's MJCF files, unitree_rl_gym and Unitree's G1 mimic config; 35 N·m / 30 rad/s in the G1 URDFs of unitree_ros since 2025-03-27 (the MJCF files in the same repo still say 50); 25 N·m / 37 rad/s (single N5020) in Unitree's G1 velocity-task config. 50 / 37 used.",
+  "Armature: the source MJCF has none (0 on every joint); unitree_mujoco uses a blanket 0.01 kg·m² and Unitree's G1 velocity-task config also 0.01; Unitree's actuator models give 0.01017752 / 0.025101925 / 0.003609725 / 0.00425 kg·m² per motor type. Per-motor values used.",
+  "Friction: the source MJCF and Unitree's g1_29dof_rev_1_0.xml give no frictionloss (0 used, as instructed); unitree_mujoco g1_29dof.xml gives frictionloss 0.2 N·m (0.1 on wrist pitch/yaw) with damping 0.05; Unitree's actuator models give static friction Fs 1.6 / 2.4 / 0.6 / 0.6 N·m and viscous Fd 0.16 / 0.24 / 0.06 / 0.06 N·m·s/rad (N7520-14.3 / N7520-22.5 / N5020-16 / W4010-25).",
+  "Mass: source MJCF 34.3771 kg vs local URDF 33.3401 kg vs Unitree g1_29dof_rev_1_0 33.3411 kg vs vendor 'about 35 kg' with battery. The MJCF excess is exactly the head: its torso_link (7.818 kg) already contains the 1.036 kg head that the URDF attaches by a fixed joint (6.78 + 1.036), and the MJCF adds a separate head_link body of 1.036 kg on top.",
+  "Joint ranges: the source MJCF narrows several ranges relative to Unitree's files (e.g. hip pitch ±1.57 vs -2.5307..2.8798 rad, waist yaw ±1.57 vs ±2.618, elbow upper 1.7 vs 2.0944); ranges were not part of this table.",
+  "Hardware revisions: Unitree's older g1_29dof (mode_machine 2) has hip roll 88 N·m / 32 rad/s (gear 14.5), and the newer mode 11/12/15/16 files have hip pitch 139 N·m / 20 rad/s (gear 22.5) and, from mode 13 on, 5010 wrist motors at 13.4 N·m / 27 rad/s. The source MJCF matches g1_29dof_rev_1_0 (hip pitch 88, hip roll 139, wrist pitch/yaw 5)."
+ ],
+ "notes": "Joint names and order are those of the source MJCF, which are Unitree's own names. Motor assignment follows Unitree's unitree_rl_lab config and README for g1_29dof_rev_1_0. effort = peak torque limit from the description files (source MJCF = URDF = Unitree MJCF = Unitree G1 configs). For the 23 single-motor joints, speed = no-load speed X2 from Unitree's actuator models (not the URDF velocity limit) and stall = Y1 * X2 / (X2 - X1), the zero-speed intercept of Unitree's published same-direction torque-speed line through the no-load speed (same definition as effort * speed / (speed - knee-point speed) in the Booster tables, but with Unitree's measured Y1 as the plateau): 195.6493 / 307.2805 / 107.3597 / 12.5632 N·m. Because effort here is the description-file limit and not Y1, min(effort, stall * (1 - v/speed)) follows Unitree's line at high speed but has a higher plateau than Unitree's measured curve (88 vs 71, 139 vs 111 N·m) and a lower knee speed (19.54 vs 22.63 and 12.43 vs 14.5 rad/s); to reproduce Unitree's same-direction curve exactly, set effort to Y1 (71 / 111 / 24.8 / 4.8). Unitree does publish these curves, contrary to the assumption in the task. For the 6 linkage joints (ankle pitch/roll, waist roll/pitch: two N5020-16 through a parallel linkage) only joint-level limits are published: speed = 37 rad/s is the URDF/config velocity limit, not a no-load speed, and stall is omitted because no joint-level curve or linkage ratio is published; under Unitree's own nominal convention (torque x2, speed x1, armature x2) the motor curve would give no-load 40.13 rad/s and stall 214.7193 N·m, unverified. armature = Unitree's reflected inertia J2 + J1*i2² + Jr*(i1*i2)² per motor; for the linkage joints 2 x 0.003609725 = 0.00721945, which is Unitree's and mjlab's nominal 1:1 assumption, not a measured linkage ratio. frictionloss = 0 because the source MJCF gives none. No Unitree datasheet with rated torque or rated speed was found (the developer documentation site did not render); vendor_mass_kg and vendor_height_m are from the official product page."
+}

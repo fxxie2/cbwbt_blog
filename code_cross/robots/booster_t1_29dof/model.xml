@@ -1,0 +1,172 @@
+<mujoco model="booster_t1_29dof">
+  <compiler angle="radian" autolimits="true" meshdir="."/>
+  <option timestep="0.005"/>
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" density="0" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="2" rgba=".92 .93 .94 1" contype="1" conaffinity="1"/>
+    </default>
+  </default>
+  <asset>
+  </asset>
+  <worldbody>
+    <body name="Trunk" pos="0 0 0">
+      <inertial pos="0.0561238 1.22834e-05 0.126591" mass="12.774929" fullinertia="0.160996853 0.146310446 0.0576615495 -3.0077681e-05 -0.00248543259 -7.8006267e-05"/>
+      <freejoint name="floating_base"/>
+      <site name="imu" pos="0 0 0" size="0.01"/>
+      <geom name="col_Trunk_0" class="collision" type="capsule" size="0.06423" fromto="0.0383292 -0.00142467 0.0131703 0.0766466 -0.000741556 0.428958"/>
+      <body name="AL1" pos="0.0575 0.1063 0.219">
+        <inertial pos="-0.000677 0.044974 5.96525e-07" mass="0.53" fullinertia="0.00129300118 0.000292999874 0.00136699994 -1.69987622e-05 6.52025902e-08 1.49781223e-08"/>
+        <joint name="Left_Shoulder_Pitch" pos="0 0 0" axis="0 1 0" range="-3.31 1.22"/>
+        <geom name="col_AL1_0" class="collision" type="capsule" size="0.0274" fromto="0.00539248 0.0303279 0.000114152 -0.01713 0.0514391 -0.000353557"/>
+        <body name="AL2" pos="0 0.047 0">
+          <inertial pos="0.003862 0.037976 -3.40292e-06" mass="0.16" fullinertia="0.000344999942 0.000177000102 0.000400999957 8.00009195e-06 4.93433411e-08 -7.04912239e-09"/>
+          <joint name="Left_Shoulder_Roll" pos="0 0 0" axis="1 0 -0.00088113" range="-1.74 1.57"/>
+          <geom name="col_AL2_0" class="collision" type="capsule" size="0.02626" fromto="0.0170197 0.0319584 -0.000579762 -0.0113472 0.0356773 -5.42788e-05"/>
+          <body name="AL3" pos="0.00025 0.0605 -2.20282e-07">
+            <inertial pos="-8.72319e-08 0.085353 -9.9e-05" mass="1.02" fullinertia="0.0128689999 0.000621000258 0.0127979528 -2.11371733e-08 -6.26018338e-08 -2.39887068e-05"/>
+            <joint name="Left_Elbow_Pitch" pos="0 0 0" axis="0 1 0" range="-2.27 2.27"/>
+            <geom name="col_AL3_0" class="collision" type="capsule" size="0.02816" fromto="0.000138033 0.150917 -0.00723357 -0.000155061 0.014035 0.00233935"/>
+            <body name="AL4" pos="0 0.1471 0">
+              <inertial pos="-0.000467172 0.062372 0.00151821" mass="0.557" fullinertia="0.00167300124 0.000214000177 0.00160799858 -1.19965621e-05 -5.72652429e-08 4.0119895e-06"/>
+              <joint name="Left_Elbow_Yaw" pos="0 0 0" axis="0.00088113 0 1" range="-2.27 0"/>
+              <geom name="col_AL4_0" class="collision" type="capsule" size="0.0278" fromto="0.00185149 -0.00069674 0.000130483 -0.00298351 0.0909272 0.000408424"/>
+              <body name="AL5" pos="2.20282e-07 0.105 0.00025">
+                <inertial pos="-3.3405e-05 0.036076 0.00567113" mass="0.43402" fullinertia="0.00082299997 0.000215999607 0.000785000422 8.63504865e-08 -3.34825744e-08 9.79996933e-05"/>
+                <joint name="Left_Wrist_Pitch" pos="0 0 0" axis="0 1 0" range="-2.27 2.27"/>
+                <geom name="col_AL5_0" class="collision" type="capsule" size="0.02587" fromto="-0.00027436 0.0478899 -0.00950103 0.000332912 0.02358 0.00929103"/>
+                <body name="AL6" pos="0 0.042 0">
+                  <inertial pos="-0.000734347 0.056578 -0.00562506" mass="0.47922" fullinertia="0.00117099613 0.00016599963 0.00113799824 -1.50134053e-05 -1.02911894e-06 -1.49871177e-05"/>
+                  <joint name="Left_Wrist_Yaw" pos="0 0 0" axis="0.00088113 0 1" range="-2.27 2.27"/>
+                  <geom name="col_AL6_0" class="collision" type="capsule" size="0.02393" fromto="0.00653189 0.0785897 0.00395167 -0.00143279 -0.000636643 -0.026222"/>
+                  <body name="left_hand_link" pos="0.00475132 0.07 0.00149581">
+                    <inertial pos="-0.00678124 0.06373 0.011873" mass="0.30603" fullinertia="0.00230199818 0.000307000099 0.00243900272 1.90427409e-06 1.20609078e-07 -0.000108003313"/>
+                    <joint name="Left_Hand_Roll" pos="0 0 0" axis="1 0 -0.00088113" range="-2.27 2.27"/>
+                    <geom name="col_left_hand_link_0" class="collision" type="capsule" size="0.03387" fromto="0.00217566 0.00772556 0.0219857 -0.00987336 0.15343 0.0146608"/>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="AR1" pos="0.0575 -0.1063 0.219">
+        <inertial pos="-0.000677 -0.044974 5.96525e-07" mass="0.53" fullinertia="0.00129300118 0.000292999874 0.00136699994 -1.69987622e-05 6.52025902e-08 1.49781223e-08"/>
+        <joint name="Right_Shoulder_Pitch" pos="0 0 0" axis="0 1 0" range="-3.31 1.22"/>
+        <geom name="col_AR1_0" class="collision" type="capsule" size="0.02722" fromto="0.00487294 -0.0273628 5.45902e-05 -0.016616 -0.0533321 -6.48418e-05"/>
+        <body name="AR2" pos="0 -0.047 0">
+          <inertial pos="0.003862 -0.037976 -3.40292e-06" mass="0.16" fullinertia="0.000344999942 0.000177000102 0.000400999957 -8.00009195e-06 4.93433411e-08 7.04912239e-09"/>
+          <joint name="Right_Shoulder_Roll" pos="0 0 0" axis="1 0 -0.00088113" range="-1.57 1.74"/>
+          <geom name="col_AR2_0" class="collision" type="capsule" size="0.02621" fromto="0.015344 -0.0328413 0.000219089 -0.0112557 -0.0353233 -0.000332183"/>
+          <body name="AR3" pos="0.00025 -0.0605 -2.20282e-07">
+            <inertial pos="-8.72319e-08 -0.085353 -9.9e-05" mass="1.02" fullinertia="0.0128689999 0.000621000258 0.0127979528 2.11371733e-08 -6.26018338e-08 2.39887068e-05"/>
+            <joint name="Right_Elbow_Pitch" pos="0 0 0" axis="0 1 0" range="-2.27 2.27"/>
+            <geom name="col_AR3_0" class="collision" type="capsule" size="0.02813" fromto="-0.000242444 -0.150947 -0.00725085 0.00056144 -0.0139978 0.00240859"/>
+            <body name="AR4" pos="0 -0.1471 0">
+              <inertial pos="-0.000455761 -0.067734 0.0017469" mass="0.557" fullinertia="0.00229200469 0.0002339998 0.00222299751 1.39956884e-05 -6.08119412e-08 -5.01174543e-06"/>
+              <joint name="Right_Elbow_Yaw" pos="0 0 0" axis="0.00088113 0 1" range="0 2.27"/>
+              <geom name="col_AR4_0" class="collision" type="capsule" size="0.02981" fromto="0.00674538 -0.0892953 -0.000467064 -0.000748257 -0.00124036 0.000124713"/>
+              <body name="AR5" pos="2.20282e-07 -0.105 0.00025">
+                <inertial pos="4.20379e-05 -0.035638 0.00531467" mass="0.43402" fullinertia="0.00083599997 0.00021999977 0.000797000261 -8.37073206e-08 -3.4363847e-08 -9.49999482e-05"/>
+                <joint name="Right_Wrist_Pitch" pos="0 0 0" axis="0 1 0" range="-2.27 2.27"/>
+                <geom name="col_AR5_0" class="collision" type="capsule" size="0.0288" fromto="0.0002237 -0.0527812 0.0151356 -0.000192 -0.0213448 -0.000886447"/>
+                <body name="AR6" pos="0 -0.042 0">
+                  <inertial pos="-0.00114869 -0.056205 -0.00566109" mass="0.47922" fullinertia="0.00123799666 0.000182000213 0.00120999713 2.40122838e-05 -1.0247429e-06 1.39786431e-05"/>
+                  <joint name="Right_Wrist_Yaw" pos="0 0 0" axis="0.00088113 0 1" range="-2.27 2.27"/>
+                  <geom name="col_AR6_0" class="collision" type="capsule" size="0.02459" fromto="-0.000621585 -0.00377495 -0.0271879 -0.00234092 -0.0815283 0.00177214"/>
+                  <body name="right_hand_link" pos="0.00475132 -0.07 0.00149581">
+                    <inertial pos="-0.00476523 -0.064411 0.0119962" mass="0.30603" fullinertia="0.00228699817 0.000292000325 0.0024179975 -2.09030171e-06 1.15484655e-07 -0.000101996505"/>
+                    <joint name="Right_Hand_Roll" pos="0 0 0" axis="1 0 -0.00088113" range="-2.27 2.27"/>
+                    <geom name="col_right_hand_link_0" class="collision" type="capsule" size="0.03498" fromto="-0.00449894 -0.0128995 0.0158918 -0.0069165 -0.153347 0.0156053"/>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="Waist" pos="0.0625 0 -0.1155">
+        <inertial pos="0.002284 3e-06 0.007301" mass="2.581" fullinertia="0.00528899995 0.00529900026 0.00482099979 -1.1410411e-12 0.000207000373 9.99998954e-07"/>
+        <joint name="Waist" pos="0 0 0" axis="0 0 1" range="-1.57 1.57"/>
+        <geom name="col_Waist_0" class="collision" type="capsule" size="0.04239" fromto="-0.00573104 -0.00027645 0.0264249 -0.00352885 -0.00132973 -0.0173607"/>
+        <body name="Hip_Pitch_Left" pos="0 0.106 0">
+          <inertial pos="0.000534 -0.007296 -0.018083" mass="1.021" fullinertia="0.00180499574 0.00142100088 0.00129200338 5.99995551e-06 -1.49998949e-05 7.9998473e-05"/>
+          <joint name="Left_Hip_Pitch" pos="0 0 0" axis="0 1 0" range="-1.8 1.57"/>
+          <geom name="col_Hip_Pitch_Left_0" class="collision" type="capsule" size="0.0357" fromto="0.000167574 0.00707856 -0.0245432 0.000471731 -0.0343964 -0.00435925"/>
+          <body name="Hip_Roll_Left" pos="0 0 -0.02">
+            <inertial pos="0.001101 2.4e-05 -0.05375" mass="0.385" fullinertia="0.00151700166 0.001743 0.000515000341 0 1.70000356e-05 0"/>
+            <joint name="Left_Hip_Roll" pos="0 0 0" axis="1 0 0" range="-0.3 1.57"/>
+            <geom name="col_Hip_Roll_Left_0" class="collision" type="capsule" size="0.03457" fromto="0.0260179 0.000184259 -0.0305078 -0.0249266 -0.000150116 -0.0548947"/>
+            <body name="Hip_Yaw_Left" pos="0 0 -0.081854">
+              <inertial pos="-0.007233 0.000206 -0.089184" mass="2.166" fullinertia="0.0251079627 0.0257329832 0.00278700403 -7.00019776e-06 0.00209402183 -4.99989848e-05"/>
+              <joint name="Left_Hip_Yaw" pos="0 0 0" axis="0 0 1" range="-1 1"/>
+              <geom name="col_Hip_Yaw_Left_0" class="collision" type="capsule" size="0.04455" fromto="-0.000521675 -0.000726935 -0.0398539 -0.00376173 -0.000382174 -0.143881"/>
+              <body name="Shank_Left" pos="-0.014 0 -0.134">
+                <inertial pos="-0.006012 0.000259 -0.124318" mass="1.73" fullinertia="0.0346180369 0.0345389997 0.00193400333 1.10057586e-05 0.00156100423 0.000196984436"/>
+                <joint name="Left_Knee_Pitch" pos="0 0 0" axis="0 1 0" range="0 2.34"/>
+                <geom name="col_Shank_Left_0" class="collision" type="capsule" size="0.03982" fromto="-0.0048639 0.00444777 -0.252582 -0.00917417 -0.00268477 -0.00696674"/>
+                <body name="Ankle_Cross_Left" pos="0 0 -0.28">
+                  <inertial pos="-0.003722 0 -0.007981" mass="0.073" fullinertia="1.20000029e-05 2.9e-05 2.49999971e-05 -8.04911693e-22 2.99998123e-06 0"/>
+                  <joint name="Left_Ankle_Pitch" pos="0 0 0" axis="0 1 0" range="-0.87 0.35"/>
+                  <geom name="col_Ankle_Cross_Left_0" class="collision" type="capsule" size="0.01065" fromto="0.0203459 0.000149089 -0.00626977 -0.0318249 0.000157001 -0.00919849"/>
+                  <body name="left_foot_link" pos="0 0.00025 -0.012">
+                    <inertial pos="-0.000249 0 -0.00914" mass="0.685" fullinertia="0.00221400088 0.002385 0.00267099912 0 -0.000147000151 0"/>
+                    <joint name="Left_Ankle_Roll" pos="0 0 0" axis="1 0 0" range="-0.44 0.44"/>
+                    <geom name="sole_left1" class="collision" type="capsule" size="0.01" fromto="-0.0915 -0.04 -0.02 0.1115 -0.04 -0.02"/>
+                    <geom name="sole_left2" class="collision" type="capsule" size="0.01" fromto="-0.0915 -0.0266667 -0.02 0.1115 -0.0266667 -0.02"/>
+                    <geom name="sole_left3" class="collision" type="capsule" size="0.01" fromto="-0.0915 -0.0133333 -0.02 0.1115 -0.0133333 -0.02"/>
+                    <geom name="sole_left4" class="collision" type="capsule" size="0.01" fromto="-0.0915 0 -0.02 0.1115 0 -0.02"/>
+                    <geom name="sole_left5" class="collision" type="capsule" size="0.01" fromto="-0.0915 0.0133333 -0.02 0.1115 0.0133333 -0.02"/>
+                    <geom name="sole_left6" class="collision" type="capsule" size="0.01" fromto="-0.0915 0.0266667 -0.02 0.1115 0.0266667 -0.02"/>
+                    <geom name="sole_left7" class="collision" type="capsule" size="0.01" fromto="-0.0915 0.04 -0.02 0.1115 0.04 -0.02"/>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+        <body name="Hip_Pitch_Right" pos="0 -0.106 0">
+          <inertial pos="0.000534 0.007514 -0.018082" mass="1.021" fullinertia="0.00180499968 0.00142099942 0.0012920009 -7.99999774e-06 -1.49999971e-05 -8.49991378e-05"/>
+          <joint name="Right_Hip_Pitch" pos="0 0 0" axis="0 1 0" range="-1.8 1.57"/>
+          <geom name="col_Hip_Pitch_Right_0" class="collision" type="capsule" size="0.03608" fromto="-0.000194989 -0.0075419 -0.025038 0.00148459 0.0341953 -0.00295902"/>
+          <body name="Hip_Roll_Right" pos="0 0 -0.02">
+            <inertial pos="0.001099 2.4e-05 -0.053748" mass="0.385" fullinertia="0.00151700166 0.001743 0.000515000341 0 1.70000356e-05 0"/>
+            <joint name="Right_Hip_Roll" pos="0 0 0" axis="1 0 0" range="-1.57 0.3"/>
+            <geom name="col_Hip_Roll_Right_0" class="collision" type="capsule" size="0.0342" fromto="0.0272269 0.000303126 -0.0264944 -0.0250996 -0.000247649 -0.0562735"/>
+            <body name="Hip_Yaw_Right" pos="0 0 -0.081854">
+              <inertial pos="-0.007191 -0.000149 -0.08922" mass="2.17" fullinertia="0.0251370028 0.0257619866 0.00278700065 5.99889176e-06 0.00208601975 4.4003082e-05"/>
+              <joint name="Right_Hip_Yaw" pos="0 0 0" axis="0 0 1" range="-1 1"/>
+              <geom name="col_Hip_Yaw_Right_0" class="collision" type="capsule" size="0.04457" fromto="-0.000865694 -0.000613344 -0.0397918 -0.00443326 -0.000937872 -0.143855"/>
+              <body name="Shank_Right" pos="-0.014 0 -0.134">
+                <inertial pos="-0.005741 -0.000541 -0.122602" mass="1.79" fullinertia="0.0350980144 0.0349579727 0.00203900289 -9.00265802e-06 0.00155403694 -8.60000885e-05"/>
+                <joint name="Right_Knee_Pitch" pos="0 0 0" axis="0 1 0" range="0 2.34"/>
+                <geom name="col_Shank_Right_0" class="collision" type="capsule" size="0.04006" fromto="-0.0053627 -0.0043511 -0.252291 -0.00802294 0.00251863 -0.0071508"/>
+                <body name="Ankle_Cross_Right" pos="0 0 -0.28">
+                  <inertial pos="-0.003722 0 -0.007981" mass="0.073" fullinertia="1.20000029e-05 2.9e-05 2.49999971e-05 -8.04911693e-22 2.99998123e-06 0"/>
+                  <joint name="Right_Ankle_Pitch" pos="0 0 0" axis="0 1 0" range="-0.87 0.35"/>
+                  <geom name="col_Ankle_Cross_Right_0" class="collision" type="capsule" size="0.01063" fromto="0.020344 -7.38133e-05 -0.00592643 -0.0319174 -0.000503329 -0.00937462"/>
+                  <body name="right_foot_link" pos="0 -0.00025 -0.012">
+                    <inertial pos="-0.000248 0 -0.00914" mass="0.685" fullinertia="0.00221400088 0.002385 0.00267099912 0 -0.000147000151 0"/>
+                    <joint name="Right_Ankle_Roll" pos="0 0 0" axis="1 0 0" range="-0.44 0.44"/>
+                    <geom name="sole_right1" class="collision" type="capsule" size="0.01" fromto="-0.0915 -0.04 -0.02 0.1115 -0.04 -0.02"/>
+                    <geom name="sole_right2" class="collision" type="capsule" size="0.01" fromto="-0.0915 -0.0266667 -0.02 0.1115 -0.0266667 -0.02"/>
+                    <geom name="sole_right3" class="collision" type="capsule" size="0.01" fromto="-0.0915 -0.0133333 -0.02 0.1115 -0.0133333 -0.02"/>
+                    <geom name="sole_right4" class="collision" type="capsule" size="0.01" fromto="-0.0915 0 -0.02 0.1115 0 -0.02"/>
+                    <geom name="sole_right5" class="collision" type="capsule" size="0.01" fromto="-0.0915 0.0133333 -0.02 0.1115 0.0133333 -0.02"/>
+                    <geom name="sole_right6" class="collision" type="capsule" size="0.01" fromto="-0.0915 0.0266667 -0.02 0.1115 0.0266667 -0.02"/>
+                    <geom name="sole_right7" class="collision" type="capsule" size="0.01" fromto="-0.0915 0.04 -0.02 0.1115 0.04 -0.02"/>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <contact>
+
+  </contact>
+</mujoco>

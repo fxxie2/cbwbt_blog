@@ -1,0 +1,247 @@
+{
+ "robot": "agibot_x2",
+ "source_model": "GMR/assets/agibot_x2/x2_fist_scene.xml",
+ "joints": [
+  {
+   "name": "left_hip_pitch_joint",
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.0290798118,
+   "frictionloss": 0.3,
+   "actuator": "PF90"
+  },
+  {
+   "name": "left_hip_roll_joint",
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.0290798118,
+   "frictionloss": 0.3,
+   "actuator": "PF90"
+  },
+  {
+   "name": "left_hip_yaw_joint",
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.0290798118,
+   "frictionloss": 0.3,
+   "actuator": "PF90"
+  },
+  {
+   "name": "left_knee_joint",
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.0290798118,
+   "frictionloss": 0.3,
+   "actuator": "PF90"
+  },
+  {
+   "name": "left_ankle_pitch_joint",
+   "effort": 36.0,
+   "speed": 13.087,
+   "armature": 0.00884,
+   "frictionloss": 0.3,
+   "actuator": "PF70"
+  },
+  {
+   "name": "left_ankle_roll_joint",
+   "effort": 24.0,
+   "speed": 15.077,
+   "armature": 0.0031329922,
+   "frictionloss": 0.3,
+   "actuator": "PF52"
+  },
+  {
+   "name": "right_hip_pitch_joint",
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.0290798118,
+   "frictionloss": 0.3,
+   "actuator": "PF90"
+  },
+  {
+   "name": "right_hip_roll_joint",
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.0290798118,
+   "frictionloss": 0.3,
+   "actuator": "PF90"
+  },
+  {
+   "name": "right_hip_yaw_joint",
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.0290798118,
+   "frictionloss": 0.3,
+   "actuator": "PF90"
+  },
+  {
+   "name": "right_knee_joint",
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.0290798118,
+   "frictionloss": 0.3,
+   "actuator": "PF90"
+  },
+  {
+   "name": "right_ankle_pitch_joint",
+   "effort": 36.0,
+   "speed": 13.088,
+   "armature": 0.00884,
+   "frictionloss": 0.3,
+   "actuator": "PF70"
+  },
+  {
+   "name": "right_ankle_roll_joint",
+   "effort": 24.0,
+   "speed": 15.077,
+   "armature": 0.0031329922,
+   "frictionloss": 0.3,
+   "actuator": "PF52"
+  },
+  {
+   "name": "waist_yaw_joint",
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.0290798118,
+   "frictionloss": 0.3,
+   "actuator": "PF90"
+  },
+  {
+   "name": "waist_pitch_joint",
+   "effort": 48.0,
+   "speed": 13.088,
+   "armature": 0.0031329922,
+   "frictionloss": 0.3,
+   "actuator": "PF52 (as assigned in the X2 Ultra reference; the 48 N·m limit is 2 x 24 N·m, so the joint is probably driven by two PF52 through a linkage: unverified)"
+  },
+  {
+   "name": "waist_roll_joint",
+   "effort": 48.0,
+   "speed": 13.088,
+   "armature": 0.0031329922,
+   "frictionloss": 0.3,
+   "actuator": "PF52 (as assigned in the X2 Ultra reference; the 48 N·m limit is 2 x 24 N·m, so the joint is probably driven by two PF52 through a linkage: unverified)"
+  },
+  {
+   "name": "left_shoulder_pitch_joint",
+   "effort": 36.0,
+   "speed": 13.088,
+   "armature": 0.00884,
+   "frictionloss": 0.3,
+   "actuator": "PF70"
+  },
+  {
+   "name": "left_shoulder_roll_joint",
+   "effort": 36.0,
+   "speed": 13.088,
+   "armature": 0.00884,
+   "frictionloss": 0.3,
+   "actuator": "PF70"
+  },
+  {
+   "name": "left_shoulder_yaw_joint",
+   "effort": 24.0,
+   "speed": 15.077,
+   "armature": 0.0031329922,
+   "frictionloss": 0.3,
+   "actuator": "PF52"
+  },
+  {
+   "name": "left_elbow_joint",
+   "effort": 24.0,
+   "speed": 15.077,
+   "armature": 0.0031329922,
+   "frictionloss": 0.3,
+   "actuator": "PF52"
+  },
+  {
+   "name": "left_wrist_yaw_joint",
+   "effort": 24.0,
+   "speed": 15.077,
+   "armature": 0.0031329922,
+   "frictionloss": 0.3,
+   "actuator": "PF52"
+  },
+  {
+   "name": "right_shoulder_pitch_joint",
+   "effort": 36.0,
+   "speed": 13.088,
+   "armature": 0.00884,
+   "frictionloss": 0.3,
+   "actuator": "PF70"
+  },
+  {
+   "name": "right_shoulder_roll_joint",
+   "effort": 36.0,
+   "speed": 13.088,
+   "armature": 0.00884,
+   "frictionloss": 0.3,
+   "actuator": "PF70"
+  },
+  {
+   "name": "right_shoulder_yaw_joint",
+   "effort": 24.0,
+   "speed": 15.077,
+   "armature": 0.0031329922,
+   "frictionloss": 0.3,
+   "actuator": "PF52"
+  },
+  {
+   "name": "right_elbow_joint",
+   "effort": 24.0,
+   "speed": 15.077,
+   "armature": 0.0031329922,
+   "frictionloss": 0.3,
+   "actuator": "PF52"
+  },
+  {
+   "name": "right_wrist_yaw_joint",
+   "effort": 24.0,
+   "speed": 15.077,
+   "armature": 0.0031329922,
+   "frictionloss": 0.3,
+   "actuator": "PF52"
+  },
+  {
+   "name": "head_yaw_joint",
+   "effort": 2.6,
+   "speed": 6.019,
+   "armature": 0.03,
+   "frictionloss": 0.3,
+   "actuator": "unknown (head motor; not in the PF table)"
+  },
+  {
+   "name": "head_pitch_joint",
+   "effort": 0.6,
+   "speed": 6.28,
+   "armature": 0.03,
+   "frictionloss": 0.3,
+   "actuator": "unknown (head motor; not in the PF table)"
+  }
+ ],
+ "total_mass_kg_mjcf": 42.4734,
+ "vendor_mass_kg": 39.0,
+ "vendor_height_m": 1.31,
+ "sources": [
+  "GMR/assets/agibot_x2/x2_fist_scene.xml (includes x2_fist.xml; model name x2_t2.5, package x2_description 0.1.4): 27 hinge joints; actuatorfrcrange 120 (hips, knees, waist yaw), 36 (ankle pitch, shoulder pitch/roll), 24 (ankle roll, shoulder yaw, elbow, wrist yaw), 48 (waist pitch/roll), 2.6 (head yaw), 0.6 (head pitch) N·m; motor ctrlrange equal except ±118 on the 120 N·m joints; class default armature 0.03, frictionloss 0.3, damping 0 on every joint; total mass 42.4734 kg",
+  "GMR/assets/agibot_x2/x2_fist.urdf: <limit effort> equal to the MJCF actuatorfrcrange for all 27 joints; velocity 11.936 (120 N·m joints), 13.088 (36 N·m joints and waist pitch/roll; left ankle pitch 13.087), 15.077 (24 N·m joints), 6.019 (head yaw), 6.28 (head pitch) rad/s; link mass sum 40.9651 kg",
+  "https://github.com/AgibotTech/agibot_x2_urdf X2_URDF-v1.3.0/x2_fist.urdf and x2_fist.xml (official; 'X2 Ultra' flagship with dummy fist end-effector): effort and velocity limits identical to the local files for all 27 joints; MJCF default armature 0.03 and frictionloss 0.3; motor ctrlrange ±120; pelvis inertial 3.5235 kg, body mass sum 40.965 kg",
+  "https://github.com/AgibotTech/agibot_x2_urdf X2_URDF-v1.4.0/README.md (official changelog flagship -> new version): confirms the flagship peak torques by stating the upgrades 36 -> 60 N·m (ankle pitch, shoulder pitch, shoulder roll), 24 -> 36 N·m (ankle roll, shoulder yaw, elbow, wrist yaw), waist pitch/roll 48 -> 36 N·m; also 'mass ~42 kg -> ~45 kg'",
+  "gen/robots/x2_ultra/robot.json (existing verified X2 Ultra table): effort, speed and armature for the 27 shared joints; identical to the values here except frictionloss on arm and head joints",
+  "mjlab/asset_zoo/robots/agibot_x2_ultra/x2_ultra_constants.py: motor table PF90 (120 N·m, 3000 rpm motor peak speed, rotor inertia 0.606e-4 kg·m², ratio 21.90581842), PF70 (36 N·m, 3110 rpm, 0.221e-4, ratio 20.0), PF52 (24 N·m, 3970 rpm, 0.083e-4, ratio 19.42856) and joint-to-motor assignment; described there as the official X2 table, which could not be found in any public AgiBot document",
+  "https://x2-aimdk.agibot.com/en/latest/about_agibot_X2/robot_specifications.html (official AimDK docs): X2 Ultra 1310 x 460 x 210 mm, about 1.31 m, about 39 kg, 30 actuated DoF, peak joint torque 120 N·m; X2 EDU about 33 kg; no per-joint motor table",
+  "https://agibot.com/public/uploads/file/User_Manual_X2.pdf (official user manual, section 2.8): AgiBot X2 about 35 kg, 25 actuated DoF (5 per arm, 0 neck); X2 Ultra about 39 kg, 30 DoF (7 per arm, 1 neck); both about 1.31 m and 120 N·m peak joint torque",
+  "https://a.storyblok.com/f/298593/x/7167d1cbbe/agibot_x2_technical_datasheet_rbtx_en.pdf (distributor datasheet): 131 cm, 35 / 39 kg (Basic / Ultra), 25 / 30 active DoF, 120 Nm peak"
+ ],
+ "disagreements": [
+  "Armature: the source MJCF (and AgiBot's official MJCF) uses one class default 0.03 kg·m² for every joint; the motor table gives rotor inertia x ratio² = 0.02908 (PF90), 0.00884 (PF70), 0.003133 (PF52). The 0.03 default matches PF90 only. Motor-table values used for PF joints, as in the X2 Ultra reference table; the 0.03 default is kept for the two head joints, which have no motor data.",
+  "Speed: URDF velocity limits are 11.936 / 13.088 / 15.077 rad/s; the motor table's motor peak speed divided by the ratio gives 14.34 (PF90), 16.28 (PF70), 21.40 (PF52) rad/s. URDF values used (manufacturer's published joint limit, and what the X2 Ultra reference table uses).",
+  "Ankle pitch velocity: left 13.087 vs right 13.088 rad/s in the URDF (both local and official); kept per joint as published. The X2 Ultra reference table has 13.087 on both ankles.",
+  "Frictionloss: source MJCF gives 0.3 N·m on all 27 joints; gen/robots/x2_ultra/robot.json keeps 0.3 for legs and waist but uses 0.0 for arm and head joints. MJCF value 0.3 used here for all joints, per the rule 'from the MJCF if given'.",
+  "MJCF internal: motor ctrlrange is ±118 N·m on the ten 120 N·m joints (hips, knees, waist yaw) while their actuatorfrcrange and the URDF effort are 120; AgiBot's current official x2_fist.xml has ctrlrange ±120. 120 used.",
+  "Mass: source MJCF total 42.47 kg vs URDF 40.97 kg. The 1.51 kg gap is the pelvis: the local x2_fist.xml has no <inertial> on the pelvis body, so MuJoCo derives 5.03 kg from the collision mesh, whereas the URDF and AgiBot's current official x2_fist.xml give the pelvis 3.5235 kg (official total 40.965 kg).",
+  "Vendor mass: AgiBot's spec pages say about 39 kg for the X2 Ultra and about 35 kg for the 25-DoF X2, while the official URDF repo changelog calls the flagship Ultra '~42 kg'; the model here sums to 40.97 kg (URDF) / 42.47 kg (MJCF).",
+  "Joint ranges: the local files (package version 0.1.4) have hip yaw -1.684..3.43 rad and ankle roll ±0.262 rad; the current official v1.3.0 x2_fist.urdf has -1.8588..3.6041 and ±0.2967. Efforts and velocities are unchanged between the two versions."
+ ],
+ "notes": "The model is AgiBot's x2_fist: the X2 Ultra (flagship, pre 'new version') body with dummy fists, i.e. the X2 Ultra without the wrist pitch/roll joints; 27 hinges = 12 leg + 3 waist + 2 x 5 arm + 2 head. All 27 joints exist with the same names in the X2 Ultra, and the URDF limits are identical between x2_fist.urdf and x2_ultra.urdf, so the X2 Ultra reference table carries over one-to-one. effort = peak torque (MJCF actuatorfrcrange = URDF effort = AgiBot's stated peak values). speed = URDF velocity limit; AgiBot does not say whether it is a no-load or rated maximum (UNVERIFIED which); it is about 70-83% of motor peak speed / ratio from the motor table. armature for PF joints = rotor inertia x ratio² from the PF90/PF70/PF52 table in x2_ultra_constants.py; that table could NOT be verified against a public AgiBot document (AimDK docs, user manual and URDF repo contain no rotor inertia, ratio or motor model names), so armature and the actuator names rest on the local constants file and the existing X2 Ultra table only. Waist pitch/roll: 48 N·m = 2 x 24 N·m suggests two PF52 acting through a parallel linkage; the armature here is that of a single PF52 (0.003133), as in the reference table, and is likely too low by a factor depending on the unknown linkage: UNVERIFIED. Ankle pitch/roll are treated as serial PF70/PF52 joints as in the reference; any ankle linkage ratio is unknown. Head yaw/pitch: effort and speed from MJCF/URDF; armature 0.03 is only the MJCF blanket default (implausibly large for 2.6 and 0.6 N·m motors), no motor data exists, and the X2 Ultra table treats both head joints as passive; AgiBot's manual says the flagship Ultra has 1 neck DoF (head yaw ±20°, head pitch 0°). No torque-speed curve is published, so no stall values. vendor_mass_kg = 39 is AgiBot's X2 Ultra figure (the model is published in the X2 Ultra description package); the 25-DoF 'AgiBot X2' with the same 5-DoF arms and no neck is listed at about 35 kg. vendor_height_m = 1.31 for all variants."
+}

@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>One program for fourteen humanoids: heuristic learning across robots</title>
+  <meta name="description" content="A program without a neural network, written for one humanoid, controls thirteen others in simulation. A robot enters only through its model and the limits of its motors.">
+  {{citation.tags()}}
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="katex/katex.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="cross">
+  <header>
+    <div class="switch" role="navigation" aria-label="Pages"><a href="index.html">Single robot</a><a href="cross.html" aria-current="page">Cross-embodiment</a></div>
+    <nav aria-label="Sections"><a href="#motions">Motions</a><a href="#method">Method</a><a href="#results">Results</a><a href="#yours">Your robot</a><a href="#code">Code</a><a href="#citation">Cite</a></nav>
+    <a class="repo" href="https://github.com/fxxie2/cbwbt_blog" aria-label="Repository on GitHub"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a>
+  </header>
+  <main>
+    <section id="cover">
+      <canvas id="sheet" aria-hidden="true"></canvas>
+      <div class="actor"><video id="lead-film" muted playsinline loop autoplay preload="auto" poster="posters/cross_cover.webp" aria-label="Fourteen different humanoids dance, walk and box in front of the printed source code"></video></div>
+      <div class="title">
+        <p class="modes"><a href="index.html">Single robot</a><a href="cross.html" aria-current="page">Cross-embodiment</a></p>
+        <h1>One program for fourteen humanoids</h1>
+        <p class="authors"><a href="https://fxxie2.github.io/">Fengze Xie</a>, <a href="https://scholar.google.com/citations?user=ngpg42wAAAAJ&amp;hl=en">Yuyang Wang</a>, <a href="https://www.yisongyue.com/">Yisong Yue</a></p>
+        <p class="credit">This section was mainly developed by Yuyang Wang.</p>
+        <p>The program that was written for the AgiBot X2 also controls thirteen other humanoids in simulation, from {{kg_min}} to {{kg_max}} kg. A robot enters only through its model file and the limits of its motors. There is no neural network, no training and no tuning per robot.</p>
+        <p class="go"><a class="button" href="#code">Read the code</a><a class="button line" href="https://github.com/fxxie2/cbwbt_blog"><svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>GitHub</a><a href="#method">How it works</a></p>
+        <small>Behind the robots: the complete planner, {{lines('plan.c')}} lines, the same for every robot.</small>
+      </div>
+    </section>
+
+    <section id="intro">
+      <figure class="figure wide"><video muted playsinline loop preload="none" data-film="films/cross_dance.mp4" poster="posters/cross_dance.webp" aria-label="Fourteen humanoids of different size do the same hip-hop dance, each with its name"></video></figure>
+      <p class="caption"><b>Fig. 1.</b> Fourteen separate runs of the same program, one on each robot, following the same human dance. Simulation with the torque and speed limits of each robot's motors and with randomized friction, mass distribution and joint encoders.</p>
+      <div class="copy">
+        <p>A learned controller belongs to the body that it was trained on. A new robot needs new training, or a network that has seen many bodies. A controller that plans with a model of the robot should not have this problem: exchange the model, and the plan is made for the new body. In practice, model-based controllers rarely move this easily, because much of what makes them work are rules and gains that somebody tuned for one machine.</p>
+        <p>We took the <a href="index.html">program for the X2</a> and removed everything that was written for this one body. What was a number of the X2 is now read or computed from the model. The rules themselves did not change. Ten robots could be looked at during this work. Four others, the Unitree G1, H1 and H1-2 and the Booster K1, were kept away from it until the program was frozen.</p>
+        <p><strong>On twelve motions that the controller had not been tuned on, it finished {{tot[0]}} of {{tot[1]}} runs, {{pc(tot)}}%. On the four robots that it had not been developed with, it finished {{ex[0]}} of {{ex[1]}}, {{pc(ex)}}%. The program and its constants are the same on all of them.</strong></p>
+      </div>
+    </section>
+
+    <section id="motions">
+      <h2>Motions</h2>
+      <div class="copy"><p>All robots follow the same human recordings, fitted to their size. The films show finished runs at normal speed. The share of finished runs of every robot and motion is in <a href="#t1cap">Table 2</a>.</p></div>
+      <h3>Robots that the program had never seen</h3>
+      <figure class="figure wide"><video muted playsinline loop preload="none" data-film="films/cross_boxing.mp4" poster="posters/cross_boxing.webp" aria-label="The Unitree G1, H1, H1-2 and the Booster K1 box"></video></figure>
+      <p class="caption"><b>Fig. 2.</b> Boxing on the four robots that were kept away from the development. The smallest, the Booster K1, weighs {{kg['booster_k1']}} kg, the largest, the Unitree H1-2, {{kg['unitree_h1_2']}} kg.</p>
+      <h3>From small to large</h3>
+      <figure class="figure wide"><video muted playsinline loop preload="none" data-film="films/cross_walk.mp4" poster="posters/cross_walk.webp" aria-label="Six robots of different size walk side by side"></video></figure>
+      <figure class="figure wide"><video muted playsinline loop preload="none" data-film="films/cross_latin.mp4" poster="posters/cross_latin.webp" aria-label="Five robots do a Latin dance"></video></figure>
+      <div class="figure duo">
+        <figure><video muted playsinline loop preload="none" data-film="films/cross_jog.mp4" poster="posters/cross_jog.webp" aria-label="Five robots jog side by side"></video></figure>
+        <figure><video muted playsinline loop preload="none" data-film="films/cross_lunge.mp4" poster="posters/cross_lunge.webp" aria-label="Five robots squat"></video></figure>
+      </div>
+      <p class="caption"><b>Fig. 3.</b> The same motion on robots of different size and build: walking, a Latin dance, jogging and a deep squat.</p>
+    </section>
+
+    <section id="method">
+      <h2>Method</h2>
+      <div class="copy"><p>The control loop is that of the <a href="index.html#method">single robot</a>. Every 20 ms, an estimator finds the state of the robot from its joint encoders and one inertial sensor. A planner simulates 0.32 s ahead with the model of the robot, improves the commands in one backward sweep and sends the first. This page explains what had to change so that the same code serves another body.</p></div>
+      <ol class="steps figure">
+        <li><b>Model</b><span>Bring the maker's file into one form: joints, masses, contact shapes.</span></li>
+        <li><b>Motors</b><span>Add torque, speed and rotor inertia from the maker's data.</span></li>
+        <li><b>Roles</b><span>Find legs, knees, waist, arms and soles in the tree of joints.</span></li>
+        <li><b>Units</b><span>Measure leg length, mass and standing height, and scale rules and gains with them.</span></li>
+        <li><b>Run</b><span>Compile the same C code for this number of joints.</span></li>
+      </ol>
+      <p class="caption"><b>Fig. 4.</b> The way of a robot into the program. No step is done by hand except collecting the motor data.</p>
+
+      <h3>The model does most of the work</h3>
+      <div class="copy">
+        <p>The planner and the estimator both contain the equations of motion of the robot. They are not written in the program. They come from the model file through MuJoCo <span class="cite">[<a href="#ref-1">1</a>]</span>, with the mass and inertia of every part, the axis and range of every joint, and the shapes that can touch. At each planning step {{tex('k')}}, the program linearizes this model around its last plan,</p>
+        {{eq('\\delta x_{k+1}=A_k\\,\\delta x_k+B_k\\,\\delta u_k,\\qquad A_k=\\frac{\\partial f_{\\mathcal R}}{\\partial x}\\Big|_{\\bar x_k,\\bar u_k},\\quad B_k=\\frac{\\partial f_{\\mathcal R}}{\\partial u}\\Big|_{\\bar x_k,\\bar u_k}')}}
+        <p>and the backward sweep turns {{tex('A_k')}} and {{tex('B_k')}} into corrections and feedback gains. For another robot {{tex('\\mathcal R')}}, the function {{tex('f_{\\mathcal R}')}} is another one, and with it every gain of the feedback. A long leg gets other gains than a short one without a line of code that says so. The estimator works in the same way: it predicts the readings of the encoders and of the inertial sensor with the model of this robot.</p>
+        <p>The mechanics of the joint tree, which the planner's own coarse model uses for speed, follow the parents of each joint in the model. Any humanoid with one floating base and hinge joints fits. The robots here have between {{dof_min}} and {{dof_max}} joints.</p>
+      </div>
+
+      <h3>From the maker's file to the model</h3>
+      <div class="copy">
+        <p>Model files of humanoids differ in ways that matter for control. Joints are named differently, frames point in different directions, feet are boxes, spheres or meshes, and motor limits are often missing or placeholders. One script brings every file into the same form, with the same rules for all robots:</p>
+        <ul class="list">
+          <li><b>Frames.</b> With all joints at zero, every part gets a frame that points forward, left and up. Fixed parts are merged into the part that carries them.</li>
+          <li><b>Contact.</b> Each part gets one capsule around its surface. Each foot gets seven thin capsules along the outline of the maker's sole, so that every sole has the same simple form with the size and outline of the real one.</li>
+          <li><b>Motors.</b> Torque limit, top speed and rotor inertia {{tex('J')}} come from the maker's data. Every number is listed with its source in <code>motors/</code>. The stiffness and damping of the joint drives follow one rule, {{tex('k_p=J\\,(2\\pi\\cdot 10\\,\\mathrm{Hz})^2')}} and {{tex('k_d=4J\\,(2\\pi\\cdot 10\\,\\mathrm{Hz})')}}. No drive is made stiffer for its torque limit than those of the X2. A heavy rotor behind a small motor would otherwise give an ankle that cannot yield to the floor, and the foot rattles.</li>
+          <li><b>Standing pose.</b> The knees are bent by 0.67 rad, and the hips and ankles are turned so that the feet lie flat below the hips.</li>
+        </ul>
+        <p>This step decides more than any gain. Two of the early failures had the same cause: the model was wrong, not the program. For the G1, our script had computed the centre of the sole 5.6 cm too far back. For the Kuavo S45, the file gave the ankle the torque of one motor, although two motors drive it. With the model corrected and the program unchanged, the G1 finished 9 instead of 3 of 10 runs of a running motion, and the Kuavo 10 instead of 1.</p>
+      </div>
+
+      <h3>Roles instead of names</h3>
+      <div class="copy"><p>The rules of the program speak of knees, soles and the waist. The program for the X2 knew them by their number. Now they are found when the controller starts, from the tree of joints and from the direction of their axes with the robot standing straight:</p></div>
+      <div class="figure"><p class="tabletitle"><b>Table 1.</b> What the program derives from the model of a robot.</p><div class="scroll"><table class="plain">
+        <thead><tr><th>Quantity</th><th>How it is found</th><th>What it is used for</th></tr></thead><tbody>
+        <tr><th>Legs, waist, arms</th><td>branches of the tree between trunk, feet and hands</td><td>order of the commands, which joints a step may change</td></tr>
+        <tr><th>Hip, knee, ankle</th><td>joints of a leg whose axis points sideways, from the top</td><td>crouching, landing, limits of the pose</td></tr>
+        <tr><th>Direction of each joint</th><td>sign of its axis</td><td>bending the knee is positive on one robot and negative on another</td></tr>
+        <tr><th>Sole</th><td>ends and edges of the capsules under the foot</td><td>contact points of the plan, support for the balance</td></tr>
+        <tr><th>Leg length {{tex('\\ell')}}</th><td>thigh, shank and height of the ankle, leg straight</td><td>unit of length</td></tr>
+        <tr><th>Mass {{tex('m')}}</th><td>sum over all parts</td><td>unit of force</td></tr>
+        <tr><th>Mass centre height {{tex('h')}}</th><td>standing pose</td><td>unit of time, see below</td></tr>
+        <tr><th>Encoder offsets</th><td>hip and ankle of a leg share one, each knee has its own</td><td>calibration in the estimator</td></tr>
+        </tbody></table></div></div>
+
+      <h3>Rules in the units of the robot</h3>
+      <div class="copy">
+        <p>Many rules compare a height with a threshold. The program treats a pose as a crouch when the hips come below a certain height, and lets a knee carry weight when it comes near the floor. The thresholds were found on the X2, in metres of the X2. The program keeps them and converts the robot instead. A hip height {{tex('z')}} of robot {{tex('\\mathcal R')}} enters the rules as the height that it would be on the X2,</p>
+        {{eq('\\tilde z=z_{\\mathrm{X2}}+\\frac{z-z_{\\mathcal R}}{\\lambda},\\qquad \\lambda=\\frac{\\ell_{\\mathcal R}}{\\ell_{\\mathrm{X2}}}')}}
+        <p>where {{tex('z_{\\mathcal R}')}} and {{tex('z_{\\mathrm{X2}}')}} are the standing heights of the hips. Ankles and trunk are treated in the same way with their own standing heights. For the smallest robot here {{tex('\\lambda')}} is {{lam_min}}, for the largest {{lam_max}}.</p>
+      </div>
+
+      <h3>Scaling the gains</h3>
+      <div class="copy">
+        <p>The gains of the planner carry units, and the units tell how they change with the body. With the ratio of the masses {{tex('\\mu=m_{\\mathcal R}/m_{\\mathrm{X2}}')}}, there are four rules:</p>
+        {{eq('Q_{\\mathrm{pos}}\\to\\frac{Q_{\\mathrm{pos}}}{\\lambda^{2}},\\qquad c\\to\\mu\\,c,\\qquad T\\to T\\sqrt{\\frac{h_{\\mathcal R}}{h_{\\mathrm{X2}}}},\\qquad \\rho\\to\\rho\\,\\frac{m_{\\mathcal R}h_{\\mathcal R}}{m_{\\mathrm{X2}}h_{\\mathrm{X2}}}')}}
+        <p>An error of 5 cm is large for a small robot, so the weight {{tex('Q_{\\mathrm{pos}}')}} of position errors grows as the legs get shorter. The stiffness {{tex('c')}} of the planned contact and all force thresholds follow the weight. The time {{tex('T')}}, in which an unsupported robot tips over, follows the period of a pendulum of its height, because a small robot tips over faster and has less time to react. The constant {{tex('\\rho')}}, which converts angular momentum into speed in the <a href="index.html#method">balance rule</a>, follows mass times height. Weights on joint angles have no unit of length and stay as they are.</p>
+        <p>How much does this scaling matter? For these motions, not measurably. With all constants left at the values of the X2 and only the model exchanged, the program finished {{tot0[0]}} of {{tot0[1]}} runs, and with scaled gains {{tot[0]}}. On the four new robots it was {{ex0[0]}} of {{ex[1]}} in both cases. Such differences are within the scatter between random draws. <strong>For these motions, exchanging the model is enough.</strong> All other numbers on this page are for scaled gains, which we had chosen before the test.</p>
+      </div>
+      <div class="figure bars" id="levels"></div>
+      <p class="caption"><b>Fig. 5.</b> Finished runs with the gains scaled to each robot and with the gains of the X2 on every robot.</p>
+
+      <h3>What stays the same</h3>
+      <div class="copy">
+        <p>The generic program has {{kb}} KB, about the size of the program for the X2. It was made from the X2 program of 30 December. {{same('plan.c')}}% of the lines of its planner and {{same('estimator.c')}}% of its estimator are identical to that version. The number of joints is a constant of the compiler: the controller compiles the two C files once for each kind of robot, so a robot with fewer joints also needs less time. The program contains no name of a robot and no case for a single one, which a test in the repository checks.</p>
+        <p>Not everything has been carried over. The rule for cartwheels is still in the code, but we did not test it on other robots. The launch of the X2's back flip and its press-up on the hands are stored as joint targets of this one body and are left out.</p>
+      </div>
+
+      <h3 id="references-made">The reference motions</h3>
+      <div class="copy">
+        <p>The controller follows a motion of the robot, so a human recording has to be fitted to each body first. We start with the retargeting tool GMR <span class="cite">[<a href="#ref-2">2</a>]</span>, with the same weights for every robot, and correct its result by the same steps for all:</p>
+        <ul class="list">
+          <li><b>Feet.</b> A foot that stands is level, lies on the floor and stays at its place. Between two stands, the correction fades from one to the next.</li>
+          <li><b>Hips.</b> The legs of the robot are stretched as far as those of the human, and a standing knee keeps a bend of at least 24°. If the ankles or hips cannot fold far enough for a deep squat, the hips stay higher.</li>
+          <li><b>Hands.</b> Hands and forearms keep a distance of 1.5 cm from the body and from each other.</li>
+          <li><b>Speed.</b> Everything is smoothed at 5 to 6 Hz. If a leg or waist motor would need more than 90% of its speed, the whole motion is played more slowly. This happens mainly on the HighTorque Hi, whose motors are slow. It follows some motions at a third of their speed. Since a test run ends after 10 s, it then covers only the first part of the motion.</li>
+        </ul>
+        <p>These steps matter as much as the controller. In our first version, the standing feet of all robots were tilted by about 10°, and the hands were pressed into the hips for long stretches. The robots followed that too: they stood on their heels and trembled. {{refs()}}</p>
+      </div>
+    </section>
+
+    <section id="results">
+      <h2>Results</h2>
+      <h3>Setup</h3>
+      <div class="copy">
+        <p>All results are from simulation. The twelve test motions were drawn at random from BONES-SEED <span class="cite">[<a href="#ref-3">3</a>]</span>, by kind of motion, before any controller had run on them. The controller was not tuned on them, but we did look at them while we corrected the <a href="#references-made">fitting of the motions</a> to the robots. Each robot follows each motion five times with different draws of friction, trunk mass centre, encoder offsets, sensor noise and starting state. A run lasts up to 10 s and counts as finished if the trunk stays near the height of the reference and does not tip away from it. The tolerance is 0.25 m for a robot of the size of the G1 and grows with the size of the robot.</p>
+        <p>The program reads only the joint encoders and one inertial sensor. The motors have the torque and speed limits of the real ones, and each command arrives late by the time that its computation took.</p>
+      </div>
+      <h3>Finished runs</h3>
+      <div class="figure wide"><p class="tabletitle" id="t1cap"><b>Table 2.</b> Finished runs of five for every robot and motion. The program is the same in every cell.</p><div class="scroll">{{heat()}}</div></div>
+      <div class="copy" style="margin-top:28px">
+        <p>{{weakest()}}</p>
+{{controls()}}
+      </div>
+      <h3>The first attempt</h3>
+      <div class="copy"><p>The numbers above are not from the first contact with the four new robots. Directly after the program was frozen, we ran it once on them with a single running motion at up to 3.1 m/s that starts from standing within half a second. It finished 21 of 40 runs: all ten on the K1, seven on the H1, three on the G1 and one on the H1-2. The planner has not changed since then. In the estimator we corrected one error: for motors whose braking torque also falls with speed, its torque limit shrank during a run. The other corrections lie around the program: the sole of the G1 in the conversion script, the limit on the stiffness of the drives, the rotor inertia of ankles that are driven by two motors, and the reference motions, which had tilted, sliding or sunken feet. These corrections are the same for all robots, but we made them after seeing how the four new robots behaved. We have not repeated the test with fast running, which therefore remains less certain than the motions in the table.</p></div>
+      <h3>Limits</h3>
+      <div class="copy"><p>The simulated robot is the one that the program plans with, apart from the randomization. This is the best case for a controller that relies on a model. How well it works on a real robot depends on how good the maker's model is, and none of these robots has been tried yet. The motions here are walking, jogging, turning, squatting, dancing and boxing. Motions on the floor and acrobatics were tested only on the X2 and the T2, with the programs on the <a href="index.html">other page</a>.</p></div>
+    </section>
+
+    <section id="yours">
+      <h2>Try your own robot</h2>
+      <div class="copy"><p>A robot needs a MuJoCo model with a floating base and hinge joints, and a table of its motors. The files in <code>motors/</code> show the form. The script writes the model for the program, and the second line makes a test motion of two squats and a turn for this body:</p>
+<pre class="use"><code>python tools/make_robot.py my_robot path/to/my_robot.xml --motors motors/my_robot.json
+python tools/make_example.py my_robot
+CBWBT_ROBOT=my_robot python -m cbwbt.play controller examples/my_robot.npz</code></pre>
+      <p>The repository contains the finished models of the X2 Ultra, T2, G1, H1, T1 (29 DoF) and PM01. The makers of the other robots do not state clearly that their files may be passed on. <code>tools/make_all.py</code> makes these eight models from a copy of GMR in half a minute.</p></div>
+    </section>
+
+    <section id="code">
+      <h2>Code</h2>
+      <div class="copy"><p>This is the complete program. The two C files are compiled when the controller starts and link only to MuJoCo. <code>robot.h</code> lists everything that differs between robots, and <code>controller.py</code> fills it from the model. <code>make_robot.py</code> is the script that converts a maker's file.</p></div>
+      <div class="figure" id="viewer">
+        <div class="bar"><div class="tabs files" role="group" aria-label="File"></div><span class="size"></span><button id="copy">Copy file</button></div>
+        <div class="listing" tabindex="0" role="region" aria-label="Source code"><pre></pre></div>
+      </div>
+      <div class="copy"><p>The <a href="https://github.com/fxxie2/cbwbt_blog/tree/main/code_cross">repository</a> contains the program, the simulation, the motor data with their sources and the tools.</p></div>
+    </section>
+
+    {{citation.section()}}
+
+    <section id="references">
+      <h2>References</h2>
+      <ol class="refs">
+        <li id="ref-1">E. Todorov, T. Erez, Y. Tassa. MuJoCo: A physics engine for model-based control. <i>IEEE/RSJ International Conference on Intelligent Robots and Systems</i>, 5026–5033 (2012).</li>
+        <li id="ref-2">J. P. Araujo, Y. Ze, P. Xu, J. Wu, C. K. Liu. Retargeting matters: General motion retargeting for humanoid motion tracking (2025). <a href="https://arxiv.org/abs/2510.02252">arXiv</a>, <a href="https://github.com/YanjieZe/GMR">GitHub</a></li>
+        <li id="ref-3">Bones Studio. BONES-SEED, motion capture data for humanoid robots (2026). <a href="https://huggingface.co/datasets/bones-studio/seed">Data set</a>, <a href="https://bones.studio/">Bones Studio</a></li>
+      </ol>
+      <p class="sources">Motions: BONES-SEED, motion data by Bones Studio. Robot models: AgiBot, Booster Robotics, EngineAI, Fourier, HighTorque, Leju, the Beijing humanoid robot centre (Tiangong) and Unitree, through GMR and the makers' repositories. Typefaces: Geist and Geist Mono, SIL Open Font License. Equations: KaTeX, MIT License.</p>
+    </section>
+  </main>
+  <script src="cross-data.js"></script>
+  <script src="cross.js"></script>
+</body>
+</html>

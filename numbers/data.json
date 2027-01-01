@@ -1,0 +1,3424 @@
+{
+ "results": {
+  "x2": {
+   "lafan": {
+    "sim": {
+     "done": 242,
+     "upright": 242,
+     "of": 282,
+     "clips": 47,
+     "draws": [
+      40,
+      41,
+      39,
+      40,
+      41,
+      41
+     ],
+     "joint_deg": 4.939356706799092,
+     "world_cm": 27.779133365575554,
+     "early": [
+      12,
+      40
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.346380000001204,
+     "typical": 1.8674442500010713,
+     "types": {
+      "Aiming and stumbling": [
+       39,
+       42
+      ],
+      "Jumping, dancing, fighting": [
+       59,
+       72
+      ],
+      "Running and obstacles": [
+       58,
+       72
+      ],
+      "Walking": [
+       86,
+       96
+      ]
+     }
+    },
+    "first": {
+     "done": 120,
+     "upright": 120,
+     "of": 141,
+     "clips": 47,
+     "draws": [
+      40,
+      41,
+      39,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 4.971572209939768,
+     "world_cm": 27.4703261328841,
+     "early": [
+      5,
+      21
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.346380000001204,
+     "typical": 1.8664649999999838,
+     "types": {
+      "Aiming and stumbling": [
+       20,
+       21
+      ],
+      "Jumping, dancing, fighting": [
+       28,
+       36
+      ],
+      "Running and obstacles": [
+       29,
+       36
+      ],
+      "Walking": [
+       43,
+       48
+      ]
+     }
+    },
+    "again": {
+     "done": 120,
+     "upright": 120,
+     "of": 141,
+     "clips": 47,
+     "draws": [
+      40,
+      41,
+      39,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 4.971538377676393,
+     "world_cm": 27.470044176537527,
+     "early": [
+      5,
+      21
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 6.004359000000292,
+     "typical": 2.6552090000011574,
+     "types": {
+      "Aiming and stumbling": [
+       20,
+       21
+      ],
+      "Jumping, dancing, fighting": [
+       28,
+       36
+      ],
+      "Running and obstacles": [
+       29,
+       36
+      ],
+      "Walking": [
+       43,
+       48
+      ]
+     }
+    },
+    "hard": {
+     "done": 218,
+     "upright": 218,
+     "of": 282,
+     "clips": 47,
+     "draws": [
+      37,
+      40,
+      36,
+      34,
+      33,
+      38
+     ],
+     "joint_deg": 5.4918671466283975,
+     "world_cm": 33.27475398264876,
+     "early": [
+      21,
+      64
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 12.849348999999677,
+     "typical": 4.12677475000045,
+     "types": {
+      "Aiming and stumbling": [
+       33,
+       42
+      ],
+      "Jumping, dancing, fighting": [
+       56,
+       72
+      ],
+      "Running and obstacles": [
+       51,
+       72
+      ],
+      "Walking": [
+       78,
+       96
+      ]
+     }
+    }
+   },
+   "corpus": {
+    "sim": {
+     "done": 531,
+     "upright": 532,
+     "of": 552,
+     "clips": 92,
+     "draws": [
+      88,
+      87,
+      89,
+      87,
+      91,
+      89
+     ],
+     "joint_deg": 4.259043359282989,
+     "world_cm": 14.80084795226086,
+     "early": [
+      11,
+      20
+     ],
+     "head": 1,
+     "over": 0,
+     "slowest": 4.248426000000194,
+     "typical": 1.8210069999999856
+    },
+    "first": {
+     "done": 264,
+     "upright": 264,
+     "of": 276,
+     "clips": 92,
+     "draws": [
+      88,
+      87,
+      89,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 4.328804646533857,
+     "world_cm": 14.16601343790537,
+     "early": [
+      7,
+      12
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.248426000000194,
+     "typical": 1.7587302499997293
+    },
+    "again": {
+     "done": 264,
+     "upright": 264,
+     "of": 276,
+     "clips": 92,
+     "draws": [
+      88,
+      87,
+      89,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 4.328804646533857,
+     "world_cm": 14.16601343790537,
+     "early": [
+      7,
+      12
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.100959999998821,
+     "typical": 2.5629185000015653
+    },
+    "hard": {
+     "done": 526,
+     "upright": 527,
+     "of": 552,
+     "clips": 92,
+     "draws": [
+      88,
+      89,
+      88,
+      86,
+      88,
+      87
+     ],
+     "joint_deg": 4.660874693129524,
+     "world_cm": 22.39890496613845,
+     "early": [
+      11,
+      25
+     ],
+     "head": 1,
+     "over": 0,
+     "slowest": 14.143328999999927,
+     "typical": 3.9398602500010926
+    }
+   },
+   "floor": {
+    "sim": {
+     "done": 282,
+     "upright": 282,
+     "of": 288,
+     "clips": 48,
+     "draws": [
+      48,
+      46,
+      48,
+      47,
+      46,
+      47
+     ],
+     "joint_deg": 3.7857223000819644,
+     "world_cm": 15.731791432700415,
+     "early": [
+      1,
+      6
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.248465999999951,
+     "typical": 1.8969947500006024
+    },
+    "first": {
+     "done": 142,
+     "upright": 142,
+     "of": 144,
+     "clips": 48,
+     "draws": [
+      48,
+      46,
+      48,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 3.826314397903621,
+     "world_cm": 16.135793167254178,
+     "early": [
+      0,
+      2
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.058791000000284,
+     "typical": 1.8816682499993576
+    },
+    "again": {
+     "done": 142,
+     "upright": 142,
+     "of": 144,
+     "clips": 48,
+     "draws": [
+      48,
+      46,
+      48,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 3.826314397903621,
+     "world_cm": 16.135793167254178,
+     "early": [
+      0,
+      2
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.339115999997034,
+     "typical": 2.717813750000131
+    },
+    "hard": {
+     "done": 274,
+     "upright": 275,
+     "of": 288,
+     "clips": 48,
+     "draws": [
+      45,
+      46,
+      46,
+      46,
+      45,
+      46
+     ],
+     "joint_deg": 4.217614839250219,
+     "world_cm": 17.878179598527172,
+     "early": [
+      1,
+      13
+     ],
+     "head": 1,
+     "over": 0,
+     "slowest": 12.685246000000205,
+     "typical": 4.252832250001504
+    }
+   },
+   "cartwheel": {
+    "sim": {
+     "done": 20,
+     "upright": 20,
+     "of": 24,
+     "clips": 4,
+     "draws": [
+      3,
+      3,
+      3,
+      4,
+      4,
+      3
+     ],
+     "joint_deg": 5.3670819673498285,
+     "world_cm": 20.120665722674428,
+     "early": [
+      0,
+      4
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.237646000000428,
+     "typical": 3.0448072499998924
+    },
+    "first": {
+     "done": 9,
+     "upright": 9,
+     "of": 12,
+     "clips": 4,
+     "draws": [
+      3,
+      3,
+      3,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 5.490404561252378,
+     "world_cm": 19.783880608461036,
+     "early": [
+      0,
+      3
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.9598050000000384,
+     "typical": 3.0482637499998355
+    },
+    "again": {
+     "done": 9,
+     "upright": 9,
+     "of": 12,
+     "clips": 4,
+     "draws": [
+      3,
+      3,
+      3,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 5.490404561252378,
+     "world_cm": 19.783880608461036,
+     "early": [
+      0,
+      3
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.130494999999623,
+     "typical": 3.0758027499999674
+    },
+    "hard": {
+     "done": 22,
+     "upright": 22,
+     "of": 24,
+     "clips": 4,
+     "draws": [
+      4,
+      3,
+      4,
+      4,
+      3,
+      4
+     ],
+     "joint_deg": 6.110862845647736,
+     "world_cm": 26.30072692920939,
+     "early": [
+      0,
+      2
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 14.14394999999935,
+     "typical": 4.9585354999996945
+    }
+   },
+   "handstand": {
+    "sim": {
+     "done": 24,
+     "upright": 41,
+     "of": 54,
+     "clips": 9,
+     "draws": [
+      4,
+      3,
+      6,
+      3,
+      4,
+      4
+     ],
+     "joint_deg": 24.107763396837036,
+     "world_cm": 32.10496013292061,
+     "early": [
+      4,
+      13
+     ],
+     "head": 23,
+     "over": 0,
+     "slowest": 1.8017889999999426,
+     "typical": 0.8399550000000033
+    },
+    "first": {
+     "done": 13,
+     "upright": 22,
+     "of": 27,
+     "clips": 9,
+     "draws": [
+      4,
+      3,
+      6,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 23.751171976660665,
+     "world_cm": 34.43565579178711,
+     "early": [
+      0,
+      5
+     ],
+     "head": 12,
+     "over": 0,
+     "slowest": 1.8017889999999426,
+     "typical": 1.2097129999999456
+    },
+    "again": {
+     "done": 13,
+     "upright": 22,
+     "of": 27,
+     "clips": 9,
+     "draws": [
+      4,
+      3,
+      6,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 23.751171976660665,
+     "world_cm": 34.43565579178711,
+     "early": [
+      0,
+      5
+     ],
+     "head": 12,
+     "over": 0,
+     "slowest": 1.863263999999809,
+     "typical": 1.2483060000003654
+    },
+    "hard": {
+     "done": 0,
+     "upright": 17,
+     "of": 54,
+     "clips": 9,
+     "draws": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 26.481088762566866,
+     "world_cm": 29.87381902030141,
+     "early": [
+      6,
+      37
+     ],
+     "head": 46,
+     "over": 0,
+     "slowest": 8.062337000001918,
+     "typical": 2.8111912499992897
+    }
+   },
+   "flip": {
+    "sim": {
+     "done": 33,
+     "upright": 33,
+     "of": 66,
+     "clips": 11,
+     "draws": [
+      5,
+      6,
+      4,
+      8,
+      6,
+      4
+     ],
+     "joint_deg": 27.25725297499868,
+     "world_cm": 82.4034963519169,
+     "early": [
+      2,
+      33
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.1342929999999,
+     "typical": 1.7551259999999402
+    },
+    "first": {
+     "done": 15,
+     "upright": 15,
+     "of": 33,
+     "clips": 11,
+     "draws": [
+      5,
+      6,
+      4,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 27.489312123738856,
+     "world_cm": 81.63136680890423,
+     "early": [
+      1,
+      18
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.1342929999999,
+     "typical": 1.809131999999991
+    },
+    "again": {
+     "done": 15,
+     "upright": 15,
+     "of": 33,
+     "clips": 11,
+     "draws": [
+      5,
+      6,
+      4,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 27.489312123738856,
+     "world_cm": 81.63136680890423,
+     "early": [
+      1,
+      18
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.032261000000759,
+     "typical": 1.919910499999844
+    },
+    "hard": {
+     "done": 17,
+     "upright": 17,
+     "of": 66,
+     "clips": 11,
+     "draws": [
+      3,
+      2,
+      4,
+      1,
+      4,
+      3
+     ],
+     "joint_deg": 29.479874826567745,
+     "world_cm": 71.94220435780333,
+     "early": [
+      6,
+      49
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 12.35892999999777,
+     "typical": 3.1119605000009543
+    }
+   },
+   "backflip": {
+    "sim": {
+     "done": 28,
+     "upright": 28,
+     "of": 42,
+     "clips": 7,
+     "draws": [
+      4,
+      5,
+      3,
+      7,
+      5,
+      4
+     ],
+     "joint_deg": 26.061367937351967,
+     "world_cm": 37.282508543946136,
+     "early": [
+      1,
+      14
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.1342929999999,
+     "typical": 1.9276240000007938
+    },
+    "first": {
+     "done": 12,
+     "upright": 12,
+     "of": 21,
+     "clips": 7,
+     "draws": [
+      4,
+      5,
+      3,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 26.755920201603047,
+     "world_cm": 33.645748751951714,
+     "early": [
+      1,
+      9
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.1342929999999,
+     "typical": 2.5242985000000218
+    },
+    "again": {
+     "done": 12,
+     "upright": 12,
+     "of": 21,
+     "clips": 7,
+     "draws": [
+      4,
+      5,
+      3,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 26.755920201603047,
+     "world_cm": 33.645748751951714,
+     "early": [
+      1,
+      9
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.032261000000759,
+     "typical": 2.403747499999831
+    },
+    "hard": {
+     "done": 17,
+     "upright": 17,
+     "of": 42,
+     "clips": 7,
+     "draws": [
+      3,
+      2,
+      4,
+      1,
+      4,
+      3
+     ],
+     "joint_deg": 28.353752559059217,
+     "world_cm": 39.35948961569335,
+     "early": [
+      3,
+      25
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 12.35892999999777,
+     "typical": 3.353418000000552
+    }
+   },
+   "frontflip": {
+    "sim": {
+     "done": 5,
+     "upright": 5,
+     "of": 6,
+     "clips": 1,
+     "draws": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+     ],
+     "joint_deg": 24.600642056414518,
+     "world_cm": 225.4606017734456,
+     "early": [
+      0,
+      1
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.1780089999999817,
+     "typical": 1.644739499999659
+    },
+    "first": {
+     "done": 3,
+     "upright": 3,
+     "of": 3,
+     "clips": 1,
+     "draws": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 22.212591234811914,
+     "world_cm": 245.13064782498515,
+     "early": [
+      0,
+      0
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.1780089999999817,
+     "typical": 1.6789780000001642
+    },
+    "again": {
+     "done": 3,
+     "upright": 3,
+     "of": 3,
+     "clips": 1,
+     "draws": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 22.212591234811914,
+     "world_cm": 245.13064782498515,
+     "early": [
+      0,
+      0
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.508728999999988,
+     "typical": 2.246031999998621
+    },
+    "hard": {
+     "done": 0,
+     "upright": 0,
+     "of": 6,
+     "clips": 1,
+     "draws": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 34.4212531203974,
+     "world_cm": 127.0155898856239,
+     "early": [
+      1,
+      6
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 5.391690000001503,
+     "typical": 3.1248340000002983
+    }
+   },
+   "sideflip": {
+    "sim": {
+     "done": 0,
+     "upright": 0,
+     "of": 18,
+     "clips": 3,
+     "draws": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 30.933188369035708,
+     "world_cm": 140.00009943000578,
+     "early": [
+      1,
+      18
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.5281659999997217,
+     "typical": 1.1350685000000027
+    },
+    "first": {
+     "done": 0,
+     "upright": 0,
+     "of": 9,
+     "clips": 3,
+     "draws": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 30.959466905031373,
+     "world_cm": 139.09804860309978,
+     "early": [
+      0,
+      9
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.5281659999997217,
+     "typical": 1.1728189999997696
+    },
+    "again": {
+     "done": 0,
+     "upright": 0,
+     "of": 9,
+     "clips": 3,
+     "draws": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 30.959466905031373,
+     "world_cm": 139.09804860309978,
+     "early": [
+      0,
+      9
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.4769399999987627,
+     "typical": 1.3465344999996631
+    },
+    "hard": {
+     "done": 0,
+     "upright": 0,
+     "of": 18,
+     "clips": 3,
+     "draws": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 30.460367352811097,
+     "world_cm": 129.61074358011973,
+     "early": [
+      2,
+      18
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 10.157484999997024,
+     "typical": 2.546676499999734
+    }
+   }
+  },
+  "t2": {
+   "lafan": {
+    "sim": {
+     "done": 268,
+     "upright": 268,
+     "of": 282,
+     "clips": 47,
+     "draws": [
+      46,
+      44,
+      42,
+      45,
+      46,
+      45
+     ],
+     "joint_deg": 3.0523517333763777,
+     "world_cm": 23.302511236306984,
+     "early": [
+      4,
+      14
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.3227499999988197,
+     "typical": 1.3884587500001544,
+     "types": {
+      "Aiming and stumbling": [
+       40,
+       42
+      ],
+      "Jumping, dancing, fighting": [
+       71,
+       72
+      ],
+      "Running and obstacles": [
+       62,
+       72
+      ],
+      "Walking": [
+       95,
+       96
+      ]
+     }
+    },
+    "first": {
+     "done": 132,
+     "upright": 132,
+     "of": 141,
+     "clips": 47,
+     "draws": [
+      46,
+      44,
+      42,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 3.1116497608577687,
+     "world_cm": 24.10148730009258,
+     "early": [
+      2,
+      9
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.3227499999988197,
+     "typical": 1.4179640000007154,
+     "types": {
+      "Aiming and stumbling": [
+       20,
+       21
+      ],
+      "Jumping, dancing, fighting": [
+       35,
+       36
+      ],
+      "Running and obstacles": [
+       29,
+       36
+      ],
+      "Walking": [
+       48,
+       48
+      ]
+     }
+    },
+    "again": {
+     "done": 132,
+     "upright": 132,
+     "of": 141,
+     "clips": 47,
+     "draws": [
+      46,
+      44,
+      42,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 3.1116497608577687,
+     "world_cm": 24.10148730009258,
+     "early": [
+      2,
+      9
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.4720400000001206,
+     "typical": 2.1096909999993585,
+     "types": {
+      "Aiming and stumbling": [
+       20,
+       21
+      ],
+      "Jumping, dancing, fighting": [
+       35,
+       36
+      ],
+      "Running and obstacles": [
+       29,
+       36
+      ],
+      "Walking": [
+       48,
+       48
+      ]
+     }
+    },
+    "hard": {
+     "done": 247,
+     "upright": 247,
+     "of": 282,
+     "clips": 47,
+     "draws": [
+      44,
+      42,
+      39,
+      39,
+      41,
+      42
+     ],
+     "joint_deg": 3.699763334968746,
+     "world_cm": 29.54036191218052,
+     "early": [
+      7,
+      35
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 15.582975000000943,
+     "typical": 3.4430494999995176,
+     "types": {
+      "Aiming and stumbling": [
+       38,
+       42
+      ],
+      "Jumping, dancing, fighting": [
+       66,
+       72
+      ],
+      "Running and obstacles": [
+       49,
+       72
+      ],
+      "Walking": [
+       94,
+       96
+      ]
+     }
+    }
+   },
+   "corpus": {
+    "sim": {
+     "done": 441,
+     "upright": 441,
+     "of": 492,
+     "clips": 82,
+     "draws": [
+      73,
+      74,
+      74,
+      70,
+      76,
+      74
+     ],
+     "joint_deg": 3.9731141031488995,
+     "world_cm": 23.6038998887911,
+     "early": [
+      26,
+      51
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.451056999999814,
+     "typical": 1.4664674999997906
+    },
+    "first": {
+     "done": 221,
+     "upright": 221,
+     "of": 246,
+     "clips": 82,
+     "draws": [
+      73,
+      74,
+      74,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 3.9267886073531084,
+     "world_cm": 24.196004312397296,
+     "early": [
+      10,
+      25
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.442420000000169,
+     "typical": 1.449776250000312
+    },
+    "again": {
+     "done": 221,
+     "upright": 221,
+     "of": 246,
+     "clips": 82,
+     "draws": [
+      73,
+      74,
+      74,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 3.9267886073531084,
+     "world_cm": 24.196004312397296,
+     "early": [
+      10,
+      25
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.541727000001217,
+     "typical": 2.1546954999999146
+    },
+    "hard": {
+     "done": 416,
+     "upright": 416,
+     "of": 492,
+     "clips": 82,
+     "draws": [
+      70,
+      70,
+      68,
+      71,
+      70,
+      67
+     ],
+     "joint_deg": 4.6772598220089465,
+     "world_cm": 28.15015382348301,
+     "early": [
+      37,
+      76
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 12.810264000000515,
+     "typical": 3.410356249997193
+    }
+   },
+   "floor": {
+    "sim": {
+     "done": 271,
+     "upright": 271,
+     "of": 288,
+     "clips": 48,
+     "draws": [
+      45,
+      45,
+      45,
+      47,
+      44,
+      45
+     ],
+     "joint_deg": 3.4452135346240373,
+     "world_cm": 15.030145976850154,
+     "early": [
+      3,
+      17
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.607915999999989,
+     "typical": 1.5621620000008107
+    },
+    "first": {
+     "done": 135,
+     "upright": 135,
+     "of": 144,
+     "clips": 48,
+     "draws": [
+      45,
+      45,
+      45,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 3.438556576449692,
+     "world_cm": 14.527966906315282,
+     "early": [
+      1,
+      9
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.607915999999989,
+     "typical": 1.608628999999695
+    },
+    "again": {
+     "done": 135,
+     "upright": 135,
+     "of": 144,
+     "clips": 48,
+     "draws": [
+      45,
+      45,
+      45,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 3.438556576449692,
+     "world_cm": 14.527966906315282,
+     "early": [
+      1,
+      9
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.6559460000002986,
+     "typical": 2.3803889999998162
+    },
+    "hard": {
+     "done": 265,
+     "upright": 265,
+     "of": 288,
+     "clips": 48,
+     "draws": [
+      44,
+      45,
+      42,
+      46,
+      43,
+      45
+     ],
+     "joint_deg": 3.9117683987876237,
+     "world_cm": 17.805923824824966,
+     "early": [
+      5,
+      23
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 13.627733999999947,
+     "typical": 3.700711250001376
+    }
+   },
+   "cartwheel": {
+    "sim": {
+     "done": 42,
+     "upright": 42,
+     "of": 48,
+     "clips": 8,
+     "draws": [
+      7,
+      7,
+      6,
+      7,
+      7,
+      8
+     ],
+     "joint_deg": 4.842220215377489,
+     "world_cm": 24.210415966707135,
+     "early": [
+      0,
+      6
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.6543830000006494,
+     "typical": 2.057085000000125
+    },
+    "first": {
+     "done": 20,
+     "upright": 20,
+     "of": 24,
+     "clips": 8,
+     "draws": [
+      7,
+      7,
+      6,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 4.920796493231148,
+     "world_cm": 23.989473473538002,
+     "early": [
+      0,
+      4
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.6543830000006494,
+     "typical": 1.8890872499996991
+    },
+    "again": {
+     "done": 20,
+     "upright": 20,
+     "of": 24,
+     "clips": 8,
+     "draws": [
+      7,
+      7,
+      6,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 4.920796493231148,
+     "world_cm": 23.989473473538002,
+     "early": [
+      0,
+      4
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 4.555171000000691,
+     "typical": 2.3103047500001583
+    },
+    "hard": {
+     "done": 45,
+     "upright": 45,
+     "of": 48,
+     "clips": 8,
+     "draws": [
+      7,
+      8,
+      8,
+      7,
+      8,
+      7
+     ],
+     "joint_deg": 4.880212305722235,
+     "world_cm": 27.695540938736592,
+     "early": [
+      0,
+      3
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 9.716440000000048,
+     "typical": 3.916558999999875
+    }
+   },
+   "handstand": {
+    "sim": {
+     "done": 8,
+     "upright": 8,
+     "of": 48,
+     "clips": 8,
+     "draws": [
+      3,
+      1,
+      1,
+      0,
+      1,
+      2
+     ],
+     "joint_deg": 9.221207825469552,
+     "world_cm": 27.921557522438167,
+     "early": [
+      16,
+      40
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.7371869999995866,
+     "typical": 1.504080499999949
+    },
+    "first": {
+     "done": 5,
+     "upright": 5,
+     "of": 24,
+     "clips": 8,
+     "draws": [
+      3,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 9.427696631046462,
+     "world_cm": 28.240190069356537,
+     "early": [
+      7,
+      19
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 2.9457739999996235,
+     "typical": 1.4925864999998373
+    },
+    "again": {
+     "done": 5,
+     "upright": 5,
+     "of": 24,
+     "clips": 8,
+     "draws": [
+      3,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 9.427696631046462,
+     "world_cm": 28.240190069356537,
+     "early": [
+      7,
+      19
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.373266000000541,
+     "typical": 2.36269999999994
+    },
+    "hard": {
+     "done": 1,
+     "upright": 1,
+     "of": 48,
+     "clips": 8,
+     "draws": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "joint_deg": 8.853896234529149,
+     "world_cm": 28.73341144418123,
+     "early": [
+      18,
+      47
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 8.472888000000012,
+     "typical": 4.0572262500000456
+    }
+   },
+   "flip": {
+    "sim": {
+     "done": 5,
+     "upright": 5,
+     "of": 66,
+     "clips": 11,
+     "draws": [
+      0,
+      1,
+      2,
+      0,
+      1,
+      1
+     ],
+     "joint_deg": 7.274164942369676,
+     "world_cm": 30.064844209667534,
+     "early": [
+      0,
+      61
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.555297000000124,
+     "typical": 1.6608992500000141
+    },
+    "first": {
+     "done": 3,
+     "upright": 3,
+     "of": 33,
+     "clips": 11,
+     "draws": [
+      0,
+      1,
+      2,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 7.091730166701278,
+     "world_cm": 29.15739815120142,
+     "early": [
+      0,
+      30
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.555297000000124,
+     "typical": 1.5183624999999257
+    },
+    "again": {
+     "done": 3,
+     "upright": 3,
+     "of": 33,
+     "clips": 11,
+     "draws": [
+      0,
+      1,
+      2,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 7.091730166701278,
+     "world_cm": 29.15739815120142,
+     "early": [
+      0,
+      30
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.4283200000002623,
+     "typical": 2.2496890000000547
+    },
+    "hard": {
+     "done": 3,
+     "upright": 3,
+     "of": 66,
+     "clips": 11,
+     "draws": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "joint_deg": 7.715242630519408,
+     "world_cm": 38.90567471473156,
+     "early": [
+      1,
+      63
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 9.601287999999819,
+     "typical": 3.591882749999886
+    }
+   },
+   "backflip": {
+    "sim": {
+     "done": 3,
+     "upright": 3,
+     "of": 42,
+     "clips": 7,
+     "draws": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ],
+     "joint_deg": 7.721176672675067,
+     "world_cm": 17.04580104600292,
+     "early": [
+      0,
+      39
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.555297000000124,
+     "typical": 1.6608992500000141
+    },
+    "first": {
+     "done": 2,
+     "upright": 2,
+     "of": 21,
+     "clips": 7,
+     "draws": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 7.535849276322892,
+     "world_cm": 16.410204773602093,
+     "early": [
+      0,
+      19
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.555297000000124,
+     "typical": 1.527203000000199
+    },
+    "again": {
+     "done": 2,
+     "upright": 2,
+     "of": 21,
+     "clips": 7,
+     "draws": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 7.535849276322892,
+     "world_cm": 16.410204773602093,
+     "early": [
+      0,
+      19
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.4283200000002623,
+     "typical": 2.3059890000000083
+    },
+    "hard": {
+     "done": 0,
+     "upright": 0,
+     "of": 42,
+     "clips": 7,
+     "draws": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 7.6367637122454,
+     "world_cm": 21.425366268003934,
+     "early": [
+      0,
+      42
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 9.068435000000097,
+     "typical": 3.591882749999886
+    }
+   },
+   "frontflip": {
+    "sim": {
+     "done": 0,
+     "upright": 0,
+     "of": 6,
+     "clips": 1,
+     "draws": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 5.989935393743582,
+     "world_cm": 55.30461981804592,
+     "early": [
+      0,
+      6
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 2.7457489999997975,
+     "typical": 1.3950435000000816
+    },
+    "first": {
+     "done": 0,
+     "upright": 0,
+     "of": 3,
+     "clips": 1,
+     "draws": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 5.741590463336154,
+     "world_cm": 50.76430126879452,
+     "early": [
+      0,
+      3
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 2.7457489999997975,
+     "typical": 1.3850079999997433
+    },
+    "again": {
+     "done": 0,
+     "upright": 0,
+     "of": 3,
+     "clips": 1,
+     "draws": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 5.741590463336154,
+     "world_cm": 50.76430126879452,
+     "early": [
+      0,
+      3
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 2.933410000000025,
+     "typical": 1.431214000000125
+    },
+    "hard": {
+     "done": 0,
+     "upright": 0,
+     "of": 6,
+     "clips": 1,
+     "draws": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 6.729903650585598,
+     "world_cm": 74.01659442489067,
+     "early": [
+      0,
+      6
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 5.239554000000091,
+     "typical": 2.8711547499999934
+    }
+   },
+   "sideflip": {
+    "sim": {
+     "done": 2,
+     "upright": 2,
+     "of": 18,
+     "clips": 3,
+     "draws": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+     ],
+     "joint_deg": 6.6592140878658,
+     "world_cm": 52.02935305542549,
+     "early": [
+      0,
+      16
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.1291170000000146,
+     "typical": 2.1880777499998505
+    },
+    "first": {
+     "done": 1,
+     "upright": 1,
+     "of": 9,
+     "clips": 3,
+     "draws": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 6.505498812039223,
+     "world_cm": 51.698548326402175,
+     "early": [
+      0,
+      8
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.1009540000006552,
+     "typical": 1.544992499999509
+    },
+    "again": {
+     "done": 1,
+     "upright": 1,
+     "of": 9,
+     "clips": 3,
+     "draws": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+     ],
+     "joint_deg": 6.505498812039223,
+     "world_cm": 51.698548326402175,
+     "early": [
+      0,
+      8
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 3.1122459999999297,
+     "typical": 1.5620789999997164
+    },
+    "hard": {
+     "done": 3,
+     "upright": 3,
+     "of": 18,
+     "clips": 3,
+     "draws": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+     ],
+     "joint_deg": 8.226806433136703,
+     "world_cm": 67.98942118704299,
+     "early": [
+      1,
+      15
+     ],
+     "head": 0,
+     "over": 0,
+     "slowest": 9.601287999999819,
+     "typical": 4.248556000000015
+    }
+   }
+  }
+ },
+ "films": {
+  "run": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 4.8985582629704645,
+   "world_cm": 86.4957532918716,
+   "clip": "run1_subject5_f004800"
+  },
+  "hop": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 5.567369499662681,
+   "world_cm": 27.00884909555013,
+   "clip": "jumps1_subject5_f000000"
+  },
+  "fight": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 4.422497352097162,
+   "world_cm": 23.55096055939782,
+   "clip": "fight1_subject5_f003600"
+  },
+  "dance": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 4.114078275106149,
+   "world_cm": 22.97564211735221,
+   "clip": "dance2_subject5_f003300"
+  },
+  "getup": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 4.522011877172579,
+   "world_cm": 29.90506910164405,
+   "clip": "fallandgetup1_subject5_f003600"
+  },
+  "crouch": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 3.881290754329265,
+   "world_cm": 42.59950483824226,
+   "clip": "obstacles6_subject5_f002700"
+  },
+  "compare_ours": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 4.919718978438743,
+   "world_cm": 68.03879638301427,
+   "clip": "run1_subject5_f000000"
+  },
+  "crawl": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 3.3693448685164964,
+   "world_cm": 20.395158650521264,
+   "clip": "ground1_subject5_f000300"
+  },
+  "crawlturn": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 3.5693911960708467,
+   "world_cm": 7.708841593605634,
+   "clip": "ground1_subject5_f001500"
+  },
+  "roll": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 4.924395365889437,
+   "world_cm": 10.607243909881934,
+   "clip": "ground2_subject3_f003600"
+  },
+  "rollback": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 4.745322208915306,
+   "world_cm": 7.411785045171084,
+   "clip": "ground2_subject3_f002400"
+  },
+  "risefromside": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 3.1193741810282516,
+   "world_cm": 8.222720490456611,
+   "clip": "fallandgetup2_subject2_f002400"
+  },
+  "risefromfloor": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 4.924395365889437,
+   "world_cm": 10.607243909881934,
+   "clip": "ground2_subject3_f003600"
+  },
+  "cartwheel": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 4.227117966467459,
+   "world_cm": 13.3139634154189
+  },
+  "cartwheel2": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 3.9141677356707647,
+   "world_cm": 10.545661833566864
+  },
+  "cartwheel3": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 5.689839283470865,
+   "world_cm": 39.60350034368623
+  },
+  "backflip": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 25.63885877293884,
+   "world_cm": 36.63124037357485
+  },
+  "backflip2": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 19.74696251192117,
+   "world_cm": 25.704729189244418
+  },
+  "frontflip": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 22.30178018066496,
+   "world_cm": 231.3383733100272
+  },
+  "t2_run": {
+   "robot": "t2",
+   "finished": true,
+   "joint_deg": 6.316790752726932,
+   "world_cm": 89.1132862648539,
+   "clip": "run1_subject5_f004800"
+  },
+  "t2_dance": {
+   "robot": "t2",
+   "finished": true,
+   "joint_deg": 2.87020083145134,
+   "world_cm": 13.915225837525677,
+   "clip": "dance2_subject5_f003300"
+  },
+  "t2_getup": {
+   "robot": "t2",
+   "finished": true,
+   "joint_deg": 2.4715216870514887,
+   "world_cm": 7.4095371574838715,
+   "clip": "fallandgetup2_subject2_f001200"
+  },
+  "t2_roll": {
+   "robot": "t2",
+   "finished": true,
+   "joint_deg": 3.8580604165403165,
+   "world_cm": 10.65541330417221,
+   "clip": "ground2_subject3_f003600"
+  },
+  "t2_cartwheel": {
+   "robot": "t2",
+   "finished": true,
+   "joint_deg": 3.721297854499028,
+   "world_cm": 14.287690486336935
+  },
+  "t2_fight": {
+   "robot": "t2",
+   "finished": true,
+   "joint_deg": 2.4216346543556555,
+   "world_cm": 21.752776982168452,
+   "clip": "fight1_subject5_f003600"
+  },
+  "compare_net": {
+   "robot": "x2",
+   "finished": true,
+   "joint_deg": 8.135906960344128,
+   "world_cm": 73.06353647838522,
+   "clip": "run1_subject5_f000000"
+  }
+ },
+ "time": {
+  "steps": 78927,
+  "p50": 1.497509000000008,
+  "p99": 2.008980739999912,
+  "max": 3.321567999999997,
+  "over": 0,
+  "ticks": [
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "hist": [
+   318,
+   1775,
+   38159,
+   37867,
+   678,
+   115,
+   15,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ]
+ },
+ "plan": {
+  "ms": 200,
+  "pelvis_cm": 0.9025247632287798,
+  "samples": 56272
+ },
+ "net": {
+  "lafan": {
+   "sim": {
+    "done": 273,
+    "upright": 273,
+    "of": 282,
+    "clips": 47,
+    "draws": [
+     45,
+     46,
+     46,
+     45,
+     46,
+     45
+    ],
+    "joint_deg": 9.526023723819767,
+    "world_cm": 70.35568065707845,
+    "early": [
+     1,
+     9
+    ],
+    "head": 0,
+    "over": 0,
+    "slowest": 8.21839099999977,
+    "typical": 4.258467749999273,
+    "types": {
+     "Aiming and stumbling": [
+      42,
+      42
+     ],
+     "Jumping, dancing, fighting": [
+      72,
+      72
+     ],
+     "Running and obstacles": [
+      63,
+      72
+     ],
+     "Walking": [
+      96,
+      96
+     ]
+    }
+   },
+   "hard": {
+    "done": 269,
+    "upright": 269,
+    "of": 282,
+    "clips": 47,
+    "draws": [
+     44,
+     45,
+     44,
+     45,
+     45,
+     46
+    ],
+    "joint_deg": 9.771969748427182,
+    "world_cm": 76.25073514218221,
+    "early": [
+     2,
+     13
+    ],
+    "head": 0,
+    "over": 902,
+    "slowest": 39.25079699999978,
+    "typical": 9.835269500000354,
+    "types": {
+     "Aiming and stumbling": [
+      42,
+      42
+     ],
+     "Jumping, dancing, fighting": [
+      72,
+      72
+     ],
+     "Running and obstacles": [
+      62,
+      72
+     ],
+     "Walking": [
+      93,
+      96
+     ]
+    }
+   }
+  },
+  "corpus": {
+   "sim": {
+    "done": 539,
+    "upright": 539,
+    "of": 552,
+    "clips": 92,
+    "draws": [
+     90,
+     90,
+     90,
+     89,
+     90,
+     90
+    ],
+    "joint_deg": 8.93050522494666,
+    "world_cm": 24.49940016326753,
+    "early": [
+     7,
+     13
+    ],
+    "head": 0,
+    "over": 0,
+    "slowest": 9.560957999999786,
+    "typical": 4.302129749999661
+   },
+   "hard": {
+    "done": 539,
+    "upright": 539,
+    "of": 552,
+    "clips": 92,
+    "draws": [
+     90,
+     90,
+     90,
+     89,
+     90,
+     90
+    ],
+    "joint_deg": 9.06683114565367,
+    "world_cm": 27.70844379972323,
+    "early": [
+     7,
+     13
+    ],
+    "head": 0,
+    "over": 838,
+    "slowest": 28.154947000000874,
+    "typical": 9.06585200000487
+   }
+  },
+  "floor": {
+   "sim": {
+    "done": 278,
+    "upright": 278,
+    "of": 288,
+    "clips": 48,
+    "draws": [
+     47,
+     47,
+     46,
+     48,
+     45,
+     45
+    ],
+    "joint_deg": 15.0602927090072,
+    "world_cm": 43.98940902685676,
+    "early": [
+     3,
+     10
+    ],
+    "head": 0,
+    "over": 0,
+    "slowest": 8.684053999999719,
+    "typical": 4.9085617499999294
+   },
+   "hard": {
+    "done": 280,
+    "upright": 280,
+    "of": 288,
+    "clips": 48,
+    "draws": [
+     47,
+     46,
+     47,
+     47,
+     46,
+     47
+    ],
+    "joint_deg": 14.783146156558052,
+    "world_cm": 45.10355087991077,
+    "early": [
+     1,
+     8
+    ],
+    "head": 0,
+    "over": 356,
+    "slowest": 26.54529400001593,
+    "typical": 9.40376700000023
+   }
+  }
+ },
+ "both": {
+  "runs": 236,
+  "ours": {
+   "joint_deg": 4.331867167460108,
+   "world_cm": 28.15677097895563
+  },
+  "net": {
+   "joint_deg": 9.388585635699712,
+   "world_cm": 70.4653839443732
+  }
+ },
+ "both_hard": {
+  "runs": 209,
+  "ours": {
+   "joint_deg": 4.647360780291246,
+   "world_cm": 34.52807562272208
+  },
+  "net": {
+   "joint_deg": 9.333285646451396,
+   "world_cm": 73.19794426751662
+  }
+ },
+ "estimate": {
+  "runs": 141,
+  "place_cm": [
+   [
+    2.011,
+    1.964,
+    1.852,
+    1.593,
+    1.934,
+    2.135,
+    2.295,
+    2.424,
+    2.604,
+    2.548,
+    2.502,
+    2.583,
+    2.745,
+    2.605,
+    2.548,
+    2.842,
+    2.701,
+    2.747,
+    3.174,
+    3.132,
+    3.051,
+    3.237,
+    3.404,
+    3.57,
+    4.044,
+    4.196,
+    4.141,
+    4.077,
+    3.516,
+    3.677,
+    3.695,
+    3.51,
+    3.756,
+    3.783,
+    3.708,
+    3.615,
+    3.848,
+    3.813,
+    4.124,
+    4.208,
+    4.216,
+    4.083,
+    4.053,
+    4.152,
+    4.163,
+    3.868,
+    4.269,
+    4.262,
+    4.392,
+    4.13
+   ],
+   [
+    4.143,
+    4.237,
+    4.542,
+    5.384,
+    5.595,
+    5.574,
+    5.842,
+    6.323,
+    6.735,
+    7.206,
+    7.807,
+    8.399,
+    8.623,
+    8.431,
+    7.962,
+    8.079,
+    8.406,
+    8.735,
+    8.566,
+    9.346,
+    9.761,
+    10.353,
+    10.657,
+    11.441,
+    11.889,
+    12.067,
+    11.907,
+    12.305,
+    11.865,
+    12.475,
+    12.07,
+    11.692,
+    12.182,
+    12.026,
+    11.854,
+    12.213,
+    12.434,
+    14.113,
+    14.453,
+    14.897,
+    15.251,
+    15.849,
+    16.278,
+    15.746,
+    16.04,
+    16.425,
+    16.739,
+    16.904,
+    16.899,
+    17.27
+   ],
+   [
+    5.72,
+    7.793,
+    9.618,
+    10.132,
+    12.988,
+    15.877,
+    17.211,
+    19.638,
+    20.968,
+    23.48,
+    22.981,
+    23.584,
+    24.245,
+    23.953,
+    24.999,
+    25.215,
+    27.267,
+    28.886,
+    31.057,
+    31.141,
+    31.088,
+    33.043,
+    35.587,
+    38.546,
+    39.366,
+    40.924,
+    42.056,
+    45.084,
+    44.894,
+    45.911,
+    46.558,
+    46.387,
+    45.698,
+    46.636,
+    46.04,
+    46.28,
+    45.267,
+    44.587,
+    43.708,
+    45.557,
+    48.72,
+    48.998,
+    49.162,
+    51.07,
+    54.489,
+    54.955,
+    55.09,
+    58.259,
+    58.922,
+    58.778
+   ]
+  ],
+  "height_mm": [
+   [
+    0.628,
+    0.202,
+    0.132,
+    0.073,
+    0.063,
+    0.105,
+    0.074,
+    0.066,
+    0.071,
+    0.065,
+    0.079,
+    0.073,
+    0.071,
+    0.097,
+    0.09,
+    0.051,
+    0.054,
+    0.09,
+    0.094,
+    0.079,
+    0.136,
+    0.099,
+    0.073,
+    0.085,
+    0.118,
+    0.128,
+    0.127,
+    0.078,
+    0.068,
+    0.055,
+    0.058,
+    0.093,
+    0.089,
+    0.059,
+    0.095,
+    0.077,
+    0.092,
+    0.079,
+    0.093,
+    0.14,
+    0.087,
+    0.061,
+    0.119,
+    0.12,
+    0.106,
+    0.095,
+    0.058,
+    0.089,
+    0.126,
+    0.093
+   ],
+   [
+    3.297,
+    0.778,
+    0.719,
+    0.514,
+    0.47,
+    0.483,
+    0.473,
+    0.469,
+    0.394,
+    0.358,
+    0.381,
+    0.492,
+    0.403,
+    0.489,
+    0.485,
+    0.508,
+    0.429,
+    0.424,
+    0.424,
+    0.425,
+    0.573,
+    0.46,
+    0.474,
+    0.572,
+    0.634,
+    0.631,
+    0.618,
+    0.517,
+    0.495,
+    0.506,
+    0.56,
+    0.503,
+    0.662,
+    0.477,
+    0.531,
+    0.555,
+    0.497,
+    0.505,
+    0.546,
+    0.584,
+    0.691,
+    0.46,
+    0.517,
+    0.676,
+    0.633,
+    0.493,
+    0.416,
+    0.573,
+    0.565,
+    0.499
+   ],
+   [
+    8.213,
+    2.927,
+    2.225,
+    1.713,
+    1.669,
+    1.512,
+    1.835,
+    1.585,
+    1.361,
+    1.072,
+    1.273,
+    1.508,
+    1.529,
+    1.47,
+    1.435,
+    1.34,
+    1.64,
+    1.246,
+    1.216,
+    1.559,
+    1.465,
+    1.825,
+    1.873,
+    1.556,
+    2.067,
+    1.346,
+    1.581,
+    1.544,
+    1.503,
+    1.558,
+    1.869,
+    1.514,
+    1.651,
+    1.616,
+    1.517,
+    1.545,
+    1.554,
+    1.428,
+    1.333,
+    1.597,
+    1.899,
+    1.555,
+    1.38,
+    1.675,
+    1.665,
+    1.84,
+    1.479,
+    1.566,
+    1.413,
+    1.589
+   ]
+  ],
+  "last": 120
+ },
+ "horizon": {
+  "16": 55301,
+  "19": 78,
+  "20": 7405
+ },
+ "lag_ticks": 1.0,
+ "limit_knee": {
+  "x2": [
+   11.936
+  ],
+  "t2": [
+   20.944
+  ]
+ },
+ "torque": {
+  "x2": [
+   0.6,
+   2.6,
+   4.8,
+   24.0,
+   36.0,
+   48.0,
+   120.0
+  ],
+  "t2": [
+   22.0,
+   60.0,
+   72.0,
+   74.0,
+   132.0,
+   135.0,
+   138.0,
+   144.0
+  ]
+ },
+ "landing": {
+  "feet": 9,
+  "touch": 19
+ },
+ "handstand": {
+  "head": [
+   0.22126436781609196,
+   0.4772727272727273
+  ],
+  "stays": 17,
+  "falls": 13
+ },
+ "net_time": {
+  "steps": 41224,
+  "p50": 3.250194999999678,
+  "max": 6.452760000000168,
+  "late": [
+   0.9873859887444207,
+   0.012614011255579274,
+   0.0
+  ]
+ },
+ "mass": {
+  "x2": 41.97,
+  "t2": 41.99
+ },
+ "why": {
+  "of": 48,
+  "others": [
+   [
+    "PD control",
+    0
+   ],
+   [
+    "Centroidal MPC + QP",
+    1
+   ],
+   [
+    "iLQR + MuJoCo",
+    10
+   ],
+   [
+    "Ours",
+    42
+   ]
+  ],
+  "rules": [
+   [
+    "Planner alone",
+    0
+   ],
+   [
+    "+ capture point",
+    19
+   ],
+   [
+    "+ foot placement",
+    27
+   ],
+   [
+    "+ braking, foot spacing",
+    36
+   ],
+   [
+    "All rules",
+    42
+   ]
+  ],
+  "versions": [
+   [
+    0.4,
+    0,
+    0
+   ],
+   [
+    4.5,
+    0,
+    0
+   ],
+   [
+    4.9,
+    0,
+    0
+   ],
+   [
+    6.2,
+    0,
+    0
+   ],
+   [
+    7.6,
+    1,
+    0
+   ],
+   [
+    8.1,
+    1,
+    0
+   ],
+   [
+    8.5,
+    0,
+    0
+   ],
+   [
+    8.5,
+    1,
+    0
+   ],
+   [
+    8.8,
+    0,
+    0
+   ],
+   [
+    9.2,
+    1,
+    0
+   ],
+   [
+    9.7,
+    0,
+    0
+   ],
+   [
+    10.7,
+    3,
+    0
+   ],
+   [
+    11.1,
+    4,
+    0
+   ],
+   [
+    11.1,
+    4,
+    0
+   ],
+   [
+    11.5,
+    6,
+    0
+   ],
+   [
+    11.6,
+    4,
+    0
+   ],
+   [
+    11.6,
+    7,
+    0
+   ],
+   [
+    12.1,
+    3,
+    0
+   ],
+   [
+    12.1,
+    6,
+    0
+   ],
+   [
+    12.4,
+    3,
+    0
+   ],
+   [
+    12.4,
+    3,
+    0
+   ],
+   [
+    13.0,
+    5,
+    0
+   ],
+   [
+    13.7,
+    12,
+    0
+   ],
+   [
+    14.0,
+    5,
+    0
+   ],
+   [
+    14.1,
+    11,
+    0
+   ],
+   [
+    14.5,
+    8,
+    0
+   ],
+   [
+    14.7,
+    16,
+    0
+   ],
+   [
+    15.2,
+    13,
+    0
+   ],
+   [
+    15.2,
+    13,
+    0
+   ],
+   [
+    17.6,
+    14,
+    0
+   ],
+   [
+    18.2,
+    15,
+    0
+   ],
+   [
+    19.2,
+    11,
+    0
+   ],
+   [
+    19.7,
+    14,
+    0
+   ],
+   [
+    20.0,
+    19,
+    0
+   ],
+   [
+    20.5,
+    24,
+    0
+   ],
+   [
+    20.6,
+    10,
+    0
+   ],
+   [
+    20.7,
+    13,
+    0
+   ],
+   [
+    21.6,
+    14,
+    0
+   ],
+   [
+    22.2,
+    11,
+    0
+   ],
+   [
+    22.3,
+    13,
+    0
+   ],
+   [
+    22.6,
+    12,
+    0
+   ],
+   [
+    22.6,
+    24,
+    0
+   ],
+   [
+    24.1,
+    29,
+    0
+   ],
+   [
+    24.4,
+    12,
+    0
+   ],
+   [
+    25.1,
+    20,
+    0
+   ],
+   [
+    25.6,
+    17,
+    0
+   ],
+   [
+    26.6,
+    16,
+    0
+   ],
+   [
+    26.9,
+    15,
+    0
+   ],
+   [
+    27.6,
+    14,
+    0
+   ],
+   [
+    28.6,
+    29,
+    0
+   ],
+   [
+    29.6,
+    16,
+    0
+   ],
+   [
+    29.6,
+    19,
+    0
+   ],
+   [
+    29.7,
+    33,
+    0
+   ],
+   [
+    29.7,
+    35,
+    0
+   ],
+   [
+    29.7,
+    36,
+    0
+   ],
+   [
+    29.9,
+    33,
+    0
+   ],
+   [
+    30.6,
+    18,
+    0
+   ],
+   [
+    31.0,
+    15,
+    0
+   ],
+   [
+    32.2,
+    20,
+    0
+   ],
+   [
+    32.5,
+    34,
+    0
+   ],
+   [
+    32.6,
+    35,
+    0
+   ],
+   [
+    32.9,
+    36,
+    0
+   ],
+   [
+    33.5,
+    36,
+    0
+   ],
+   [
+    34.0,
+    20,
+    0
+   ],
+   [
+    34.1,
+    20,
+    0
+   ],
+   [
+    34.4,
+    20,
+    0
+   ],
+   [
+    35.4,
+    22,
+    0
+   ],
+   [
+    36.6,
+    36,
+    0
+   ],
+   [
+    36.7,
+    37,
+    0
+   ],
+   [
+    37.2,
+    22,
+    0
+   ],
+   [
+    37.4,
+    29,
+    0
+   ],
+   [
+    37.9,
+    16,
+    0
+   ],
+   [
+    38.1,
+    37,
+    0
+   ],
+   [
+    38.8,
+    43,
+    0
+   ],
+   [
+    39.7,
+    19,
+    0
+   ],
+   [
+    40.1,
+    39,
+    0
+   ],
+   [
+    43.3,
+    42,
+    0
+   ],
+   [
+    43.6,
+    40,
+    0
+   ],
+   [
+    43.6,
+    42,
+    0
+   ],
+   [
+    45.4,
+    43,
+    0
+   ],
+   [
+    45.9,
+    40,
+    0
+   ],
+   [
+    46.9,
+    37,
+    0
+   ],
+   [
+    49.8,
+    39,
+    0
+   ],
+   [
+    50.5,
+    42,
+    0
+   ],
+   [
+    50.8,
+    40,
+    0
+   ],
+   [
+    52.9,
+    40,
+    0
+   ],
+   [
+    54.2,
+    41,
+    0
+   ],
+   [
+    57.7,
+    42,
+    1
+   ],
+   [
+    59.5,
+    41,
+    0
+   ],
+   [
+    59.8,
+    41,
+    0
+   ],
+   [
+    60.0,
+    38,
+    0
+   ],
+   [
+    60.8,
+    41,
+    0
+   ],
+   [
+    61.2,
+    40,
+    0
+   ],
+   [
+    61.7,
+    39,
+    0
+   ],
+   [
+    64.8,
+    39,
+    1
+   ],
+   [
+    65.1,
+    42,
+    1
+   ],
+   [
+    65.4,
+    38,
+    1
+   ],
+   [
+    65.5,
+    42,
+    1
+   ],
+   [
+    67.3,
+    41,
+    1
+   ],
+   [
+    77.4,
+    40,
+    1
+   ],
+   [
+    78.4,
+    36,
+    1
+   ],
+   [
+    78.6,
+    39,
+    1
+   ],
+   [
+    79.9,
+    45,
+    1
+   ],
+   [
+    80.3,
+    41,
+    1
+   ],
+   [
+    80.6,
+    38,
+    1
+   ],
+   [
+    81.2,
+    40,
+    1
+   ],
+   [
+    82.5,
+    40,
+    1
+   ],
+   [
+    85.3,
+    44,
+    1
+   ],
+   [
+    86.2,
+    39,
+    1
+   ],
+   [
+    87.6,
+    36,
+    1
+   ],
+   [
+    87.7,
+    39,
+    1
+   ],
+   [
+    90.7,
+    42,
+    1
+   ],
+   [
+    90.9,
+    38,
+    1
+   ],
+   [
+    91.7,
+    38,
+    1
+   ],
+   [
+    91.8,
+    39,
+    1
+   ],
+   [
+    92.1,
+    37,
+    1
+   ],
+   [
+    98.5,
+    39,
+    1
+   ],
+   [
+    98.5,
+    39,
+    1
+   ]
+  ],
+  "ahead": [
+   [
+    0.08,
+    6
+   ],
+   [
+    0.16,
+    26
+   ],
+   [
+    0.24,
+    39
+   ],
+   [
+    0.32,
+    42
+   ],
+   [
+    0.4,
+    43
+   ],
+   [
+    0.48,
+    42
+   ],
+   [
+    0.64,
+    41
+   ],
+   [
+    0.8,
+    39
+   ]
+  ]
+ },
+ "past_speed": {
+  "x2": 0.000545,
+  "t2": 0.000119
+ },
+ "ros": {
+  "decisions": 500,
+  "typical": 2.0,
+  "slowest": 5.2
+ }
+}

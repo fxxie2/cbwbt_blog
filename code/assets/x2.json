@@ -1,0 +1,449 @@
+{
+ "source": "AgiBot x2_description v1.3.0, contact shapes replaced by capsules",
+ "total_mass": 41.968473,
+ "default_qpos": [
+  0.0,
+  0.0,
+  0.641,
+  1.0,
+  0.0,
+  0.0,
+  0.0,
+  -0.312,
+  0.0,
+  0.0,
+  0.669,
+  -0.363,
+  0.0,
+  -0.312,
+  0.0,
+  0.0,
+  0.669,
+  -0.363,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.2,
+  0.2,
+  0.0,
+  -0.6,
+  0.0,
+  0.0,
+  0.0,
+  0.2,
+  -0.2,
+  0.0,
+  -0.6,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "joints": [
+  {
+   "name": "left_hip_pitch_joint",
+   "kp": 114.80249528091569,
+   "kd": 7.308553841296688,
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.029079811767390686,
+   "frictionloss": 0.3,
+   "range": [
+    -2.704,
+    2.556
+   ]
+  },
+  {
+   "name": "left_hip_roll_joint",
+   "kp": 114.80249528091569,
+   "kd": 7.308553841296688,
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.029079811767390686,
+   "frictionloss": 0.3,
+   "range": [
+    -0.235,
+    2.906
+   ]
+  },
+  {
+   "name": "left_hip_yaw_joint",
+   "kp": 114.80249528091569,
+   "kd": 7.308553841296688,
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.029079811767390686,
+   "frictionloss": 0.3,
+   "range": [
+    -1.8588,
+    3.6041
+   ]
+  },
+  {
+   "name": "left_knee_joint",
+   "kp": 150.0,
+   "kd": 5.0,
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.029079811767390686,
+   "frictionloss": 0.3,
+   "range": [
+    0.0,
+    2.4073
+   ]
+  },
+  {
+   "name": "left_ankle_pitch_joint",
+   "kp": 40.0,
+   "kd": 2.0,
+   "effort": 36.0,
+   "speed": 13.087,
+   "armature": 0.008839999999999999,
+   "frictionloss": 0.3,
+   "range": [
+    -0.803,
+    0.453
+   ]
+  },
+  {
+   "name": "left_ankle_roll_joint",
+   "kp": 40.0,
+   "kd": 2.0,
+   "effort": 24.0,
+   "speed": 15.077,
+   "armature": 0.0031329922324908805,
+   "frictionloss": 0.3,
+   "range": [
+    -0.2967,
+    0.2967
+   ]
+  },
+  {
+   "name": "right_hip_pitch_joint",
+   "kp": 114.80249528091569,
+   "kd": 7.308553841296688,
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.029079811767390686,
+   "frictionloss": 0.3,
+   "range": [
+    -2.704,
+    2.556
+   ]
+  },
+  {
+   "name": "right_hip_roll_joint",
+   "kp": 114.80249528091569,
+   "kd": 7.308553841296688,
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.029079811767390686,
+   "frictionloss": 0.3,
+   "range": [
+    -2.906,
+    0.235
+   ]
+  },
+  {
+   "name": "right_hip_yaw_joint",
+   "kp": 114.80249528091569,
+   "kd": 7.308553841296688,
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.029079811767390686,
+   "frictionloss": 0.3,
+   "range": [
+    -3.6041,
+    1.8588
+   ]
+  },
+  {
+   "name": "right_knee_joint",
+   "kp": 150.0,
+   "kd": 5.0,
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.029079811767390686,
+   "frictionloss": 0.3,
+   "range": [
+    0.0,
+    2.4073
+   ]
+  },
+  {
+   "name": "right_ankle_pitch_joint",
+   "kp": 40.0,
+   "kd": 2.0,
+   "effort": 36.0,
+   "speed": 13.087,
+   "armature": 0.008839999999999999,
+   "frictionloss": 0.3,
+   "range": [
+    -0.803,
+    0.453
+   ]
+  },
+  {
+   "name": "right_ankle_roll_joint",
+   "kp": 40.0,
+   "kd": 2.0,
+   "effort": 24.0,
+   "speed": 15.077,
+   "armature": 0.0031329922324908805,
+   "frictionloss": 0.3,
+   "range": [
+    -0.2967,
+    0.2967
+   ]
+  },
+  {
+   "name": "waist_yaw_joint",
+   "kp": 40.1792,
+   "kd": 2.5579,
+   "effort": 120.0,
+   "speed": 11.936,
+   "armature": 0.029079811767390686,
+   "frictionloss": 0.3,
+   "range": [
+    -3.43,
+    2.2078
+   ]
+  },
+  {
+   "name": "waist_pitch_joint",
+   "kp": 200.0,
+   "kd": 2.0,
+   "effort": 48.0,
+   "speed": 13.088,
+   "armature": 0.0031329922324908805,
+   "frictionloss": 0.3,
+   "range": [
+    -0.314,
+    0.314
+   ]
+  },
+  {
+   "name": "waist_roll_joint",
+   "kp": 200.0,
+   "kd": 2.0,
+   "effort": 48.0,
+   "speed": 13.088,
+   "armature": 0.0031329922324908805,
+   "frictionloss": 0.3,
+   "range": [
+    -0.488,
+    0.488
+   ]
+  },
+  {
+   "name": "left_shoulder_pitch_joint",
+   "kp": 20.0,
+   "kd": 2.0,
+   "effort": 36.0,
+   "speed": 13.088,
+   "armature": 0.008839999999999999,
+   "frictionloss": 0.0,
+   "range": [
+    -3.08,
+    2.04
+   ]
+  },
+  {
+   "name": "left_shoulder_roll_joint",
+   "kp": 20.0,
+   "kd": 2.0,
+   "effort": 36.0,
+   "speed": 13.088,
+   "armature": 0.008839999999999999,
+   "frictionloss": 0.0,
+   "range": [
+    -0.061,
+    3.0456
+   ]
+  },
+  {
+   "name": "left_shoulder_yaw_joint",
+   "kp": 20.0,
+   "kd": 2.0,
+   "effort": 24.0,
+   "speed": 15.077,
+   "armature": 0.0031329922324908805,
+   "frictionloss": 0.0,
+   "range": [
+    -2.556,
+    2.556
+   ]
+  },
+  {
+   "name": "left_elbow_joint",
+   "kp": 20.0,
+   "kd": 2.0,
+   "effort": 24.0,
+   "speed": 15.077,
+   "armature": 0.0031329922324908805,
+   "frictionloss": 0.0,
+   "range": [
+    -2.3556,
+    0.0
+   ]
+  },
+  {
+   "name": "left_wrist_yaw_joint",
+   "kp": 20.0,
+   "kd": 2.0,
+   "effort": 24.0,
+   "speed": 15.077,
+   "armature": 0.0031329922324908805,
+   "frictionloss": 0.0,
+   "range": [
+    -2.556,
+    2.556
+   ]
+  },
+  {
+   "name": "left_wrist_pitch_joint",
+   "kp": 20.0,
+   "kd": 2.0,
+   "effort": 4.8,
+   "speed": 4.188,
+   "armature": 0.03,
+   "frictionloss": 0.0,
+   "range": [
+    -0.5236,
+    0.5236
+   ]
+  },
+  {
+   "name": "left_wrist_roll_joint",
+   "kp": 20.0,
+   "kd": 2.0,
+   "effort": 4.8,
+   "speed": 4.188,
+   "armature": 0.03,
+   "frictionloss": 0.0,
+   "range": [
+    -1.5097,
+    0.724
+   ]
+  },
+  {
+   "name": "right_shoulder_pitch_joint",
+   "kp": 20.0,
+   "kd": 2.0,
+   "effort": 36.0,
+   "speed": 13.088,
+   "armature": 0.008839999999999999,
+   "frictionloss": 0.0,
+   "range": [
+    -3.08,
+    2.04
+   ]
+  },
+  {
+   "name": "right_shoulder_roll_joint",
+   "kp": 20.0,
+   "kd": 2.0,
+   "effort": 36.0,
+   "speed": 13.088,
+   "armature": 0.008839999999999999,
+   "frictionloss": 0.0,
+   "range": [
+    -3.0456,
+    0.061
+   ]
+  },
+  {
+   "name": "right_shoulder_yaw_joint",
+   "kp": 20.0,
+   "kd": 2.0,
+   "effort": 24.0,
+   "speed": 15.077,
+   "armature": 0.0031329922324908805,
+   "frictionloss": 0.0,
+   "range": [
+    -2.556,
+    2.556
+   ]
+  },
+  {
+   "name": "right_elbow_joint",
+   "kp": 20.0,
+   "kd": 2.0,
+   "effort": 24.0,
+   "speed": 15.077,
+   "armature": 0.0031329922324908805,
+   "frictionloss": 0.0,
+   "range": [
+    -2.3556,
+    0.0
+   ]
+  },
+  {
+   "name": "right_wrist_yaw_joint",
+   "kp": 20.0,
+   "kd": 2.0,
+   "effort": 24.0,
+   "speed": 15.077,
+   "armature": 0.0031329922324908805,
+   "frictionloss": 0.0,
+   "range": [
+    -2.556,
+    2.556
+   ]
+  },
+  {
+   "name": "right_wrist_pitch_joint",
+   "kp": 20.0,
+   "kd": 2.0,
+   "effort": 4.8,
+   "speed": 4.188,
+   "armature": 0.03,
+   "frictionloss": 0.0,
+   "range": [
+    -0.5236,
+    0.5236
+   ]
+  },
+  {
+   "name": "right_wrist_roll_joint",
+   "kp": 20.0,
+   "kd": 2.0,
+   "effort": 4.8,
+   "speed": 4.188,
+   "armature": 0.03,
+   "frictionloss": 0.0,
+   "range": [
+    -0.724,
+    1.5097
+   ]
+  },
+  {
+   "name": "head_yaw_joint",
+   "kp": 20.0,
+   "kd": 2.0,
+   "effort": 2.6,
+   "speed": 6.019,
+   "armature": 0.03,
+   "frictionloss": 0.0,
+   "range": [
+    -0.349,
+    0.349
+   ]
+  },
+  {
+   "name": "head_pitch_joint",
+   "kp": 20.0,
+   "kd": 2.0,
+   "effort": 0.6,
+   "speed": 6.28,
+   "armature": 0.03,
+   "frictionloss": 0.0,
+   "range": [
+    -0.3838,
+    0.3838
+   ]
+  }
+ ]
+}

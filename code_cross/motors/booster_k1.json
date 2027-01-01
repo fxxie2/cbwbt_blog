@@ -1,0 +1,237 @@
+{
+ "robot": "booster_k1",
+ "source_model": "GMR/assets/booster_k1/K1_serial.xml",
+ "joints": [
+  {
+   "name": "AAHead_yaw",
+   "effort": 6.0,
+   "speed": 7.85,
+   "armature": 0.002,
+   "frictionloss": 0.0,
+   "actuator": "HT4438"
+  },
+  {
+   "name": "Head_pitch",
+   "effort": 6.0,
+   "speed": 7.85,
+   "armature": 0.002,
+   "frictionloss": 0.0,
+   "actuator": "HT4438"
+  },
+  {
+   "name": "ALeft_Shoulder_Pitch",
+   "effort": 14.0,
+   "speed": 33.51,
+   "armature": 0.001,
+   "frictionloss": 0.0,
+   "stall": 16.595,
+   "actuator": "R14"
+  },
+  {
+   "name": "Left_Shoulder_Roll",
+   "effort": 14.0,
+   "speed": 33.51,
+   "armature": 0.001,
+   "frictionloss": 0.0,
+   "stall": 16.595,
+   "actuator": "R14"
+  },
+  {
+   "name": "Left_Elbow_Pitch",
+   "effort": 14.0,
+   "speed": 33.51,
+   "armature": 0.001,
+   "frictionloss": 0.0,
+   "stall": 16.595,
+   "actuator": "R14"
+  },
+  {
+   "name": "Left_Elbow_Yaw",
+   "effort": 14.0,
+   "speed": 33.51,
+   "armature": 0.001,
+   "frictionloss": 0.0,
+   "stall": 16.595,
+   "actuator": "R14"
+  },
+  {
+   "name": "ARight_Shoulder_Pitch",
+   "effort": 14.0,
+   "speed": 33.51,
+   "armature": 0.001,
+   "frictionloss": 0.0,
+   "stall": 16.595,
+   "actuator": "R14"
+  },
+  {
+   "name": "Right_Shoulder_Roll",
+   "effort": 14.0,
+   "speed": 33.51,
+   "armature": 0.001,
+   "frictionloss": 0.0,
+   "stall": 16.595,
+   "actuator": "R14"
+  },
+  {
+   "name": "Right_Elbow_Pitch",
+   "effort": 14.0,
+   "speed": 33.51,
+   "armature": 0.001,
+   "frictionloss": 0.0,
+   "stall": 16.595,
+   "actuator": "R14"
+  },
+  {
+   "name": "Right_Elbow_Yaw",
+   "effort": 14.0,
+   "speed": 33.51,
+   "armature": 0.001,
+   "frictionloss": 0.0,
+   "stall": 16.595,
+   "actuator": "R14"
+  },
+  {
+   "name": "Left_Hip_Pitch",
+   "effort": 68.0,
+   "speed": 14.66,
+   "armature": 0.0478125,
+   "frictionloss": 0.0,
+   "stall": 78.0031,
+   "actuator": "E6408"
+  },
+  {
+   "name": "Left_Hip_Roll",
+   "effort": 43.0,
+   "speed": 12.15,
+   "armature": 0.0339552,
+   "frictionloss": 0.0,
+   "stall": 138.5809,
+   "actuator": "E4315"
+  },
+  {
+   "name": "Left_Hip_Yaw",
+   "effort": 38.3,
+   "speed": 17.59,
+   "armature": 0.0282528,
+   "frictionloss": 0.0,
+   "stall": 69.1681,
+   "actuator": "E4310"
+  },
+  {
+   "name": "Left_Knee_Pitch",
+   "effort": 112.0,
+   "speed": 12.57,
+   "armature": 0.095625,
+   "frictionloss": 0.0,
+   "stall": 134.3359,
+   "actuator": "E6416"
+  },
+  {
+   "name": "Left_Ankle_Pitch",
+   "effort": 38.3,
+   "speed": 17.59,
+   "armature": 0.03955392,
+   "frictionloss": 0.0,
+   "stall": 69.1681,
+   "actuator": "2x E4310 via parallel ankle linkage (pitch axis)"
+  },
+  {
+   "name": "Left_Ankle_Roll",
+   "effort": 38.3,
+   "speed": 17.59,
+   "armature": 0.01130112,
+   "frictionloss": 0.0,
+   "stall": 69.1681,
+   "actuator": "2x E4310 via parallel ankle linkage (roll axis)"
+  },
+  {
+   "name": "Right_Hip_Pitch",
+   "effort": 68.0,
+   "speed": 14.66,
+   "armature": 0.0478125,
+   "frictionloss": 0.0,
+   "stall": 78.0031,
+   "actuator": "E6408"
+  },
+  {
+   "name": "Right_Hip_Roll",
+   "effort": 43.0,
+   "speed": 12.15,
+   "armature": 0.0339552,
+   "frictionloss": 0.0,
+   "stall": 138.5809,
+   "actuator": "E4315"
+  },
+  {
+   "name": "Right_Hip_Yaw",
+   "effort": 38.3,
+   "speed": 17.59,
+   "armature": 0.0282528,
+   "frictionloss": 0.0,
+   "stall": 69.1681,
+   "actuator": "E4310"
+  },
+  {
+   "name": "Right_Knee_Pitch",
+   "effort": 112.0,
+   "speed": 12.57,
+   "armature": 0.095625,
+   "frictionloss": 0.0,
+   "stall": 134.3359,
+   "actuator": "E6416"
+  },
+  {
+   "name": "Right_Ankle_Pitch",
+   "effort": 38.3,
+   "speed": 17.59,
+   "armature": 0.03955392,
+   "frictionloss": 0.0,
+   "stall": 69.1681,
+   "actuator": "2x E4310 via parallel ankle linkage (pitch axis)"
+  },
+  {
+   "name": "Right_Ankle_Roll",
+   "effort": 38.3,
+   "speed": 17.59,
+   "armature": 0.01130112,
+   "frictionloss": 0.0,
+   "stall": 69.1681,
+   "actuator": "2x E4310 via parallel ankle linkage (roll axis)"
+  }
+ ],
+ "total_mass_kg_mjcf": 18.7142,
+ "vendor_mass_kg": 19.5,
+ "vendor_height_m": 0.95,
+ "sources": [
+  "GMR/assets/booster_k1/K1_serial.xml: joint names and order (22 hinges); motor forcerange 7 (head), 10 (arm), 45 (hip pitch), 30 (hip roll, hip yaw), 45 (knee), 20 (ankle pitch, ankle roll) N·m, no ctrlrange and no joint actuatorfrcrange; armature 0.002 (head), 0.05 (shoulder pitch, elbow pitch, ankle pitch, ankle roll), none (0) on shoulder roll, elbow yaw, hip pitch/roll/yaw and knee; no frictionloss or damping; total mass 18.7142 kg",
+  "GMR/assets/booster_k1/K1_serial.urdf: effort equal to the MJCF forcerange for all 22 joints; velocity 18 rad/s on every joint; link mass sum 18.7182 kg",
+  "GMR/assets/booster_k1/K1_locomotion.urdf: leg-only variant; effort hip pitch 30, hip roll 20, hip yaw 20, knee 40, ankle pitch 20, ankle roll 15 N·m; velocity 18 rad/s",
+  "https://github.com/BoosterRobotics/booster_assets (main, commit 12a9751, 2026-09-26; K1 files last changed 2026-08-28) robots/K1/K1_22dof.xml: motor forcerange 6.0 (head), 14.0 (arm), 68.0 (hip pitch), 43.0 (hip roll), 38.3 (hip yaw), 112.0 (knee), 38.3 (ankle pitch, ankle roll) N·m; joint armature 0.002 (head), 0.001 (arm), 0.0478125 (hip pitch), 0.0339552 (hip roll), 0.0282528 (hip yaw), 0.095625 (knee), 0.0565 (ankle pitch, ankle roll); no frictionloss",
+  "https://github.com/BoosterRobotics/booster_assets robots/K1/K1_22dof.urdf (and K1_locomotion.urdf): <limit effort velocity> = head 6.0/7.85, arm 14.0/33.51, hip pitch 68.0/14.66, hip roll 43.0/12.57, hip yaw 38.3/17.59, knee 112.0/12.57, ankle pitch and roll 38.3/17.59; link mass sum 19.666 kg",
+  "https://github.com/BoosterRobotics/booster_assets robots/K1/K1_22dof_parallel.xml: each ankle is driven by two motors (ankle_drive_a/b), each forcerange 38.3 N·m and armature 0.0282528 (E4310 values), through two rods closed by connect constraints; ankle pitch/roll joints there carry damping 0.2 and no armature",
+  "https://github.com/BoosterRobotics/booster_train (main, commit 83037fd, 2026-10-27) source/booster_train/booster_train/assets/robots/actuator.py: Booster joint models with torque-speed curve (effort_limit, velocity_limit = speed where torque reaches 0, knee_point_velocity = speed up to which full torque is available, armature): HT4438 6.0/7.85/10.47/0.001; R14 14/33.51/5.24/0.001; E6408 68.0/14.66/1.88/0.0478125; E4315 43.0/12.15/8.38/0.0339552; E4310 38.3/17.59/7.85/0.0282528; E6416 112.0/12.57/2.09/0.095625",
+  "https://github.com/BoosterRobotics/booster_train source/booster_train/booster_train/assets/robots/booster_k1.py (added 2026-09-26): joint-to-motor assignment for K1 (head HT4438, arm R14, hip pitch E6408, hip roll E4315, hip yaw E4310, knee E6416, ankle = K1 parallel wrapper on E4310) and ankle wrapper ratios effort (1.0, 1.0), velocity (1.0, 1.0), knee-point velocity (1.0, 1.0), armature (1.4, 0.4) for (pitch, roll)",
+  "https://github.com/BoosterRobotics/booster_deploy (main, commit 7bb1462, 2026-09-13) booster_deploy/robots/k1.py: deployment effort_limit list 6 (head), 14 (arm), 30 (hip pitch), 35 (hip roll), 20 (hip yaw), 40 (knee), 20 (ankle pitch, ankle roll) N·m",
+  "mjlab/asset_zoo/robots/booster_k1/k1_constants.py: effort/velocity/armature hip pitch 68.0/14.66/0.0478125, hip roll 76.0/12.57/0.0339552, hip yaw 38.3/17.59/0.0282528, knee 112.0/12.57/0.095625, ankle 38.3/17.59/0.0565056 (2 x E4310), arm 14.0/33.51/0.001, head 6.0/7.85/0.001 (these match booster_train before its 2026-09-26 E4315 revision, with 2 x E4310 at the ankle); its xmls/k1.xml has a class default frictionloss 0.1 and no armature; mass 19.666 kg",
+  "Own kinematics-only check on booster_assets K1_22dof_parallel.xml at the zero pose (site Jacobians of the two rod connect constraints, no simulation): d(drive_a, drive_b)/d(pitch, roll) = [[-0.879, -0.564], [-0.819, 0.453]]; reflected armature of the two 0.0282528 motors = 0.0407 (pitch) and 0.0148 (roll) kg·m², i.e. 1.44x and 0.52x one motor",
+  "https://docs.booster.tech/docs/product-manual/k1/getting-started/specifications/ (official K1 product manual): height 0.95 m standing upright, weight about 19.5 kg, 22 DoF (6 per leg, 4 per arm, 2 head); joint ID and range table; no per-motor torque or speed values",
+  "https://www.booster.tech/booster-k1/ (official product page): about 95 cm, about 19.5 kg, 22 DoF, max peak joint torque 60 N·m, dual encoders",
+  "https://a.storyblok.com/f/298593/x/b1cf8e0cc4/booster-k1_englisch.pdf (reseller datasheet citing 'Booster K1 Specifications'): about 95 cm, about 19.5 kg, 22 DoF, max peak torque 60 N·m"
+ ],
+ "disagreements": [
+  "Effort, source MJCF/URDF vs manufacturer: the local MJCF and URDF give head 7, arm 10, hip pitch 45, hip roll 30, hip yaw 30, knee 45, ankle pitch 20, ankle roll 20 N·m; Booster's current description repo and actuator models give 6.0, 14.0, 68.0, 43.0, 38.3, 112.0, 38.3, 38.3 N·m. Manufacturer values used.",
+  "Vendor headline torque vs Booster's own models: the official product page states a maximum peak joint torque of 60 N·m, while Booster's K1_22dof files and actuator models give 112 N·m at the knee and 68 N·m at the hip pitch. Not resolved; the per-joint model values are used.",
+  "Deployment limits: booster_deploy clamps K1 torques at hip pitch 30, hip roll 35, hip yaw 20, knee 40, ankle 20 N·m (head 6 and arm 14 agree with the models); the local K1_locomotion.urdf has 30/20/20/40/20/15. These are lower than the actuator-model peaks used here.",
+  "Speed, source URDF vs manufacturer: the local URDFs give 18 rad/s on every joint; Booster's current data gives head 7.85, arm 33.51, hip pitch 14.66, hip roll 12.15 (URDF 12.57), hip yaw 17.59, knee 12.57, ankle 17.59 rad/s. Manufacturer values used.",
+  "Hip roll (E4315) inside Booster's data: booster_train before 2026-09-26, and the mjlab k1_constants.py copied from it, had 76.0 N·m / 12.57 rad/s / knee point 2.62 rad/s; booster_train now has 43.0 / 12.15 / 8.38 and booster_assets has 43.0 N·m with 12.57 rad/s in the URDF. 43.0 N·m and 12.15 rad/s used (same choice as in the T1 table, where E4315 drives the ankle).",
+  "Armature, source MJCF vs manufacturer: the local MJCF has 0.002 (head), 0.05 (shoulder pitch, elbow pitch, ankle pitch, ankle roll) and none on the other 12 joints; Booster gives per-motor values 0.001 to 0.095625. Manufacturer values used.",
+  "Head armature inside Booster's data: 0.002 in K1_22dof.xml and K1_22dof_parallel.xml (and in the source MJCF) vs 0.001 in booster_train's HT4438 model. 0.002 used (two description files agree).",
+  "Ankle armature inside Booster's data: K1_22dof.xml gives 0.0565 on both ankle axes (2 x E4310); booster_train's K1 config (newer) applies ratios (1.4, 0.4), i.e. 0.03955392 (pitch) and 0.01130112 (roll); the linkage geometry of K1_22dof_parallel.xml gives about 0.0407 and 0.0148 at the zero pose. booster_train values used; the roll value is the least certain (0.0113 vs 0.0148 vs 0.0565).",
+  "Ankle effort and speed vs linkage geometry: Booster uses ratio 1.0 for both (38.3 N·m, 17.59 rad/s on both axes); the parallel model's geometry at the zero pose would allow about 65 N·m in pitch and 39 N·m in roll with both motors at 38.3 N·m, and about 20 rad/s (pitch) and 31 rad/s (roll) at the motor no-load speed. Booster's published joint values used.",
+  "Head torque-speed curve: booster_train's HT4438 has knee_point_velocity 10.47 rad/s above velocity_limit 7.85 rad/s; the code clamps the knee point to the velocity limit, so full 6 N·m is available up to 7.85 rad/s with no sloped segment and no stall value is defined (omitted). The two numbers may be wrong in Booster's file (the T1 head model DM4310 had the same pattern, velocity_limit 12.57 below knee point 41.89, until it was revised to 41.89 / 26.18 on 2026-09-26); unverified.",
+  "Friction: the source MJCF and Booster's K1_22dof.xml give no frictionloss (0 used); the mjlab k1.xml sets 0.1 N·m on every joint (third-party choice); Booster's parallel model puts damping 0.2 on the ankle joints and 0.1 on the ankle drive joints.",
+  "Mass: source MJCF 18.7142 kg vs local URDF 18.7182 kg vs Booster's current K1_22dof.urdf 19.666 kg vs vendor 'about 19.5 kg'.",
+  "Joint ranges also differ between the local MJCF and Booster's current K1_22dof files (e.g. knee 0..2.23 vs 0..2.321 rad, elbow pitch ±2.27 vs ±1.885, head yaw ±1.0 vs ±1.012); ranges were not part of this table."
+ ],
+ "notes": "Joint names and order are those of the source MJCF (old capitalised naming); values were mapped by position onto Booster's current names (AAHead_yaw->aahead_yaw_joint, Head_pitch->aahead_pitch_joint, ALeft_Shoulder_Pitch->aaleft_shoulder_pitch_joint, X_Y->x_y_joint; same order in both files). effort = peak torque from Booster's current MJCF/URDF/actuator models. speed = no-load maximum, i.e. the speed at which available torque reaches zero on Booster's piecewise-linear torque-speed curve (booster_train velocity_limit; equal to the current URDF velocity limit except hip roll, 12.15 vs 12.57). stall = effort * speed / (speed - knee_point_velocity), the zero-speed intercept of the sloped segment, same definition as in the T1 table; omitted for the two head joints (no sloped segment, see disagreements). armature = reflected inertia as published by Booster (rotor inertia x gear ratio²; per the sources of the T1 table, rotor 76.5e-6 kg·m² x 25² for E6408, 26.2e-6 x 36² for E4315, 21.8e-6 x 36² for E4310, which reproduce the values here; E6416 is exactly 2 x E6408; no rotor/gear breakdown was found for E6416, R14 or HT4438, and 0.001 / 0.002 for the arm and head are round numbers whose derivation is unverified); ankle axes use booster_train's parallel-linkage factors 1.4 (pitch) and 0.4 (roll) on one E4310. frictionloss = 0 (the source MJCF gives none; Booster's current MJCF gives none). Motor model names are the class names in booster_train; no public Booster datasheet with rated torque, rated speed or motor type was found, so rated values are not given. No value in this table is null. vendor_mass_kg and vendor_height_m are from the official K1 manual page ('About 19.5kg', 0.95 m)."
+}

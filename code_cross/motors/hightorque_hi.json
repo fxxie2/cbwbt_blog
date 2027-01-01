@@ -1,0 +1,233 @@
+{
+ "robot": "hightorque_hi",
+ "source_model": "GMR/assets/hightorque_hi/hi_25dof.xml",
+ "joints": [
+  {
+   "name": "waist_joint",
+   "effort": 32.4,
+   "speed": 5.55,
+   "armature": 0.066666,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-6056-36 (catalog name HTDW-6036-02), 36:1 planetary"
+  },
+  {
+   "name": "l_hip_pitch_joint",
+   "effort": 32.4,
+   "speed": 5.55,
+   "armature": 0.066666,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-6056-36 (catalog name HTDW-6036-02), 36:1 planetary"
+  },
+  {
+   "name": "l_hip_roll_joint",
+   "effort": 32.4,
+   "speed": 5.55,
+   "armature": 0.066666,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-6056-36 (catalog name HTDW-6036-02), 36:1 planetary"
+  },
+  {
+   "name": "l_thigh_joint",
+   "effort": 32.4,
+   "speed": 5.55,
+   "armature": 0.066666,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-6056-36 (catalog name HTDW-6036-02), 36:1 planetary"
+  },
+  {
+   "name": "l_calf_joint",
+   "effort": 32.4,
+   "speed": 5.55,
+   "armature": 0.066666,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-6056-36 (catalog name HTDW-6036-02), 36:1 planetary"
+  },
+  {
+   "name": "l_ankle_pitch_joint",
+   "effort": 14.4,
+   "speed": 5.45,
+   "armature": 0.126666,
+   "frictionloss": 0.01,
+   "actuator": "2x HighTorque HTDW-5047-36 in the calf driving the ankle through a linkage (per vendor CAD part names; vendor MJCF comment says 6056-36)"
+  },
+  {
+   "name": "l_ankle_roll_joint",
+   "effort": 14.4,
+   "speed": 5.45,
+   "armature": 0.126666,
+   "frictionloss": 0.01,
+   "actuator": "2x HighTorque HTDW-5047-36 in the calf driving the ankle through a linkage (per vendor CAD part names; vendor MJCF comment says 6056-36)"
+  },
+  {
+   "name": "r_hip_pitch_joint",
+   "effort": 32.4,
+   "speed": 5.55,
+   "armature": 0.066666,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-6056-36 (catalog name HTDW-6036-02), 36:1 planetary"
+  },
+  {
+   "name": "r_hip_roll_joint",
+   "effort": 32.4,
+   "speed": 5.55,
+   "armature": 0.066666,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-6056-36 (catalog name HTDW-6036-02), 36:1 planetary"
+  },
+  {
+   "name": "r_thigh_joint",
+   "effort": 32.4,
+   "speed": 5.55,
+   "armature": 0.066666,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-6056-36 (catalog name HTDW-6036-02), 36:1 planetary"
+  },
+  {
+   "name": "r_calf_joint",
+   "effort": 32.4,
+   "speed": 5.55,
+   "armature": 0.066666,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-6056-36 (catalog name HTDW-6036-02), 36:1 planetary"
+  },
+  {
+   "name": "r_ankle_pitch_joint",
+   "effort": 14.4,
+   "speed": 5.45,
+   "armature": 0.126666,
+   "frictionloss": 0.01,
+   "actuator": "2x HighTorque HTDW-5047-36 in the calf driving the ankle through a linkage (per vendor CAD part names; vendor MJCF comment says 6056-36)"
+  },
+  {
+   "name": "r_ankle_roll_joint",
+   "effort": 14.4,
+   "speed": 5.45,
+   "armature": 0.126666,
+   "frictionloss": 0.01,
+   "actuator": "2x HighTorque HTDW-5047-36 in the calf driving the ankle through a linkage (per vendor CAD part names; vendor MJCF comment says 6056-36)"
+  },
+  {
+   "name": "l_shoulder_pitch_joint",
+   "effort": 14.4,
+   "speed": 5.45,
+   "armature": 0.044277,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-5047-36 (catalog name HTDW-5036-02), 36:1 planetary"
+  },
+  {
+   "name": "l_shoulder_roll_joint",
+   "effort": 14.4,
+   "speed": 5.45,
+   "armature": 0.044277,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-5047-36 (catalog name HTDW-5036-02), 36:1 planetary"
+  },
+  {
+   "name": "l_upper_arm_joint",
+   "effort": 14.4,
+   "speed": 5.45,
+   "armature": 0.044277,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-5047-36 (catalog name HTDW-5036-02), 36:1 planetary"
+  },
+  {
+   "name": "l_elbow_joint",
+   "effort": 14.4,
+   "speed": 5.45,
+   "armature": 0.044277,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-5047-36 (catalog name HTDW-5036-02), 36:1 planetary"
+  },
+  {
+   "name": "l_wrist_joint",
+   "effort": 9.0,
+   "speed": 15.91,
+   "armature": 0.008419,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-4438-30, 30:1 planetary"
+  },
+  {
+   "name": "r_shoulder_pitch_joint",
+   "effort": 14.4,
+   "speed": 5.45,
+   "armature": 0.044277,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-5047-36 (catalog name HTDW-5036-02), 36:1 planetary"
+  },
+  {
+   "name": "r_shoulder_roll_joint",
+   "effort": 14.4,
+   "speed": 5.45,
+   "armature": 0.044277,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-5047-36 (catalog name HTDW-5036-02), 36:1 planetary"
+  },
+  {
+   "name": "r_upper_arm_joint",
+   "effort": 14.4,
+   "speed": 5.45,
+   "armature": 0.044277,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-5047-36 (catalog name HTDW-5036-02), 36:1 planetary"
+  },
+  {
+   "name": "r_elbow_joint",
+   "effort": 14.4,
+   "speed": 5.45,
+   "armature": 0.044277,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-5047-36 (catalog name HTDW-5036-02), 36:1 planetary"
+  },
+  {
+   "name": "r_wrist_joint",
+   "effort": 9.0,
+   "speed": 15.91,
+   "armature": 0.008419,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-4438-30, 30:1 planetary"
+  },
+  {
+   "name": "head_yaw_joint",
+   "effort": 1.8,
+   "speed": 30.37,
+   "armature": 0.004383,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-3536-32 (catalog name HTDW-3532-02), 32:1 planetary"
+  },
+  {
+   "name": "head_pitch_joint",
+   "effort": 1.8,
+   "speed": 30.37,
+   "armature": 0.004383,
+   "frictionloss": 0.01,
+   "actuator": "HighTorque HTDW-3536-32 (catalog name HTDW-3532-02), 32:1 planetary"
+  }
+ ],
+ "total_mass_kg_mjcf": 17.768725,
+ "vendor_mass_kg": null,
+ "vendor_height_m": null,
+ "sources": [
+  "GMR/assets/hightorque_hi/hi_25dof.xml: joint order/names, total mass 17.769 kg. Every joint has actuatorfrcrange +-21 and range +-3.14; motor ctrlrange +-30 on 21 joints (the two wrist and two head joints have no actuator); armature 0, frictionloss 0, damping 0.",
+  "GMR/assets/hightorque_hi/hi_25dof.urdf (robot name hi_25dof_250708): every joint effort=21, velocity=21, lower/upper +-3.14 (uniform placeholders).",
+  "https://github.com/HighTorque-Robotics/robot_urdf hi_25dof/urdf/hi_25dof.urdf (commit 5675b9a, 2025-11-14, vendor's current revision; 18.319 kg): effort/velocity = 32.4 / 5.55 (hip pitch, hip roll, hip thigh, hip calf, waist yaw); 14.4 / 5.45 (ankle pitch/roll, shoulder pitch/roll, upper arm, elbow); 9 / 15.91 (wrist); 1.8 / 30.37 (head yaw/pitch).",
+  "https://github.com/HighTorque-Robotics/robot_urdf hi_25dof/mjcf/hi_25dof.xml (same commit): actuatorfrcrange identical to the URDF efforts; default classes with comments 'head motor is 3536-32' armature 0.004383, 'arm motor is 5047-36' 0.044277, 'wrist motor is 4438-30' 0.008419, 'leg motor is 6056-36' 0.066666, 'waist motor is 6056-36' 0.066666, 'ankle motor is 6056-36 with link armature' 0.126666; all classes damping 0.01, frictionloss 0.01; motor ctrlrange +-30 on all 25 joints. README changelog 2025.10.31: 'modified hi XML files to add joint armature parameters'.",
+  "https://github.com/HighTorque-Robotics/robot_urdf hi_25dof/urdf/hi_25dof.csv (SolidWorks export part lists): calf link contains two 'HT 5047电机（侧装版本）' (ankle motors) plus a 6056 (knee); elbow link contains '4438正装' (wrist motor); waist link contains '6056交叉滚子版', two '5047-肩装' and a 3536; hip links contain 6056 parts.",
+  "https://github.com/HighTorque-Robotics/Mini-Pi-Plus_AMP legged_lab/assets/hightorque/hi.py (commit 6a71f08, vendor Isaac Lab config HI_CFG): ARMATURE_4438 = 0.008419, ARMATURE_5047 = 0.044277, ARMATURE_6056 = 0.066666; legs and waist use ARMATURE_6056, arms ARMATURE_5047, ankles 2.0 * ARMATURE_6056 = 0.133332. Its effort_limit_sim (88/139/50/25) and velocity_limit_sim (32/20/37) do not correspond to any HighTorque motor rating and were not used.",
+  "https://www.seeedstudio.com/Hightorque-HDTW-6056-36-NE-Actuator-p-6672.html (distributor page for HTDW-6056-36-NE = HTDW-6036-02-DNE): gear 1:36, rated torque 10 N·m, peak torque 36 N·m, rated power 52 W, 12-48 V. Reseller listings (aifitlab.com / rcdrone.top, seen only as search-result excerpts, pages returned 429/403): locked-rotor torque 36 N·m, rated speed 50 rpm, no-load speed 60 rpm, peak current 10 A.",
+  "https://wiki.seeedstudio.com/hightorque_series/ : HTDW-5047-36-NE ratio 36, peak torque 16 N·m, rated 4 N·m, stall 24 N·m, rated speed 40 rpm, no-load speed 60 rpm, torque constant 0.062 N·m/A, peak current 10 A; '4438-32' column (ratio listed as 30): peak 6 N·m, rated 1.5, stall 10, rated 36 rpm, no-load 75 rpm, torque constant 0.039 N·m/A.",
+  "https://www.seeedstudio.com/Hightorque-HTDW-4438-30-NE-Gear-Motor-p-6482.html and https://files.seeedstudio.com/Bazaar/product_pdf/114090071.pdf: HTDW-4438-30 gear 1:30, rated 1.5 N·m, peak 10 N·m, 13 W, 24 V. https://www.seeedstudio.com/Hightorque-HTDW-5047-36-NE-Gear-Motor-p-6483.html: 1:36, rated 4 N·m, peak 16 N·m, 17 W.",
+  "https://www.hightorquerobotics.com/product (vendor catalog): HTDW-6036-02-DNE 565 g ratio 36 rated 10 N·m; HTDW-6036-02-CNE 570 g ratio 36 no-load 80 rpm; HTDW-5036-02-DNE 323 g ratio 36; HTDW-4530-02-DNE 237 g ratio 30 rated 2 N·m; HTDW-3532-02-DNE 150 g ratio 32 rated 0.6 N·m. No rotor inertia, no torque-speed curve, no Mini Hi spec page.",
+  "https://www.grabarobot.com/robots/humanoid-robot/products/minihi/ (third-party catalogue, states it has no official source): Mini Hi 81 cm, 21.5 kg, 23 DOF. Not used."
+ ],
+ "disagreements": [
+  "Local source MJCF/URDF (hi_25dof_250708) give 21 N·m and 21 rad/s for every joint (ctrlrange +-30), including head and wrist; the vendor's current hi_25dof URDF and MJCF give per-motor limits 32.4 / 14.4 / 9 / 1.8 N·m and 5.55 / 5.45 / 15.91 / 30.37 rad/s. Chosen the vendor's current values.",
+  "Vendor robot limits vs actuator datasheets: 32.4, 14.4 and 9 N·m are exactly 0.9 x the datasheet peak torques 36 (6056-36), 16 (5047-36) and 10 (4438-30) N·m; 1.8 N·m would correspond to 2.0 N·m for the 3536-32, for which no datasheet peak was found. The datasheet peaks are therefore 11% higher than the efforts written here.",
+  "Speed vs datasheets: 5.55 rad/s = 53 rpm lies between the 6056-36 rated 50 rpm (5.24 rad/s) and no-load 60 rpm (6.28 rad/s); 5.45 rad/s = 52 rpm lies between the 5047-36 rated 40 rpm (4.19) and no-load 60 rpm (6.28); the wrist value 15.91 rad/s = 152 rpm is about twice the 4438 no-load speed of 75 rpm (7.85 rad/s) given by the Seeed wiki and resellers; no 3536-32 speed was found to compare with 30.37 rad/s. The vendor catalog lists 80 rpm no-load for the HTDW-6036-02-CNE variant.",
+  "Joint names: the vendor's current files use l/r_hip_thigh_joint, l/r_hip_calf_joint and waist_yaw_joint; the local MJCF uses l/r_thigh_joint, l/r_calf_joint and waist_joint. Mapped by position in the chain. Joint ranges also differ (local +-3.14 everywhere; vendor has real ranges).",
+  "Ankle motor: the vendor MJCF comment says 'ankle motor is 6056-36 with link armature' (armature 0.126666 = 0.066666 + 0.06) and the vendor Isaac Lab config uses 2 x 0.066666 = 0.133332, but the ankle effort/velocity (14.4 / 5.45) equal the 5047-36 class and the CAD part list shows two 5047 motors in the calf. Used effort 14.4, speed 5.45, armature 0.126666.",
+  "Wrist armature: the vendor MJCF defines class wrist_motor (4438-30) with armature 0.008419 but assigns l/r_wrist_joint to class waist_motor (0.066666), so the compiled vendor model has 0.066666 on the wrists. Used 0.008419 (matches ARMATURE_4438 in the vendor Isaac Lab config and the 9 N·m 4438-30 effort).",
+  "frictionloss: local MJCF 0 (unset); vendor current MJCF 0.01 on every joint (plus damping 0.01). Used 0.01.",
+  "Mass: local MJCF 17.769 kg vs vendor current URDF 18.319 kg; an unverified third-party catalogue says 21.5 kg."
+ ],
+ "notes": "The local model is an older revision with uniform placeholder limits, so all motor values are taken from the vendor's current hi_25dof URDF/MJCF (HighTorque-Robotics/robot_urdf) and mapped onto the local joint names. effort: vendor URDF = vendor MJCF actuatorfrcrange, 0.9 x datasheet peak. speed: vendor URDF velocity limit only (single vendor source; kind not stated; for the 6056 and 5047 it falls between datasheet rated and no-load speed; the wrist and head values have no corroboration). armature: vendor MJCF, with 6056 / 5047 / 4438 values confirmed by the vendor Isaac Lab config; the head value 0.004383 has a single source; no rotor inertia or datasheet value was found to recompute any of them (implied rotor inertia = armature / ratio^2: 5.14e-5, 3.42e-5, 9.35e-6, 4.28e-6 kg·m²). frictionloss 0.01 is from the vendor's current MJCF, not the local one (which has none). stall omitted: datasheets list a stall/locked-rotor torque (36 N·m for 6056-36, 24 N·m for 5047-36, 10 N·m for 4438) but no torque-speed curve was found. In the local MJCF the wrist and head joints have no actuator. vendor_mass_kg and vendor_height_m are null: no official HighTorque spec page for Hi / Mini Hi was found. An older 12-dof Hi prototype config (HighTorque-Robotics/Mini-Hi_Footstep, hi_12dof_250108_4) uses effort 40, velocity 4.0 and is not the same hardware revision."
+}

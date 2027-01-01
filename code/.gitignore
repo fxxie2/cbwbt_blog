@@ -1,0 +1,11 @@
+__pycache__/
+*.so
+*.o
+.venv/
+data/
+runs/
+*.npz
+*.mp4
+.pytest_cache/
+!examples/*.npz
+!policies/*/*.npz

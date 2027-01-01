@@ -1,0 +1,428 @@
+{
+ "name": "engineai_pm01",
+ "source": "GMR assets engineai_pm01/pm_v2.xml; motors: motors/engineai_pm01.json",
+ "total_mass": 40.92281135,
+ "default_qpos": [
+  0.0,
+  0.0,
+  0.7785368370037944,
+  1.0,
+  0.0,
+  0.0,
+  0.0,
+  -0.34897985237230483,
+  0.0,
+  0.0,
+  0.67,
+  -0.3210201476276952,
+  0.0,
+  -0.34897985237230483,
+  0.0,
+  0.0,
+  0.67,
+  -0.3210201476276952,
+  0.0,
+  0.0,
+  0.0,
+  0.10000000000000048,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  -0.10000000000005232,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "joints": [
+  {
+   "name": "J00_HIP_PITCH_L",
+   "effort": 164.0,
+   "speed": 26.3,
+   "armature": 0.045325,
+   "frictionloss": 0.8,
+   "range": [
+    -3.141,
+    2.443
+   ],
+   "kp": 156.4661284386033,
+   "kd": 10.652193968552915
+  },
+  {
+   "name": "J01_HIP_ROLL_L",
+   "effort": 164.0,
+   "speed": 26.3,
+   "armature": 0.045325,
+   "frictionloss": 0.8,
+   "range": [
+    -0.436,
+    2.094
+   ],
+   "kp": 156.4661284386033,
+   "kd": 10.652193968552915
+  },
+  {
+   "name": "J02_HIP_YAW_L",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "range": [
+    -1.57,
+    4.014
+   ],
+   "kp": 26.45053979491948,
+   "kd": 1.6838936623241292
+  },
+  {
+   "name": "J03_KNEE_PITCH_L",
+   "effort": 164.0,
+   "speed": 26.3,
+   "armature": 0.045325,
+   "frictionloss": 0.8,
+   "range": [
+    -0.3491,
+    2.3911
+   ],
+   "kp": 156.4661284386033,
+   "kd": 10.652193968552915
+  },
+  {
+   "name": "J04_ANKLE_PITCH_L",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0134,
+   "frictionloss": 0.8,
+   "range": [
+    -0.6807,
+    0.7243
+   ],
+   "kp": 49.61121145614251,
+   "kd": 3.261386781140341
+  },
+  {
+   "name": "J05_ANKLE_ROLL_L",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0134,
+   "frictionloss": 0.8,
+   "range": [
+    -0.2618,
+    0.2618
+   ],
+   "kp": 49.61121145614251,
+   "kd": 3.261386781140341
+  },
+  {
+   "name": "J06_HIP_PITCH_R",
+   "effort": 164.0,
+   "speed": 26.3,
+   "armature": 0.045325,
+   "frictionloss": 0.8,
+   "range": [
+    -3.141,
+    2.443
+   ],
+   "kp": 156.4661284386033,
+   "kd": 10.652193968552915
+  },
+  {
+   "name": "J07_HIP_ROLL_R",
+   "effort": 164.0,
+   "speed": 26.3,
+   "armature": 0.045325,
+   "frictionloss": 0.8,
+   "range": [
+    -2.094,
+    0.436
+   ],
+   "kp": 156.4661284386033,
+   "kd": 10.652193968552915
+  },
+  {
+   "name": "J08_HIP_YAW_R",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "range": [
+    -4.014,
+    1.57
+   ],
+   "kp": 26.45053979491948,
+   "kd": 1.6838936623241292
+  },
+  {
+   "name": "J09_KNEE_PITCH_R",
+   "effort": 164.0,
+   "speed": 26.3,
+   "armature": 0.045325,
+   "frictionloss": 0.8,
+   "range": [
+    -0.3491,
+    2.3911
+   ],
+   "kp": 156.4661284386033,
+   "kd": 10.652193968552915
+  },
+  {
+   "name": "J10_ANKLE_PITCH_R",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0134,
+   "frictionloss": 0.8,
+   "range": [
+    -0.6807,
+    0.7243
+   ],
+   "kp": 49.61121145614251,
+   "kd": 3.261386781140341
+  },
+  {
+   "name": "J11_ANKLE_ROLL_R",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0134,
+   "frictionloss": 0.8,
+   "range": [
+    -0.2618,
+    0.2618
+   ],
+   "kp": 49.61121145614251,
+   "kd": 3.261386781140341
+  },
+  {
+   "name": "J12_WAIST_YAW",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "range": [
+    -4.014,
+    1.57
+   ],
+   "kp": 26.45053979491948,
+   "kd": 1.6838936623241292
+  },
+  {
+   "name": "J13_SHOULDER_PITCH_L",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "range": [
+    -2.9671,
+    2.7925
+   ],
+   "kp": 26.45053979491948,
+   "kd": 1.6838936623241292
+  },
+  {
+   "name": "J14_SHOULDER_ROLL_L",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "range": [
+    -0.6108,
+    2.3562
+   ],
+   "kp": 26.45053979491948,
+   "kd": 1.6838936623241292
+  },
+  {
+   "name": "J15_SHOULDER_YAW_L",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "range": [
+    -2.618,
+    2.618
+   ],
+   "kp": 26.45053979491948,
+   "kd": 1.6838936623241292
+  },
+  {
+   "name": "J16_ELBOW_PITCH_L",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "range": [
+    -2.1948,
+    0.7374
+   ],
+   "kp": 26.45053979491948,
+   "kd": 1.6838936623241292
+  },
+  {
+   "name": "J17_ELBOW_YAW_L",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "range": [
+    -2.618,
+    2.618
+   ],
+   "kp": 26.45053979491948,
+   "kd": 1.6838936623241292
+  },
+  {
+   "name": "J18_SHOULDER_PITCH_R",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "range": [
+    -2.9671,
+    2.7925
+   ],
+   "kp": 26.45053979491948,
+   "kd": 1.6838936623241292
+  },
+  {
+   "name": "J19_SHOULDER_ROLL_R",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "range": [
+    -2.3562,
+    0.6108
+   ],
+   "kp": 26.45053979491948,
+   "kd": 1.6838936623241292
+  },
+  {
+   "name": "J20_SHOULDER_YAW_R",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "range": [
+    -2.618,
+    2.618
+   ],
+   "kp": 26.45053979491948,
+   "kd": 1.6838936623241292
+  },
+  {
+   "name": "J21_ELBOW_PITCH_R",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "range": [
+    -2.1948,
+    0.7374
+   ],
+   "kp": 26.45053979491948,
+   "kd": 1.6838936623241292
+  },
+  {
+   "name": "J22_ELBOW_YAW_R",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "range": [
+    -2.618,
+    2.618
+   ],
+   "kp": 26.45053979491948,
+   "kd": 1.6838936623241292
+  },
+  {
+   "name": "J23_HEAD_YAW",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "range": [
+    -0.6109,
+    0.6109
+   ],
+   "kp": 26.45053979491948,
+   "kd": 1.6838936623241292
+  }
+ ],
+ "passive": [
+  "J23_HEAD_YAW"
+ ],
+ "motor": {
+  "brake_limited": false
+ },
+ "option": {},
+ "tracked": [
+  "LINK_BASE",
+  "LINK_HIP_ROLL_L",
+  "LINK_KNEE_PITCH_L",
+  "LINK_ANKLE_ROLL_L",
+  "LINK_HIP_ROLL_R",
+  "LINK_KNEE_PITCH_R",
+  "LINK_ANKLE_ROLL_R",
+  "LINK_TORSO_YAW",
+  "LINK_SHOULDER_ROLL_L",
+  "LINK_ELBOW_PITCH_L",
+  "LINK_ELBOW_YAW_L",
+  "LINK_SHOULDER_ROLL_R",
+  "LINK_ELBOW_PITCH_R",
+  "LINK_ELBOW_YAW_R"
+ ],
+ "anchor": 7,
+ "imus": [
+  "imu"
+ ],
+ "foot_geom_prefix": [
+  "sole_left",
+  "sole_right"
+ ],
+ "meshdir": ".",
+ "assumed": [],
+ "roles": {
+  "legs": [
+   [
+    "LINK_HIP_PITCH_L",
+    "LINK_HIP_ROLL_L",
+    "LINK_HIP_YAW_L",
+    "LINK_KNEE_PITCH_L",
+    "LINK_ANKLE_PITCH_L",
+    "LINK_ANKLE_ROLL_L"
+   ],
+   [
+    "LINK_HIP_PITCH_R",
+    "LINK_HIP_ROLL_R",
+    "LINK_HIP_YAW_R",
+    "LINK_KNEE_PITCH_R",
+    "LINK_ANKLE_PITCH_R",
+    "LINK_ANKLE_ROLL_R"
+   ]
+  ],
+  "waist": [
+   "LINK_TORSO_YAW"
+  ],
+  "arms": [
+   [
+    "LINK_SHOULDER_PITCH_L",
+    "LINK_SHOULDER_ROLL_L",
+    "LINK_SHOULDER_YAW_L",
+    "LINK_ELBOW_PITCH_L",
+    "LINK_ELBOW_YAW_L"
+   ],
+   [
+    "LINK_SHOULDER_PITCH_R",
+    "LINK_SHOULDER_ROLL_R",
+    "LINK_SHOULDER_YAW_R",
+    "LINK_ELBOW_PITCH_R",
+    "LINK_ELBOW_YAW_R"
+   ]
+  ],
+  "other": [
+   "LINK_HEAD_YAW"
+  ]
+ },
+ "excluded_pairs": []
+}

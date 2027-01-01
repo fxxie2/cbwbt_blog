@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: Heuristic learning for humanoid whole-body tracking
+type: software
+authors: &authors
+  - family-names: Xie
+    given-names: Fengze
+  - family-names: Wang
+    given-names: Yuyang
+  - family-names: Yue
+    given-names: Yisong
+date-released: 2026-12-30
+url: https://fxxie2.github.io/cbwbt_blog/
+repository-code: https://github.com/fxxie2/cbwbt_blog
+license: MIT
+preferred-citation:
+  type: generic
+  title: Heuristic learning for humanoid whole-body tracking
+  authors: *authors
+  year: 2026
+  month: 12
+  url: https://fxxie2.github.io/cbwbt_blog/
+  notes: Project page with code

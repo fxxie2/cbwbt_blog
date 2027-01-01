@@ -1,0 +1,226 @@
+{
+ "robot": "engineai_pm01",
+ "source_model": "GMR/assets/engineai_pm01/pm_v2.xml",
+ "joints": [
+  {
+   "name": "J00_HIP_PITCH_L",
+   "effort": 164.0,
+   "speed": 26.3,
+   "armature": 0.045325,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q90H (planetary, 25:1)"
+  },
+  {
+   "name": "J01_HIP_ROLL_L",
+   "effort": 164.0,
+   "speed": 26.3,
+   "armature": 0.045325,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q90H (planetary, 25:1)"
+  },
+  {
+   "name": "J02_HIP_YAW_L",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H-L (planetary; no separate vendor spec, treated as Q25H)"
+  },
+  {
+   "name": "J03_KNEE_PITCH_L",
+   "effort": 164.0,
+   "speed": 26.3,
+   "armature": 0.045325,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q90H (planetary, 25:1)"
+  },
+  {
+   "name": "J04_ANKLE_PITCH_L",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0134,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H x2 via parallel ankle linkage (modelled serial)",
+   "armature_source": "Corrected 2026-12-30 from 0.0067 under the same rule as the Unitree G1 and H1-2 ankles: 0.0067 is EngineAI's value for ONE Q25 motor (engineai_rl_lab tracking/robots/pm01.py: ARMATURE_Q25 = 0.0067, put unchanged on hip yaw, waist, shoulder, elbow and ankle joints). The vendor's native SDK declares each ankle a parallel group (assets/config/pm01_edu/model/default.yaml: parallel_groups left_ankle = [J04_ANKLE_PITCH_L, J05_ANKLE_ROLL_L], right_ankle = [J10, J11]) and gives its two-rod geometry (assets/config/pm01_edu/parallel_ankle/default.yaml: two cranks link_ab 0.027 m at heights 0.1779 and 0.24205 m, rods link_bc 0.18883 and 0.25255 m, foot points (0.0392, -+0.0202, 0.002) m), i.e. two motors in the shank drive pitch and roll together, so both rotors turn with either axis: 2 x 0.0067 = 0.0134 (nominal 1:1 linkage). Not applied: the ratio the geometry suggests (foot lever 0.0392 m in pitch and 0.0202 m in roll over a 0.027 m crank, which would give about 4.2 x and 1.1 x one motor) is my own reading of that file, not a vendor statement: UNVERIFIED."
+  },
+  {
+   "name": "J05_ANKLE_ROLL_L",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0134,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H x2 via parallel ankle linkage (modelled serial)",
+   "armature_source": "Corrected 2026-12-30 from 0.0067 under the same rule as the Unitree G1 and H1-2 ankles: 0.0067 is EngineAI's value for ONE Q25 motor (engineai_rl_lab tracking/robots/pm01.py: ARMATURE_Q25 = 0.0067, put unchanged on hip yaw, waist, shoulder, elbow and ankle joints). The vendor's native SDK declares each ankle a parallel group (assets/config/pm01_edu/model/default.yaml: parallel_groups left_ankle = [J04_ANKLE_PITCH_L, J05_ANKLE_ROLL_L], right_ankle = [J10, J11]) and gives its two-rod geometry (assets/config/pm01_edu/parallel_ankle/default.yaml: two cranks link_ab 0.027 m at heights 0.1779 and 0.24205 m, rods link_bc 0.18883 and 0.25255 m, foot points (0.0392, -+0.0202, 0.002) m), i.e. two motors in the shank drive pitch and roll together, so both rotors turn with either axis: 2 x 0.0067 = 0.0134 (nominal 1:1 linkage). Not applied: the ratio the geometry suggests (foot lever 0.0392 m in pitch and 0.0202 m in roll over a 0.027 m crank, which would give about 4.2 x and 1.1 x one motor) is my own reading of that file, not a vendor statement: UNVERIFIED."
+  },
+  {
+   "name": "J06_HIP_PITCH_R",
+   "effort": 164.0,
+   "speed": 26.3,
+   "armature": 0.045325,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q90H (planetary, 25:1)"
+  },
+  {
+   "name": "J07_HIP_ROLL_R",
+   "effort": 164.0,
+   "speed": 26.3,
+   "armature": 0.045325,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q90H (planetary, 25:1)"
+  },
+  {
+   "name": "J08_HIP_YAW_R",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H-L (planetary; no separate vendor spec, treated as Q25H)"
+  },
+  {
+   "name": "J09_KNEE_PITCH_R",
+   "effort": 164.0,
+   "speed": 26.3,
+   "armature": 0.045325,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q90H (planetary, 25:1)"
+  },
+  {
+   "name": "J10_ANKLE_PITCH_R",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0134,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H x2 via parallel ankle linkage (modelled serial)",
+   "armature_source": "Corrected 2026-12-30 from 0.0067 under the same rule as the Unitree G1 and H1-2 ankles: 0.0067 is EngineAI's value for ONE Q25 motor (engineai_rl_lab tracking/robots/pm01.py: ARMATURE_Q25 = 0.0067, put unchanged on hip yaw, waist, shoulder, elbow and ankle joints). The vendor's native SDK declares each ankle a parallel group (assets/config/pm01_edu/model/default.yaml: parallel_groups left_ankle = [J04_ANKLE_PITCH_L, J05_ANKLE_ROLL_L], right_ankle = [J10, J11]) and gives its two-rod geometry (assets/config/pm01_edu/parallel_ankle/default.yaml: two cranks link_ab 0.027 m at heights 0.1779 and 0.24205 m, rods link_bc 0.18883 and 0.25255 m, foot points (0.0392, -+0.0202, 0.002) m), i.e. two motors in the shank drive pitch and roll together, so both rotors turn with either axis: 2 x 0.0067 = 0.0134 (nominal 1:1 linkage). Not applied: the ratio the geometry suggests (foot lever 0.0392 m in pitch and 0.0202 m in roll over a 0.027 m crank, which would give about 4.2 x and 1.1 x one motor) is my own reading of that file, not a vendor statement: UNVERIFIED."
+  },
+  {
+   "name": "J11_ANKLE_ROLL_R",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0134,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H x2 via parallel ankle linkage (modelled serial)",
+   "armature_source": "Corrected 2026-12-30 from 0.0067 under the same rule as the Unitree G1 and H1-2 ankles: 0.0067 is EngineAI's value for ONE Q25 motor (engineai_rl_lab tracking/robots/pm01.py: ARMATURE_Q25 = 0.0067, put unchanged on hip yaw, waist, shoulder, elbow and ankle joints). The vendor's native SDK declares each ankle a parallel group (assets/config/pm01_edu/model/default.yaml: parallel_groups left_ankle = [J04_ANKLE_PITCH_L, J05_ANKLE_ROLL_L], right_ankle = [J10, J11]) and gives its two-rod geometry (assets/config/pm01_edu/parallel_ankle/default.yaml: two cranks link_ab 0.027 m at heights 0.1779 and 0.24205 m, rods link_bc 0.18883 and 0.25255 m, foot points (0.0392, -+0.0202, 0.002) m), i.e. two motors in the shank drive pitch and roll together, so both rotors turn with either axis: 2 x 0.0067 = 0.0134 (nominal 1:1 linkage). Not applied: the ratio the geometry suggests (foot lever 0.0392 m in pitch and 0.0202 m in roll over a 0.027 m crank, which would give about 4.2 x and 1.1 x one motor) is my own reading of that file, not a vendor statement: UNVERIFIED."
+  },
+  {
+   "name": "J12_WAIST_YAW",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H-L (planetary; no separate vendor spec, treated as Q25H)"
+  },
+  {
+   "name": "J13_SHOULDER_PITCH_L",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H (planetary, 25:1)"
+  },
+  {
+   "name": "J14_SHOULDER_ROLL_L",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H (planetary, 25:1)"
+  },
+  {
+   "name": "J15_SHOULDER_YAW_L",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H (planetary, 25:1)"
+  },
+  {
+   "name": "J16_ELBOW_PITCH_L",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H (planetary, 25:1)"
+  },
+  {
+   "name": "J17_ELBOW_YAW_L",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H (planetary, 25:1)"
+  },
+  {
+   "name": "J18_SHOULDER_PITCH_R",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H (planetary, 25:1)"
+  },
+  {
+   "name": "J19_SHOULDER_ROLL_R",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H (planetary, 25:1)"
+  },
+  {
+   "name": "J20_SHOULDER_YAW_R",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H (planetary, 25:1)"
+  },
+  {
+   "name": "J21_ELBOW_PITCH_R",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H (planetary, 25:1)"
+  },
+  {
+   "name": "J22_ELBOW_YAW_R",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H (planetary, 25:1)"
+  },
+  {
+   "name": "J23_HEAD_YAW",
+   "effort": 52.0,
+   "speed": 35.2,
+   "armature": 0.0067,
+   "frictionloss": 0.8,
+   "actuator": "EngineAI Q25H (planetary, 25:1)"
+  }
+ ],
+ "total_mass_kg_mjcf": 40.922811,
+ "vendor_mass_kg": 44.0,
+ "vendor_height_m": 1.4,
+ "sources": [
+  "GMR/assets/engineai_pm01/pm_v2.xml (+xml/serial_links.xml, xml/serial_actuators.xml, xml/serial_pm_v2.xml): actuatorfrcrange/ctrlrange 164 (hip pitch, hip roll, knee) and 61 (all other joints); armature 0.045325 / 0.039175; class 'joint' frictionloss 0.8, damping 0.6; total mass 40.9228 kg. No velocity limits in the MJCF.",
+  "https://github.com/engineai-robotics/engineai_ros2_workspace (branch community) src/simulation/mujoco/assets/resource/robot/pm_v2/xml/*.xml and urdf/serial_pm_v2.urdf: official origin of the local MJCF (serial_links.xml and serial_actuators.xml identical to the local copies); URDF effort 164/61, velocity 26.3/35.2 rad/s, mass 40.921 kg.",
+  "https://github.com/engineai-robotics/engineai_robotics_description (master) pm01_edu/urdf/serial_pm01_edu.urdf (v2) and pm01_lidar/urdf/serial_pm01_edu.urdf: effort 164/61, velocity 26.3/35.2 rad/s, mass 40.921 kg.",
+  "https://github.com/engineai-robotics/engineai_robotics_native_sdk (main) assets/resource/robot/pm01_edu/xml/serial_links.xml + serial_pm01_edu.xml: same actuatorfrcrange 164/61, armature 0.045325/0.039175, frictionloss 0.8, damping 0.6; assets/config/pm01_edu/model/default.yaml + parallel_ankle/default.yaml: ankle pitch/roll of each leg form a parallel group driven through a linkage.",
+  "https://github.com/engineai-robotics/engineai_rl_lab (main) source/engineai_rl_lab/engineai_rl_lab/tasks/tracking/robots/pm01.py: vendor constants commented 'Physical Parameters (based on pm.py motor specs)': Q90 motor armature 0.0453, effort 164.0, velocity 26.3; Q25 motor armature 0.0067, effort 52.0, velocity 35.2.",
+  "https://github.com/engineai-robotics/engineai_rl_lab (main) .../tasks/locomotion/amp/robots/pm01.py and https://github.com/engineai-robotics/engineai_amp (main) source/engineai_lab/robots/pm01.py: effort 164 (hip pitch/roll, knee), 61 (hip yaw, shoulder, elbow, waist), 54.9 (ankle pitch/roll); velocity 26.3 / 35.2.",
+  "https://github.com/engineai-robotics/engineai_amp (main) source/engineai_lab/assets/pm01/urdf/serial_pm01.urdf: vendor URDF with effort 164 (Q90 joints) and 52 (all Q25 joints), velocity 26.3/35.2.",
+  "https://engineai.com.cn/open/docs/pm01/pm01/04?product=pm01 (official docs, 'joint system'): Q90H max torque 145 N.m, 130 Nm/kg, max speed 6400 rpm, reduction ratio 25, 1.1 kg, 86x62 mm, 48 V; Q25H max torque 50 N.m, 100 Nm/kg, 8400 rpm, ratio 25, 0.5 kg, 62x60 mm; joint->motor table (Q90H: hip pitch, hip roll, knee; Q25H-L: hip yaw, waist yaw; Q25H: ankles, arms, head). No rotor inertia given.",
+  "https://engineai.com.cn/open/docs/pm01/pm01/01?product=pm01 (official docs, overview): 1400(H)x535.55(W)x252.66(D) mm, weight with battery about 43 kg, 24 DOF, '145 N.m joint torque'.",
+  "https://en.engineai.com.cn/product-pm01 (official product page, 2026 Education Edition): 1400(H)x540(W)x253(D) mm, approx. 44.0 kg with battery, max torque 164 N.m, peak torque density 145 Nm/kg (footnote: values may vary with conditions); 'Technical Highlights' text says peak torque 130 N.m. https://www.engineai.com.cn/product-pm01 (CN page) lists approx. 44.5 kg."
+ ],
+ "disagreements": [
+  "Q90H peak torque (hip pitch, hip roll, knee): 164 N.m in source MJCF, all vendor URDFs, vendor RL configs and the 2026 product page; 145 N.m in the vendor docs actuator table and docs overview; 130 N.m in the product page 'Technical Highlights' text. Chosen 164 (current product page + MJCF + URDF).",
+  "Q25H / Q25H-L peak torque (hip yaw, ankles, waist, arms, head): 61 N.m in source MJCF and in the vendor URDFs of engineai_ros2_workspace, engineai_robotics_description and engineai_robotics_native_sdk; 52 N.m in the vendor engineai_amp URDF and in the engineai_rl_lab 'motor specs' constants; 50 N.m in the vendor docs actuator table; vendor AMP configs use 54.9 N.m on ankle pitch/roll and 61 elsewhere. Chosen 52 (vendor actuator-level value in two vendor files, within 4% of the docs table); the source MJCF value is 61.",
+  "Q25H reflected rotor inertia: source MJCF (and native_sdk / ros2_workspace MJCF) 0.039175 kg.m2; vendor engineai_rl_lab 'motor specs' constant 0.0067 kg.m2 (5.8x smaller). Chosen 0.0067 (vendor actuator-level constant; 0.039175/25^2 = 6.3e-5 kg.m2 rotor inertia would nearly equal the Q90H rotor at 7.25e-5 although Q25H is 0.5 kg / 62 mm vs 1.1 kg / 86 mm). Neither value is backed by a datasheet rotor inertia; treat as unverified.",
+  "Q90H armature: MJCF 0.045325 vs vendor RL constant 0.0453 (rounding only). Chosen 0.045325.",
+  "Q90H max speed: URDF and vendor RL constants 26.3 rad/s; vendor docs 6400 rpm / 25 = 26.81 rad/s (2% higher). Q25H: URDF 35.2 rad/s; docs 8400 rpm / 25 = 35.19 rad/s (agree). Chosen URDF values.",
+  "Mass: MJCF 40.92 kg (URDF 40.92 kg) vs vendor 'with battery' approx. 44.0 kg (EN product page, 2026 Education Edition), 44.5 kg (CN product page), about 43 kg (docs). Width/depth also differ slightly between docs and product page; height 1400 mm in all."
+ ],
+ "notes": "speed = vendor URDF velocity limit = motor 'max speed' (rpm) / gear ratio 25; the vendor does not say whether this is no-load, and no torque-speed curve is published, so 'stall' is omitted. armature = reflected rotor inertia as given by the vendor (no rotor inertia in any datasheet; the 25:1 ratio is from the docs table); Q25H value disputed, see disagreements. frictionloss 0.8 N.m is the MJCF class default for every joint (the MJCF also sets joint damping 0.6 N.m.s/rad, not part of this table). Q25H-L (hip yaw, waist yaw) has no separate vendor specification; it is given Q25H values because MJCF/URDF use identical limits for it. Ankle pitch/roll are driven by two Q25H motors through a parallel linkage (vendor native SDK parallel_ankle config); the MJCF/URDF model them as serial joints carrying the single-motor limits, and no linkage ratio was applied here (joint-level torque/speed/armature at the ankle are therefore unverified). J23_HEAD_YAW is actuated in the source MJCF and listed as Q25H by the vendor. Third-party pages quoting 300 N.m / 1.38 m / 40 kg were ignored. 2026-12-30 correction: ankle pitch/roll armature 0.0067 -> 0.0134 (two Q25H per ankle through the parallel linkage, see armature_source on those joints). Ankle effort and speed are still the single-motor numbers of the MJCF/URDF (vendor RL configs use 52 or 54.9 N·m on the ankle joints): unchanged, no vendor joint-level value found. Ankle armature rule (2026-12-30, the same for every robot): (1) where the vendor publishes a joint-level ankle armature that already contains the linkage (Booster K1, T1: booster_train parallel-ankle factors; HighTorque Hi: vendor MJCF 'with link armature'), that value is used; (2) where the vendor documents a two-motor parallel ankle and the only armature available is that of ONE motor, both ankle axes get 2 x the single-motor value, because both rotors turn whenever either axis moves; this is the nominal 1:1 linkage assumption that Unitree's own G1 mimic config and mjlab use (G1: 2 x 0.003609725 = 0.00721945); (3) where no per-motor armature exists at all (Kuavo 'CK' motors: 0.05 is the blanket value of every Leju file; Tienkung: none published), nothing is doubled. The value is chosen by this rule from the mechanism, not by how the robot then tracks."
+}

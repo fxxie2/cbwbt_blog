@@ -1,0 +1,258 @@
+{
+ "robot": "unitree_h1_2",
+ "source_model": "GMR/assets/unitree_h1_2/h1_2_handless.xml",
+ "joints": [
+  {
+   "name": "left_hip_yaw_joint",
+   "effort": 200.0,
+   "speed": 23.0,
+   "armature": 0.063259741,
+   "frictionloss": 0.0,
+   "actuator": "Unitree M107, medium gearbox (M107-15, ratio 15: variant inferred, not stated per joint by Unitree)"
+  },
+  {
+   "name": "left_hip_pitch_joint",
+   "effort": 200.0,
+   "speed": 23.0,
+   "armature": 0.063259741,
+   "frictionloss": 0.0,
+   "actuator": "Unitree M107, medium gearbox (M107-15, ratio 15: variant inferred, not stated per joint by Unitree)"
+  },
+  {
+   "name": "left_hip_roll_joint",
+   "effort": 200.0,
+   "speed": 23.0,
+   "armature": 0.063259741,
+   "frictionloss": 0.0,
+   "actuator": "Unitree M107, medium gearbox (M107-15, ratio 15: variant inferred, not stated per joint by Unitree)"
+  },
+  {
+   "name": "left_knee_joint",
+   "effort": 300.0,
+   "speed": 14.0,
+   "armature": 0.160478022,
+   "frictionloss": 0.0,
+   "actuator": "Unitree M107, large gearbox (M107-24, ratio 24: variant inferred, not stated per joint by Unitree)"
+  },
+  {
+   "name": "left_ankle_pitch_joint",
+   "effort": 60.0,
+   "speed": 9.0,
+   "armature": 0.01,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_1 (group label in unitree_rl_mjlab; on the robot each ankle is driven by two motors A/B through a parallel linkage; no datasheet found)",
+   "armature_source": "Corrected 2026-12-30 from 0.005 (decided by the user): 0.005 is the per-motor value of the GO2HV_1 group in Unitree's unitree_rl_mjlab H1-2 config, the same number that config puts on the single-motor shoulder pitch/roll joints. Unitree's H1-2 ankle documentation (support.unitree.com H1_developer 'H1-2 Ankle control routine') states that each ankle is a parallel mechanism in which two motor-driven joints A and B produce the URDF's serial pitch and roll joints, so both rotors turn with either axis: 2 x 0.005 = 0.01 (nominal 1:1 linkage, ratio not published), the same rule as the G1 ankle (2 x N5020)."
+  },
+  {
+   "name": "left_ankle_roll_joint",
+   "effort": 40.0,
+   "speed": 9.0,
+   "armature": 0.01,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_1 (group label in unitree_rl_mjlab; on the robot each ankle is driven by two motors A/B through a parallel linkage; no datasheet found)",
+   "armature_source": "Corrected 2026-12-30 from 0.005 (decided by the user): 0.005 is the per-motor value of the GO2HV_1 group in Unitree's unitree_rl_mjlab H1-2 config, the same number that config puts on the single-motor shoulder pitch/roll joints. Unitree's H1-2 ankle documentation (support.unitree.com H1_developer 'H1-2 Ankle control routine') states that each ankle is a parallel mechanism in which two motor-driven joints A and B produce the URDF's serial pitch and roll joints, so both rotors turn with either axis: 2 x 0.005 = 0.01 (nominal 1:1 linkage, ratio not published), the same rule as the G1 ankle (2 x N5020)."
+  },
+  {
+   "name": "right_hip_yaw_joint",
+   "effort": 200.0,
+   "speed": 23.0,
+   "armature": 0.063259741,
+   "frictionloss": 0.0,
+   "actuator": "Unitree M107, medium gearbox (M107-15, ratio 15: variant inferred, not stated per joint by Unitree)"
+  },
+  {
+   "name": "right_hip_pitch_joint",
+   "effort": 200.0,
+   "speed": 23.0,
+   "armature": 0.063259741,
+   "frictionloss": 0.0,
+   "actuator": "Unitree M107, medium gearbox (M107-15, ratio 15: variant inferred, not stated per joint by Unitree)"
+  },
+  {
+   "name": "right_hip_roll_joint",
+   "effort": 200.0,
+   "speed": 23.0,
+   "armature": 0.063259741,
+   "frictionloss": 0.0,
+   "actuator": "Unitree M107, medium gearbox (M107-15, ratio 15: variant inferred, not stated per joint by Unitree)"
+  },
+  {
+   "name": "right_knee_joint",
+   "effort": 300.0,
+   "speed": 14.0,
+   "armature": 0.160478022,
+   "frictionloss": 0.0,
+   "actuator": "Unitree M107, large gearbox (M107-24, ratio 24: variant inferred, not stated per joint by Unitree)"
+  },
+  {
+   "name": "right_ankle_pitch_joint",
+   "effort": 60.0,
+   "speed": 9.0,
+   "armature": 0.01,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_1 (group label in unitree_rl_mjlab; on the robot each ankle is driven by two motors A/B through a parallel linkage; no datasheet found)",
+   "armature_source": "Corrected 2026-12-30 from 0.005 (decided by the user): 0.005 is the per-motor value of the GO2HV_1 group in Unitree's unitree_rl_mjlab H1-2 config, the same number that config puts on the single-motor shoulder pitch/roll joints. Unitree's H1-2 ankle documentation (support.unitree.com H1_developer 'H1-2 Ankle control routine') states that each ankle is a parallel mechanism in which two motor-driven joints A and B produce the URDF's serial pitch and roll joints, so both rotors turn with either axis: 2 x 0.005 = 0.01 (nominal 1:1 linkage, ratio not published), the same rule as the G1 ankle (2 x N5020)."
+  },
+  {
+   "name": "right_ankle_roll_joint",
+   "effort": 40.0,
+   "speed": 9.0,
+   "armature": 0.01,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_1 (group label in unitree_rl_mjlab; on the robot each ankle is driven by two motors A/B through a parallel linkage; no datasheet found)",
+   "armature_source": "Corrected 2026-12-30 from 0.005 (decided by the user): 0.005 is the per-motor value of the GO2HV_1 group in Unitree's unitree_rl_mjlab H1-2 config, the same number that config puts on the single-motor shoulder pitch/roll joints. Unitree's H1-2 ankle documentation (support.unitree.com H1_developer 'H1-2 Ankle control routine') states that each ankle is a parallel mechanism in which two motor-driven joints A and B produce the URDF's serial pitch and roll joints, so both rotors turn with either axis: 2 x 0.005 = 0.01 (nominal 1:1 linkage, ratio not published), the same rule as the G1 ankle (2 x N5020)."
+  },
+  {
+   "name": "torso_joint",
+   "effort": 200.0,
+   "speed": 23.0,
+   "armature": 0.063259741,
+   "frictionloss": 0.0,
+   "actuator": "Unitree M107, medium gearbox (M107-15, ratio 15: variant inferred, not stated per joint by Unitree)"
+  },
+  {
+   "name": "left_shoulder_pitch_joint",
+   "effort": 40.0,
+   "speed": 9.0,
+   "armature": 0.005,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_1 (group label in unitree_rl_mjlab; no datasheet found)"
+  },
+  {
+   "name": "left_shoulder_roll_joint",
+   "effort": 40.0,
+   "speed": 9.0,
+   "armature": 0.005,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_1 (group label in unitree_rl_mjlab; no datasheet found)"
+  },
+  {
+   "name": "left_shoulder_yaw_joint",
+   "effort": 18.0,
+   "speed": 20.0,
+   "armature": 0.002,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_2 (group label in unitree_rl_mjlab; no datasheet found)"
+  },
+  {
+   "name": "left_elbow_joint",
+   "effort": 18.0,
+   "speed": 20.0,
+   "armature": 0.002,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_2 (group label in unitree_rl_mjlab; no datasheet found)"
+  },
+  {
+   "name": "left_wrist_roll_joint",
+   "effort": 19.0,
+   "speed": 31.4,
+   "armature": 0.002,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_2 (group label in unitree_rl_mjlab; no datasheet found)"
+  },
+  {
+   "name": "left_wrist_pitch_joint",
+   "effort": 19.0,
+   "speed": 31.4,
+   "armature": 0.002,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_2 (group label in unitree_rl_mjlab; no datasheet found)"
+  },
+  {
+   "name": "left_wrist_yaw_joint",
+   "effort": 19.0,
+   "speed": 31.4,
+   "armature": 0.002,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_2 (group label in unitree_rl_mjlab; no datasheet found)"
+  },
+  {
+   "name": "right_shoulder_pitch_joint",
+   "effort": 40.0,
+   "speed": 9.0,
+   "armature": 0.005,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_1 (group label in unitree_rl_mjlab; no datasheet found)"
+  },
+  {
+   "name": "right_shoulder_roll_joint",
+   "effort": 40.0,
+   "speed": 9.0,
+   "armature": 0.005,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_1 (group label in unitree_rl_mjlab; no datasheet found)"
+  },
+  {
+   "name": "right_shoulder_yaw_joint",
+   "effort": 18.0,
+   "speed": 20.0,
+   "armature": 0.002,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_2 (group label in unitree_rl_mjlab; no datasheet found)"
+  },
+  {
+   "name": "right_elbow_joint",
+   "effort": 18.0,
+   "speed": 20.0,
+   "armature": 0.002,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_2 (group label in unitree_rl_mjlab; no datasheet found)"
+  },
+  {
+   "name": "right_wrist_roll_joint",
+   "effort": 19.0,
+   "speed": 31.4,
+   "armature": 0.002,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_2 (group label in unitree_rl_mjlab; no datasheet found)"
+  },
+  {
+   "name": "right_wrist_pitch_joint",
+   "effort": 19.0,
+   "speed": 31.4,
+   "armature": 0.002,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_2 (group label in unitree_rl_mjlab; no datasheet found)"
+  },
+  {
+   "name": "right_wrist_yaw_joint",
+   "effort": 19.0,
+   "speed": 31.4,
+   "armature": 0.002,
+   "frictionloss": 0.0,
+   "actuator": "GO2HV_2 (group label in unitree_rl_mjlab; no datasheet found)"
+  }
+ ],
+ "total_mass_kg_mjcf": 66.984,
+ "vendor_mass_kg": 70.0,
+ "vendor_height_m": 1.78,
+ "sources": [
+  "GMR/assets/unitree_h1_2/h1_2_handless.xml: 27 hinge joints (6 per leg, torso, 7 per arm) plus a free joint; joint actuatorfrcrange ±200 (hip yaw/pitch/roll, torso), ±300 (knee), ±60 (ankle pitch), ±40 (ankle roll, shoulder pitch/roll), ±18 (shoulder yaw, elbow), ±19 (wrist roll/pitch/yaw) N·m; motors without ctrlrange; no armature, frictionloss or damping; total mass 66.984 kg",
+  "GMR/assets/unitree_h1_2/h1_2_handless.urdf: <limit effort> equal to the MJCF actuatorfrcrange on all 27 joints; velocity 23 (hips, torso), 14 (knee), 9 (ankle pitch/roll, shoulder pitch/roll), 20 (shoulder yaw, elbow), 31.4 (wrists) rad/s; link mass sum 66.984 kg. GMR/assets/unitree_h1_2/h1_2.urdf (with hands) has the same limits on these 27 joints",
+  "https://github.com/unitreerobotics/unitree_ros (master @aba18f4) robots/h1_2_description/h1_2_handless.urdf and h1_2_handless.xml: same effort, velocity and actuatorfrcrange on all 27 joints, mass 66.984 kg, no armature/frictionloss/damping (the local MJCF differs only in geoms and scene elements)",
+  "https://github.com/unitreerobotics/unitree_mujoco (main @1eb6642) unitree_robots/h1_2/h1_2_handless.xml: same actuatorfrcrange, motor ctrlrange equal to it, and a joint default of armature 0.1, damping 1, frictionloss 0.2 on every joint",
+  "https://github.com/unitreerobotics/unitree_rl_gym (main @276801e) resources/robots/h1_2/h1_2_12dof.urdf (legs only): effort 200 / 300 / 60 (ankle pitch) / 40 (ankle roll), velocity 23 / 14 / 9; legged_gym/envs/h1_2/h1_2_config.py: Isaac Gym asset armature 1e-3 on all joints",
+  "https://github.com/unitreerobotics/unitree_rl_mjlab (main @9a8e131) src/assets/robots/unitree_h1_2/h1_2_constants.py (Unitree's H1-2 actuator config; the repo also ships an H1-2 deploy config and a real-robot demo clip): M107_24_2 (hip yaw/pitch/roll, torso) effort_limit 200, armature 0.025; M107_24_1 (knee) 300, 0.04; GO2HV_1 (ankle pitch/roll, shoulder pitch/roll) 40, 0.005; GO2HV_2 (shoulder yaw, elbow, wrist roll/pitch/yaw) 18, 0.002; no velocity limits; its h1_2.xml has no joint armature, frictionloss or force range",
+  "https://github.com/unitreerobotics/unitree_rl_lab (main @4960b84) source/unitree_rl_lab/unitree_rl_lab/assets/robots/unitree_actuators.py: Unitree torque-speed (T-N) actuator models, full torque Y1 up to knee-point speed X1, then linear to zero at no-load speed X2; Y2 = peak torque with torque opposite to speed. UnitreeActuatorCfg_M107_15: X1 14.0 rad/s, X2 25.6 rad/s, Y1 150.0 N·m, Y2 182.8 N·m, armature 0.063259741 kg·m²; UnitreeActuatorCfg_M107_24: X1 8.8, X2 16, Y1 240, Y2 292.5, armature 0.160478022; UnitreeActuatorCfg_Go2HV: X1 13.5, X2 30, Y1 20.2, Y2 23.4, no armature. The class docstring gives armature = J2 + J1*i2^2 + Jr*(i1*i2)^2 (rotor and gear-stage inertias reflected to the output). Neither M107 class is used by any robot config in any branch of the repo (main, lab21, isaaclab3.0, devel-newton, dev/add_new_robots); branch dev/add_new_robots adds friction Fs/Fd 0.16/0.016 (M107_15) and 2.4/0.24 (M107_24). The repo has no H1-2 robot config (only deploy/robots/h1_2); its UNITREE_H1_CFG gives the H1 groups with the same names velocity_limit 23 (hips, torso), 14 (knee), 9 (GO2HV-1), 20 (GO2HV-2)",
+  "https://github.com/unitreerobotics/unitree_sdk2 (main @be1afa8) example/h1/low_level/h1_27dof_example.cpp: H1-2 motor types per joint: hip yaw/pitch/roll and waist = GearboxM, knee = GearboxL, ankles and all arm joints = GearboxS",
+  "https://support.unitree.com/home/en/H1_developer/About_H1-2 (official SDK docs; text at https://doc-cdn.unitree.com/10/271/en/10_271_en): 27 joint motors; 'M107 joint motor' maximum torque 360 N·m; spec table: (1503+285) mm x 510 mm x 287 mm, about 70 kg, 'Ultimate Torque of Joint Unit' knee about 360 N·m, hip about 220 N·m, waist about 220 N·m, ankle about 75 x 2 N·m; 'Arm joint performance (peak torque)' shoulder about 120 N·m, elbow about 120 N·m, wrist about 30 N·m; arm load peak about 21 kg, rated about 7 kg; no joint speeds",
+  "https://support.unitree.com/home/en/H1_developer/H1-2_Joint_motor_sequence (official; https://doc-cdn.unitree.com/10/297/en/10_297_en): servo mode 0x0A on hips, knees and torso; 0x01 on ankles and all arm joints",
+  "https://support.unitree.com/home/en/H1_developer/H1-2_Ankle control routine (official; https://doc-cdn.unitree.com/10/299/en/10_299_en): each ankle is a parallel mechanism, two motor-driven joints A and B produce the serial pitch and roll joints of the URDF; the robot converts pitch/roll commands internally ('PR mode'); no linkage ratio given",
+  "https://www.unitree.com/h1/ (official product page, H1 and H1-2): H1 about 180 cm, about 47 kg, peak joint torque knee about 360 N·m, hip about 220 N·m, ankle about 59 N·m, arm about 75 N·m; H1-2 about 178 cm, about 70 kg, 27 DoF, knee about 360, hip about 220, waist about 220, ankle about 75 x 2, shoulder about 120, elbow about 120, wrist about 30 N·m; 'Unitree M107 joint motor' max torque 360 N·m, 1.9 kg (189 N·m/kg); no joint speeds, gear ratios or rotor inertias"
+ ],
+ "disagreements": [
+  "Peak torque, arm (LARGE): source MJCF, URDF, unitree_ros and unitree_mujoco give 40 N·m (shoulder pitch/roll), 18 N·m (shoulder yaw, elbow) and 19 N·m (wrists), and unitree_rl_mjlab gives 40 / 18 / 18; Unitree's product page and SDK docs state shoulder about 120 N·m, elbow about 120 N·m, wrist about 30 N·m (3x to 6.7x higher for shoulder and elbow, 1.6x for the wrist). The 40 / 18 limits are identical to the H1's although the H1-2 arm is different hardware, so they may be carried over from the H1 model (UNVERIFIED). Model-file values used.",
+  "Peak torque, ankle: 60 N·m (pitch) and 40 N·m (roll) in MJCF / URDF / unitree_mujoco / unitree_rl_gym; 40 N·m on both in unitree_rl_mjlab; 'about 75 x 2 N·m' on the product page and SDK docs (apparently two motors per ankle). 60 / 40 used.",
+  "Peak torque, wrists: 19 N·m in MJCF / URDF vs 18 N·m in unitree_rl_mjlab (wrists share its 18 N·m GO2HV_2 group). 19 used.",
+  "Peak torque, hips/torso: 200 N·m in MJCF / URDF / unitree_rl_gym / unitree_rl_mjlab; about 220 N·m (hip, waist) on the product page and SDK docs; 150 / 182.8 N·m in Unitree's M107_15 torque-speed model. 200 used.",
+  "Peak torque, knee: 300 N·m in MJCF / URDF / unitree_rl_gym / unitree_rl_mjlab; about 360 N·m on the product page and SDK docs; 240 / 292.5 N·m in the M107_24 torque-speed model. 300 used.",
+  "Speed: URDF 23 rad/s (hips, torso) and 14 rad/s (knee) vs no-load 25.6 / 16 rad/s (knee points 14.0 / 8.8) in the M107_15 / M107_24 models. URDF values used.",
+  "Armature: none (0) in the source MJCF and unitree_ros; 0.1 on every joint in unitree_mujoco; 1e-3 on every joint in unitree_rl_gym; 0.025 / 0.04 / 0.005 / 0.002 per group in unitree_rl_mjlab; 0.063259741 (M107_15) and 0.160478022 (M107_24) in Unitree's M107 actuator models. Used: M107 model values on hips, torso and knee (2.5x and 4x the unitree_rl_mjlab values); unitree_rl_mjlab values on ankle and arm joints.",
+  "Actuator naming: unitree_rl_mjlab labels both the knee and the hip/torso group 'M107_24', but 200 N·m with a 23 rad/s URDF limit does not fit the M107_24 model (no-load 16 rad/s) and fits M107_15; unitree_sdk2 marks hips and waist GearboxM and the knee GearboxL.",
+  "Frictionloss / damping: none in the source MJCF and unitree_ros; unitree_mujoco's copy of the same model sets frictionloss 0.2 N·m and damping 1 N·m·s/rad on every joint. 0 used (source MJCF).",
+  "Knee range (not a motor value): -0.12..2.19 rad in the source MJCF, URDF and unitree_mujoco; -0.26..2.05 rad in the unitree_rl_gym URDF and the SDK docs table.",
+  "SDK docs joint table uses an older arm layout (elbow_pitch, elbow_roll, wrist_pitch, wrist_yaw) and a torso range of -3.14..1.57 rad; the model files have elbow, wrist_roll, wrist_pitch, wrist_yaw and torso ±2.35 rad.",
+  "Mass: MJCF and URDF 66.984 kg (handless) vs Unitree's 'about 70 kg'. Height: product page 'about 178 cm'; SDK docs key dimension (1503+285) mm = 1.788 m."
+ ],
+ "notes": "effort = Unitree's per-joint torque limit: source MJCF actuatorfrcrange = URDF effort on all 27 joints (also unitree_ros and unitree_mujoco; unitree_rl_gym confirms the 12 leg joints; unitree_rl_mjlab confirms hips, torso, knee, ankle roll, shoulders and elbow). Unitree's product page and SDK docs state higher approximate 'ultimate' torques per joint category (knee 360, hip 220, waist 220, ankle 75 x 2, shoulder 120, elbow 120, wrist 30 N·m); they were not used because they are not per joint and come without speeds, but for the ARM the gap is large enough that the model-file limits probably understate the real hardware: treat arm efforts as UNVERIFIED. speed = URDF velocity limit; Unitree does not say whether it is a no-load or a rated maximum (UNVERIFIED which). The MJCF and unitree_rl_mjlab carry no speed limits; the second source is the unitree_rl_gym URDF for the legs and the unitree_rl_lab H1 config for the same-named groups (23 / 14 / 9 / 20). The wrist speed 31.4 rad/s is in Unitree's URDFs only (single source). armature, hips/torso/knee: Unitree's M107_15 / M107_24 actuator-model values (rotor and gear inertias reflected to the output). The assignment (M107_15 on hips and torso, M107_24 on the knee) is an INFERENCE, not a Unitree statement: the docs say the H1-2 uses the M107 motor (360 N·m maximum), the suffix follows Unitree's gear-ratio naming, 24/15 = 1.6 matches the knee/hip torque and speed ratios, and unitree_sdk2 marks hips and waist as the medium and the knee as the large gearbox. If only values Unitree assigns to H1-2 joints are wanted, use 0.025 (hips, torso) and 0.04 (knee) from unitree_rl_mjlab. armature, ankle and arm joints: 0.005 / 0.002 are the per-group values of Unitree's unitree_rl_mjlab H1-2 config (single source; round numbers, not shown to be rotor inertia x ratio²; no rotor inertia or gear ratio is published): UNVERIFIED as physical quantities, and for the arm they belong to the same config that uses the 40 / 18 N·m limits. Ankle: the URDF/MJCF pitch and roll joints are the serial equivalent of a two-motor parallel linkage; the linkage ratio is not published, so no linkage factor is included in the ankle armature. stall is omitted: Unitree's torque-speed models exist only for the M107 variants and are not assigned to H1-2 joints by Unitree, and their peak torques (150 / 240 N·m) differ from the joint limits used here. If that curve is wanted for hips/torso and knee, the consistent set is effort 150 / 240, speed 25.6 / 16 (no-load), stall = Y1*X2/(X2-X1) = 331.03 / 533.33 N·m. No torque-speed curve exists for the ankle, arm and wrist motors. Actuator names GO2HV_1 / GO2HV_2 are only group labels in unitree_rl_mjlab; no motor model or datasheet for the ankle, arm and wrist actuators was found. frictionloss = 0 because the source MJCF defines none. vendor_mass_kg and vendor_height_m are Unitree's 'about 70 kg' and 'about 178 cm' (Unitree does not say whether hands are included; the model is handless). Joint order follows the MJCF (hip yaw, pitch, roll). 2026-12-30 correction: ankle pitch/roll armature 0.005 -> 0.01 (two motors A/B per ankle, see armature_source on those joints). The earlier sentence 'no linkage factor is included in the ankle armature' is superseded for the motor count; the linkage ratio itself is still unpublished. Effort and speed unchanged. Ankle armature rule (2026-12-30, the same for every robot): (1) where the vendor publishes a joint-level ankle armature that already contains the linkage (Booster K1, T1: booster_train parallel-ankle factors; HighTorque Hi: vendor MJCF 'with link armature'), that value is used; (2) where the vendor documents a two-motor parallel ankle and the only armature available is that of ONE motor, both ankle axes get 2 x the single-motor value, because both rotors turn whenever either axis moves; this is the nominal 1:1 linkage assumption that Unitree's own G1 mimic config and mjlab use (G1: 2 x 0.003609725 = 0.00721945); (3) where no per-motor armature exists at all (Kuavo 'CK' motors: 0.05 is the blanket value of every Leju file; Tienkung: none published), nothing is doubled. The value is chosen by this rule from the mechanism, not by how the robot then tracks."
+}

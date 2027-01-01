@@ -1,0 +1,157 @@
+<mujoco model="engineai_pm01">
+  <compiler angle="radian" autolimits="true" meshdir="."/>
+  <option timestep="0.005"/>
+  <default>
+    <default class="visual">
+      <geom group="2" type="mesh" density="0" contype="0" conaffinity="0"/>
+    </default>
+    <default class="collision">
+      <geom group="2" rgba=".92 .93 .94 1" contype="1" conaffinity="1"/>
+    </default>
+  </default>
+  <asset>
+  </asset>
+  <worldbody>
+    <body name="LINK_BASE" pos="0 0 0">
+      <inertial pos="0.0152575 -1.621e-05 -0.0233311" mass="4.08640035" fullinertia="0.0202159301 0.01531282 0.0121628499 -1.19999904e-06 -0.000377838999 -2.95000004e-06"/>
+      <freejoint name="floating_base"/>
+      <site name="imu" pos="0 0 0" size="0.01"/>
+      <geom name="col_LINK_BASE_0" class="collision" type="capsule" size="0.06741" fromto="0.0166837 -6.19374e-05 -0.0493174 0.0101691 0.000384834 0.0178363"/>
+      <body name="LINK_HIP_PITCH_L" pos="0.01541 0.076141 -0.061208">
+        <inertial pos="0.0101086 0.045246 -0.0119649" mass="1.68628" fullinertia="0.00230275777 0.00202247426 0.00220298797 6.58682156e-05 -2.06201312e-05 -3.96586608e-05"/>
+        <joint name="J00_HIP_PITCH_L" pos="0 0 0" axis="0 0.965926 -0.258819" range="-3.141 2.443"/>
+        <geom name="col_LINK_HIP_PITCH_L_0" class="collision" type="capsule" size="0.04224" fromto="0.0129565 0.0234234 -0.00680595 -0.0260056 0.0581572 -0.0152164"/>
+        <body name="LINK_HIP_ROLL_L" pos="0.048 0.049359 -0.013226">
+          <inertial pos="-0.0186136 0.00234772 -0.0460198" mass="0.632743" fullinertia="0.00133857784 0.00144744839 0.00125214877 -4.642982e-05 0.000320228526 3.06199861e-05"/>
+          <joint name="J01_HIP_ROLL_L" pos="0 0 0" axis="1 0 0" range="-0.436 2.094"/>
+          <geom name="col_LINK_HIP_ROLL_L_0" class="collision" type="capsule" size="0.03441" fromto="0.0133388 0.00253148 -0.000561018 -0.042836 0.00172131 -0.0814497"/>
+          <body name="LINK_HIP_YAW_L" pos="-0.03139 -0.0015951 -0.086016">
+            <inertial pos="-0.00361155 0.00117239 -0.0931007" mass="1.858" fullinertia="0.0163789309 0.0162674084 0.00343388064 -6.20320406e-05 0.00110380001 -0.000413930545"/>
+            <joint name="J02_HIP_YAW_L" pos="0 0 0" axis="0 0 1" range="-1.57 4.014"/>
+            <geom name="col_LINK_HIP_YAW_L_0" class="collision" type="capsule" size="0.04909" fromto="-0.0179453 0.00570547 -0.244088 0.00252261 -0.00165553 -0.0419552"/>
+            <body name="LINK_KNEE_PITCH_L" pos="-0.02602 -2.8566e-05 -0.23655">
+              <inertial pos="-0.00978702 0.00212191 -0.119309" mass="4.29474" fullinertia="0.0531425281 0.0548062051 0.00561042677 7.47121759e-05 0.00581908979 0.000570946512"/>
+              <joint name="J03_KNEE_PITCH_L" pos="0 0 0" axis="0 1 0" range="-0.3491 2.3911"/>
+              <geom name="col_LINK_KNEE_PITCH_L_0" class="collision" type="capsule" size="0.04252" fromto="0.0100202 0.00473491 0.0190141 -0.0351081 0.0024418 -0.349115"/>
+              <body name="LINK_ANKLE_PITCH_L" pos="-0.026756 0.00041994 -0.36305">
+                <inertial pos="0.00126412 0 -0.00661445" mass="0.115345" fullinertia="1.34599851e-05 1.511e-05 1.25300149e-05 0 1.12996833e-06 0"/>
+                <joint name="J04_ANKLE_PITCH_L" pos="0 0 0" axis="0 1 0" range="-0.6807 0.7243"/>
+                <geom name="col_LINK_ANKLE_PITCH_L_0" class="collision" type="capsule" size="0.01068" fromto="-0.00478282 0.00071917 -0.0141556 0.00694741 -0.000738516 0.00323272"/>
+                <body name="LINK_ANKLE_ROLL_L" pos="0 0 -0.015">
+                  <inertial pos="0.0145403 1.18834e-06 -0.022168" mass="0.718868" fullinertia="0.000578451533 0.00276570261 0.0029239425 -2.88799917e-05 -0.000146055351 -2.04995051e-06"/>
+                  <joint name="J05_ANKLE_ROLL_L" pos="0 0 0" axis="1 0 0" range="-0.2618 0.2618"/>
+                  <geom name="sole_left1" class="collision" type="capsule" size="0.01" fromto="-0.0752924 -0.041895 -0.03631 0.128962 -0.041895 -0.03631"/>
+                  <geom name="sole_left2" class="collision" type="capsule" size="0.01" fromto="-0.0752924 -0.0273767 -0.03631 0.129347 -0.0273767 -0.03631"/>
+                  <geom name="sole_left3" class="collision" type="capsule" size="0.01" fromto="-0.0752924 -0.0128583 -0.03631 0.129425 -0.0128583 -0.03631"/>
+                  <geom name="sole_left4" class="collision" type="capsule" size="0.01" fromto="-0.0752924 0.00166 -0.03631 0.129557 0.00166 -0.03631"/>
+                  <geom name="sole_left5" class="collision" type="capsule" size="0.01" fromto="-0.0752924 0.0161783 -0.03631 0.129643 0.0161783 -0.03631"/>
+                  <geom name="sole_left6" class="collision" type="capsule" size="0.01" fromto="-0.0752924 0.0306967 -0.03631 0.129643 0.0306967 -0.03631"/>
+                  <geom name="sole_left7" class="collision" type="capsule" size="0.01" fromto="-0.0752924 0.045215 -0.03631 0.129613 0.045215 -0.03631"/>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="LINK_HIP_PITCH_R" pos="0.01541 -0.076141 -0.061208">
+        <inertial pos="0.0102185 -0.0451673 -0.0122139" mass="1.68024" fullinertia="0.00229703196 0.00202245074 0.0021838773 -6.75904004e-05 -1.6611555e-05 5.50790553e-05"/>
+        <joint name="J06_HIP_PITCH_R" pos="0 0 0" axis="0 0.965926 0.258819" range="-3.141 2.443"/>
+        <geom name="col_LINK_HIP_PITCH_R_0" class="collision" type="capsule" size="0.0422" fromto="0.014391 -0.0249267 -0.00669351 -0.0264256 -0.0559664 -0.0148627"/>
+        <body name="LINK_HIP_ROLL_R" pos="0.048 -0.04936 -0.013226">
+          <inertial pos="-0.0184778 -0.00232999 -0.0457321" mass="0.636736" fullinertia="0.00134870152 0.00145898721 0.00125531027 4.65601413e-05 0.00032421084 -3.01995833e-05"/>
+          <joint name="J07_HIP_ROLL_R" pos="0 0 0" axis="1 0 0" range="-2.094 0.436"/>
+          <geom name="col_LINK_HIP_ROLL_R_0" class="collision" type="capsule" size="0.03451" fromto="0.0134585 -0.00264984 -0.000448362 -0.0419601 -0.00182573 -0.0815674"/>
+          <body name="LINK_HIP_YAW_R" pos="-0.03139 0.0015966 -0.086016">
+            <inertial pos="-0.00365713 -0.00305643 -0.096268" mass="1.83146" fullinertia="0.0161234051 0.0160122849 0.00336782996 5.89204454e-05 0.00108662678 0.000377409305"/>
+            <joint name="J08_HIP_YAW_R" pos="0 0 0" axis="0 0 1" range="-4.014 1.57"/>
+            <geom name="col_LINK_HIP_YAW_R_0" class="collision" type="capsule" size="0.04906" fromto="-0.0175976 -0.00505529 -0.244057 0.00248321 0.0010571 -0.0420007"/>
+            <body name="LINK_KNEE_PITCH_R" pos="-0.02602 2.8566e-05 -0.23655">
+              <inertial pos="-0.00985503 -0.00214867 -0.118986" mass="4.29186" fullinertia="0.0527702603 0.0544605449 0.00563557481 -7.61761585e-05 0.00582342528 -0.000548229084"/>
+              <joint name="J09_KNEE_PITCH_R" pos="0 0 0" axis="0 1 0" range="-0.3491 2.3911"/>
+              <geom name="col_LINK_KNEE_PITCH_R_0" class="collision" type="capsule" size="0.0426" fromto="0.0101308 -0.00473068 0.0189601 -0.0334747 -0.00367147 -0.349027"/>
+              <body name="LINK_ANKLE_PITCH_R" pos="-0.026756 -0.00041994 -0.36305">
+                <inertial pos="0.00073183 0 -0.00669428" mass="0.115345" fullinertia="1.3270008e-05 1.511e-05 1.2719992e-05 -8.38773495e-22 1.19003721e-06 0"/>
+                <joint name="J10_ANKLE_PITCH_R" pos="0 0 0" axis="0 1 0" range="-0.6807 0.7243"/>
+                <geom name="col_LINK_ANKLE_PITCH_R_0" class="collision" type="capsule" size="0.01171" fromto="-0.0129996 -0.00228902 -0.0102953 0.010899 0.00151962 -0.00393927"/>
+                <body name="LINK_ANKLE_ROLL_R" pos="0 0 -0.015">
+                  <inertial pos="0.0146862 1.44997e-05 -0.0222347" mass="0.716592" fullinertia="0.00057593459 0.00275794258 0.00291628596 3.02198048e-05 -0.000143132427 1.94031537e-06"/>
+                  <joint name="J11_ANKLE_ROLL_R" pos="0 0 0" axis="1 0 0" range="-0.2618 0.2618"/>
+                  <geom name="sole_right1" class="collision" type="capsule" size="0.01" fromto="-0.0752924 -0.045215 -0.03631 0.129549 -0.045215 -0.03631"/>
+                  <geom name="sole_right2" class="collision" type="capsule" size="0.01" fromto="-0.0752924 -0.0306967 -0.03631 0.129561 -0.0306967 -0.03631"/>
+                  <geom name="sole_right3" class="collision" type="capsule" size="0.01" fromto="-0.0752924 -0.0161783 -0.03631 0.129579 -0.0161783 -0.03631"/>
+                  <geom name="sole_right4" class="collision" type="capsule" size="0.01" fromto="-0.0752924 -0.00166 -0.03631 0.129615 -0.00166 -0.03631"/>
+                  <geom name="sole_right5" class="collision" type="capsule" size="0.01" fromto="-0.0752924 0.0128583 -0.03631 0.129615 0.0128583 -0.03631"/>
+                  <geom name="sole_right6" class="collision" type="capsule" size="0.01" fromto="-0.0752924 0.0273767 -0.03631 0.129607 0.0273767 -0.03631"/>
+                  <geom name="sole_right7" class="collision" type="capsule" size="0.01" fromto="-0.0752924 0.041895 -0.03631 0.129603 0.041895 -0.03631"/>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="LINK_TORSO_YAW" pos="0.01216 0 0.0809">
+        <inertial pos="-0.0114072 -0.00348592 0.162838" mass="9.01442" fullinertia="0.0849916427 0.0656420721 0.0575767852 -0.000351299957 -0.00487770567 -0.000435789486"/>
+        <joint name="J12_WAIST_YAW" pos="0 0 0" axis="0 0 1" range="-4.014 1.57"/>
+        <geom name="col_LINK_TORSO_YAW_0" class="collision" type="capsule" size="0.09507" fromto="-0.0242161 -0.00577511 0.212713 0.00721883 0.0349311 0.0811547"/>
+        <body name="LINK_SHOULDER_PITCH_L" pos="-0.027105 0.12916 0.21549">
+          <inertial pos="-0.0068739 0.0562468 -0.0156415" mass="0.932155" fullinertia="0.00123482169 0.000720341084 0.00100386322 -5.76795456e-05 2.37192932e-05 -0.0001899414"/>
+          <joint name="J13_SHOULDER_PITCH_L" pos="0 0 0" axis="0 0.998027 0.0627908" range="-2.9671 2.7925"/>
+          <geom name="col_LINK_SHOULDER_PITCH_L_0" class="collision" type="capsule" size="0.02537" fromto="0.002428 0.0134301 0.014056 -0.0173144 0.0869409 -0.0329582"/>
+          <body name="LINK_SHOULDER_ROLL_L" pos="-0.0371 0.066941 -0.020838">
+            <inertial pos="0.037412 0.00677175 -0.0267801" mass="0.510813" fullinertia="0.000992760036 0.0012941195 0.000938889465 -1.56036121e-06 3.33008881e-06 -0.000121289815"/>
+            <joint name="J14_SHOULDER_ROLL_L" pos="0 0 0" axis="1 0 0" range="-0.6108 2.3562"/>
+            <geom name="col_LINK_SHOULDER_ROLL_L_0" class="collision" type="capsule" size="0.03924" fromto="0.0573294 0.0209442 -0.0549502 0.0140881 -0.00126014 0.00688538"/>
+            <body name="LINK_SHOULDER_YAW_L" pos="0.0371 0.017645 -0.070132">
+              <inertial pos="-0.00084545 0.00219391 -0.045665" mass="0.909138" fullinertia="0.00162162741 0.00150870455 0.000787400041 1.76990279e-06 9.97024104e-06 -1.19600679e-05"/>
+              <joint name="J15_SHOULDER_YAW_L" pos="0 0 0" axis="0 -0.0628027 0.998026" range="-2.618 2.618"/>
+              <geom name="col_LINK_SHOULDER_YAW_L_0" class="collision" type="capsule" size="0.02772" fromto="-0.00126853 -0.000565127 -0.118197 -0.000348959 0.00180249 -0.0255277"/>
+              <body name="LINK_ELBOW_PITCH_L" pos="0 0.0065994 -0.10487">
+                <inertial pos="0.00298237 0.00186711 -0.0651846" mass="1.38061" fullinertia="0.00588023908 0.00593735738 0.00083552954 2.81587066e-05 -0.000300120211 -0.00046396948"/>
+                <joint name="J16_ELBOW_PITCH_L" pos="0 0 0" axis="0.00272431 0.998022 0.0628031" range="-2.1948 0.7374"/>
+                <geom name="col_LINK_ELBOW_PITCH_L_0" class="collision" type="capsule" size="0.02451" fromto="0.00873138 0.00812227 -0.13438 -0.00185116 -0.0076351 0.0144013"/>
+                <body name="LINK_ELBOW_YAW_L" pos="0.013817 0.0097723 -0.1547">
+                  <inertial pos="0.020142 0.000217019 -0.0898223" mass="0.468519" fullinertia="0.00168447807 0.0017420296 0.000394162163 9.32442112e-06 0.000308884338 -4.18631303e-05"/>
+                  <joint name="J17_ELBOW_YAW_L" pos="0 0 0" axis="-0.214789 -0.0619207 0.974696" range="-2.618 2.618"/>
+                  <geom name="col_LINK_ELBOW_YAW_L_0" class="collision" type="capsule" size="0.0297" fromto="0.0359737 -0.0155352 -0.159757 0.00197393 0.00820806 -0.0086738"/>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+        <body name="LINK_SHOULDER_PITCH_R" pos="-0.027105 -0.12916 0.21549">
+          <inertial pos="-0.00682535 -0.0562853 -0.0156716" mass="0.929141" fullinertia="0.00123547173 0.000717849776 0.00100507949 5.83004175e-05 2.50305514e-05 0.000189200134"/>
+          <joint name="J18_SHOULDER_PITCH_R" pos="0 0 0" axis="0 0.998027 -0.0627908" range="-2.9671 2.7925"/>
+          <geom name="col_LINK_SHOULDER_PITCH_R_0" class="collision" type="capsule" size="0.02591" fromto="0.00313188 -0.0169059 0.0187017 -0.0138994 -0.0852319 -0.035602"/>
+          <body name="LINK_SHOULDER_ROLL_R" pos="-0.0371 -0.066941 -0.020838">
+            <inertial pos="0.0374584 -0.00675724 -0.0267111" mass="0.509678" fullinertia="0.000991580234 0.001291824 0.000937609766 1.34013966e-06 3.04001572e-06 0.000121061099"/>
+            <joint name="J19_SHOULDER_ROLL_R" pos="0 0 0" axis="1 0 0" range="-2.3562 0.6108"/>
+            <geom name="col_LINK_SHOULDER_ROLL_R_0" class="collision" type="capsule" size="0.03901" fromto="0.0576898 -0.0210078 -0.0549075 0.0135933 0.00116633 0.00666069"/>
+            <body name="LINK_SHOULDER_YAW_R" pos="0.0371 -0.017644 -0.070132">
+              <inertial pos="-0.00081742 -0.00217677 -0.0456691" mass="0.908517" fullinertia="0.00162102115 0.0015079902 0.00078667965 -9.40007226e-07 1.05500747e-05 1.21599999e-05"/>
+              <joint name="J20_SHOULDER_YAW_R" pos="0 0 0" axis="0 0.0627908 0.998027" range="-2.618 2.618"/>
+              <geom name="col_LINK_SHOULDER_YAW_R_0" class="collision" type="capsule" size="0.02734" fromto="-0.000705517 0.000209052 -0.118576 -9.67763e-05 -0.00199056 -0.0252042"/>
+              <body name="LINK_ELBOW_PITCH_R" pos="0 -0.006598 -0.10487">
+                <inertial pos="0.00302244 -0.00191447 -0.0652115" mass="1.38163" fullinertia="0.00587907333 0.00593695968 0.000835389989 -2.75574094e-05 -0.000299089397 0.000464930468"/>
+                <joint name="J21_ELBOW_PITCH_R" pos="0 0 0" axis="0.00272431 0.998023 -0.0627902" range="-2.1948 0.7374"/>
+                <geom name="col_LINK_ELBOW_PITCH_R_0" class="collision" type="capsule" size="0.0245" fromto="0.00860924 -0.00826731 -0.134398 -0.00184376 0.00769671 0.0144014"/>
+                <body name="LINK_ELBOW_YAW_R" pos="0.013817 -0.0097704 -0.1547">
+                  <inertial pos="0.0201943 -0.00022052 -0.0898459" mass="0.468481" fullinertia="0.00168186548 0.00173835904 0.000393114053 -9.61332937e-06 0.000306266867 4.18525417e-05"/>
+                  <joint name="J22_ELBOW_YAW_R" pos="0 0 0" axis="-0.214789 0.0619088 0.974696" range="-2.618 2.618"/>
+                  <geom name="col_LINK_ELBOW_YAW_R_0" class="collision" type="capsule" size="0.02995" fromto="0.0361645 0.0150434 -0.159493 0.00175952 -0.00770525 -0.00905548"/>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+        <body name="LINK_HEAD_YAW" pos="-0.017638 0 0.2961">
+          <inertial pos="0.00358213 0.00030109 0.0882263" mass="0.8451" fullinertia="0.00428260776 0.0050054181 0.00313801414 6.46994133e-06 -0.000482557869 -3.3126664e-07"/>
+          <joint name="J23_HEAD_YAW" pos="0 0 0" axis="0 0 1" range="-0.6109 0.6109"/>
+          <geom name="col_LINK_HEAD_YAW_0" class="collision" type="capsule" size="0.06449" fromto="0.019416 -0.000414787 -0.00599318 0.00498819 0.00138586 0.138153"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <contact>
+
+  </contact>
+</mujoco>

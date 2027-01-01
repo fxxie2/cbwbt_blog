@@ -1,0 +1,190 @@
+{
+ "robot": "tienkung",
+ "source_model": "GMR/assets/tienkung/mjcf/tienkung.xml",
+ "joints": [
+  {
+   "name": "hip_roll_l_joint",
+   "effort": 180.0,
+   "speed": 15.6,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "hip_pitch_l_joint",
+   "effort": 300.0,
+   "speed": 15.6,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "hip_yaw_l_joint",
+   "effort": 180.0,
+   "speed": 15.6,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "knee_pitch_l_joint",
+   "effort": 300.0,
+   "speed": 15.6,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "ankle_pitch_l_joint",
+   "effort": 60.0,
+   "speed": 12.8,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "ankle_roll_l_joint",
+   "effort": 30.0,
+   "speed": 7.8,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "hip_roll_r_joint",
+   "effort": 180.0,
+   "speed": 15.6,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "hip_pitch_r_joint",
+   "effort": 300.0,
+   "speed": 15.6,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "hip_yaw_r_joint",
+   "effort": 180.0,
+   "speed": 15.6,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "knee_pitch_r_joint",
+   "effort": 300.0,
+   "speed": 15.6,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "ankle_pitch_r_joint",
+   "effort": 60.0,
+   "speed": 12.8,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "ankle_roll_r_joint",
+   "effort": 30.0,
+   "speed": 7.8,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "shoulder_pitch_l_joint",
+   "effort": 52.5,
+   "speed": 14.1,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "shoulder_roll_l_joint",
+   "effort": 52.5,
+   "speed": 14.1,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "shoulder_yaw_l_joint",
+   "effort": 52.5,
+   "speed": 14.1,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "elbow_pitch_l_joint",
+   "effort": 52.5,
+   "speed": 14.1,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "shoulder_pitch_r_joint",
+   "effort": 52.5,
+   "speed": 14.1,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "shoulder_roll_r_joint",
+   "effort": 52.5,
+   "speed": 14.1,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "shoulder_yaw_r_joint",
+   "effort": 52.5,
+   "speed": 14.1,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  },
+  {
+   "name": "elbow_pitch_r_joint",
+   "effort": 52.5,
+   "speed": 14.1,
+   "armature": null,
+   "frictionloss": 0.0,
+   "actuator": null
+  }
+ ],
+ "total_mass_kg_mjcf": 61.763374,
+ "vendor_mass_kg": 64.0,
+ "vendor_height_m": 1.73,
+ "sources": [
+  "GMR/assets/tienkung/mjcf/tienkung.xml: joint order/names, total mass 61.763 kg. No torque or speed limits (position actuators with kp only, no forcerange/ctrlrange; jnt_actfrcrange unset), armature 0, frictionloss 0, joint damping = controller kd.",
+  "GMR/assets/tienkung/urdf/tienkung2_lite.urdf (robot name tienkung2_EVT_V4_urdf): <limit effort velocity> per joint = the effort/speed values used here; <dynamics damping=0 friction=0>. File is byte-identical (md5 791a928c...) to the vendor's copy in TienKung-Lab.",
+  "https://github.com/Open-X-Humanoid/TienKung-Lab/blob/main/legged_lab/assets/tienkung2_lite/tienkung.py (commit e09a70b, vendor Isaac Lab config TIENKUNG2LITE_CFG): effort_limit_sim hip_roll 180 / hip_pitch 300 / hip_yaw 180 / knee 300 / ankle_pitch 60 / ankle_roll 30 / arm joints 52.5; velocity_limit_sim 15.6 (hip, knee) / 12.8 (ankle_pitch) / 7.8 (ankle_roll) / 14.1 (arms); no armature key in any actuator group.",
+  "https://docs.ubtrobot.com/walker-tienkung/en/docs/sdk/4 (UBTECH Walker Tienkung SDK doc V2.0.7.x, same table in V2.0.4.x): joint table peak torque / max speed: hip roll 124 N·m, hip pitch 300, hip yaw 124, knee 300 (all 125 rpm); ankle pitch/roll 36 N·m, 128 rpm; shoulder pitch 91 N·m 88 rpm (rated 35); shoulder roll 60 N·m 120 rpm (rated 20); shoulder yaw 30 N·m 73 rpm (rated 10); elbow pitch 30 N·m 73 rpm (rated 10). Joint ranges in that table (hip pitch -160..120 deg, hip yaw +-60, hip roll +-45, knee 0..137, ankle pitch -70..30) equal the ranges of this URDF.",
+  "https://docs.ubtrobot.com/walker-tienkung/en/docs/user-guide/6: Walker Tienkung TK2101 (20 integrated joints: arms 4x2, legs 6x2): height 1730 +- 10 mm, net weight 64 kg, battery 48 V 30 Ah + 3 Ah.",
+  "https://a.storyblok.com/f/298593/x/b9b4f5c422/walker-tienkung-brochure-v1-5.pdf (UBTECH brochure): 21-DOF variant height 172 cm, net weight ~61 kg; '300Nm peak torque'.",
+  "https://docs.ubtrobot.com/walker-tienkung/en/docs/training/1: 'Compatible Models: Walker Tienkung (Lite)', reference project TienKung-Lab (this is the basis for equating Walker Tienkung TK2101 with tienkung2_lite).",
+  "https://github.com/Open-X-Humanoid/TienKung_URDF tiangong2pro_urdf/关键参数/URDF关键参数表 - 天工2.0pro.csv (commit 6481434, TienKung 2.0 PRO, a different variant): hip roll/yaw 235 N·m 160 rpm; hip pitch/knee 330 N·m 150 rpm; ankle pitch/roll 55 N·m 135 rpm; shoulder pitch 91 N·m 88 rpm; shoulder roll 95 N·m 38 rpm; shoulder yaw / elbow pitch 35 N·m 50 rpm. Its MJCF tiangong2pro_torq.xml has frictionloss 0.1/0.5/1.0 and damping 0.5/1.0/2.0 by actuator size, no armature.",
+  "https://github.com/Open-X-Humanoid/TienKung_Docs lite/网站-lite天工sdk二次开发文档-0527.pdf (TienKung 1.0 Lite, older generation, 1630 mm / 43 kg): arm joints rated 78 rpm, max 93 rpm, rated 12 N·m, peak 36 N·m; hip yaw/pitch and knee 121/140 rpm, 50/150 N·m; hip roll 142/150 rpm, 30/94 N·m; ankle 78/85 rpm, 12/36 N·m. Matching lite_urdf_publish/urdf/humanoid_publish.urdf: mass 42.5 kg, effort 150/90/150/150/60/30, arms 36."
+ ],
+ "disagreements": [
+  "MJCF vs URDF: the MJCF carries no torque/speed limits at all; URDF gives them. Not a numeric conflict.",
+  "hip_roll and hip_yaw peak torque: URDF + TienKung-Lab 180 N·m vs UBTECH Walker Tienkung SDK doc 124 N·m (vs 235 N·m for 2.0 Pro). Chosen 180 (X-Humanoid's own files for this exact model).",
+  "hip_pitch and knee_pitch peak torque: 300 N·m in URDF, TienKung-Lab and the UBTECH doc (agree); 330 N·m for 2.0 Pro.",
+  "ankle: URDF + TienKung-Lab 60 N·m (pitch) / 30 N·m (roll) at 12.8 / 7.8 rad/s vs UBTECH doc 36 / 36 N·m at 128 rpm (13.40 rad/s). The UBTECH figures are probably per-motor values of the two ankle motors behind the linkage, not joint-space values (not stated by either source). Chosen URDF values.",
+  "arm peak torque: URDF + TienKung-Lab 52.5 N·m for all four arm joints vs UBTECH doc 91 (shoulder pitch) / 60 (shoulder roll) / 30 (shoulder yaw) / 30 (elbow) N·m. Chosen 52.5.",
+  "speed: URDF + TienKung-Lab 15.6 rad/s (149 rpm) for hip/knee vs UBTECH doc max speed 125 rpm (13.09 rad/s); arms 14.1 rad/s (134.6 rpm) vs UBTECH 88 / 120 / 73 / 73 rpm (9.22 / 12.57 / 7.64 / 7.64 rad/s). Chosen URDF values.",
+  "mass: MJCF/URDF 61.76 kg vs UBTECH user guide 64 kg (TK2101, 20 joints) vs UBTECH brochure ~61 kg (21-DOF variant). The 43 kg / 1.63 m figure in X-Humanoid's 'lite' manual is TienKung 1.0 Lite, not this model."
+ ],
+ "notes": "effort and speed = URDF <limit>, confirmed by the vendor's Isaac Lab config for the same model (two sources, same vendor, identical numbers). speed is a joint velocity limit; neither source says whether it is no-load or rated. armature is null for every joint: not present in the MJCF, the URDF, the TienKung-Lab config, or any vendor document found; no motor model names, gear ratios or rotor inertias are published. frictionloss 0 (none in MJCF; URDF friction 0). stall omitted (no torque-speed curve published). actuator null (motor model names not published). vendor_mass_kg / vendor_height_m are UBTECH's figures for Walker Tienkung TK2101; that this product is the same hardware as X-Humanoid 'TienKung 2.0 Lite' is inferred from the UBTECH training page and matching joint ranges, not stated outright; no X-Humanoid spec sheet for 2.0 Lite was found. The MJCF model name and URDF robot name are tienkung2_EVT_V4_urdf."
+}
