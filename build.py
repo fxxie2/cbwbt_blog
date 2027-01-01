@@ -107,9 +107,9 @@ def finished():
 
 
 def hard():
-    x, t, n_ = ours["x2"], ours["t2"], net; two = lambda q: f"{q['hard']['done']} instead of {q['sim']['done']} of {q['sim']['of']}"; assert not x["handstand"]["hard"]["done"] and not x["frontflip"]["hard"]["done"] and all(0 < int(pc(q["floor"]["sim"])) - int(pc(q["floor"]["hard"])) < 4 for q in (x, t))
-    return (f"Under these conditions, the program loses little on the floor. On everyday motions the X2 finishes {two(x['corpus'])} runs and the T2 {two(t['corpus'])}, on LAFAN1 the X2 {two(x['lafan'])} and the T2 {two(t['lafan'])}. The learned policy is less sensitive and finishes {two(n_['lafan'])} runs on LAFAN1. "
-            f"Of the acrobatic motions, the cartwheels hold up, with {x['cartwheel']['hard']['done']} of {x['cartwheel']['hard']['of']} runs on the X2 and {t['cartwheel']['hard']['done']} of {t['cartwheel']['hard']['of']} on the T2. The X2 still completes {x['backflip']['hard']['done']} of {x['backflip']['hard']['of']} back flips, but no front flip and no handstand.")
+    x, t, n_ = ours["x2"], ours["t2"], net; two = lambda q: f"{q['hard']['done']} instead of {q['sim']['done']} of {q['sim']['of']}"; assert 0 <= n_["lafan"]["hard"]["done"] - n_["lafan"]["sim"]["done"] < 3 and not x["handstand"]["hard"]["done"] and not x["frontflip"]["hard"]["done"] and all(0 < int(pc(q["floor"]["sim"])) - int(pc(q["floor"]["hard"])) < 4 for q in (x, t))
+    return (f"Under these conditions, the program loses little on the floor. On everyday motions the X2 finishes {two(x['corpus'])} runs and the T2 {two(t['corpus'])}, on LAFAN1 the X2 {two(x['lafan'])} and the T2 {two(t['lafan'])}. The learned policy is less sensitive: on LAFAN1 it finishes {n_['lafan']['hard']['done']} runs, about as many as without these conditions. "
+            f"Of the acrobatic motions, the cartwheels hold up, with {x['cartwheel']['hard']['done']} of {x['cartwheel']['hard']['of']} runs on the X2 and {t['cartwheel']['hard']['done']} of {t['cartwheel']['hard']['of']} on the T2. The X2 still completes {x['backflip']['hard']['done']} of {x['backflip']['hard']['of']} back flips, but no front flip and no handstand. The harder test of the T2 and of the flips was run before we corrected the leaning floor of the simulation, all others after it.")
 
 
 def open_cases():

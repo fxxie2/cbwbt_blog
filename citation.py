@@ -10,7 +10,7 @@ assert BIB in (H / "README.md").read_text(), "README.md does not hold the text o
 
 
 def tags():   # for search engines and reference managers
-    pairs = [("citation_title", TITLE)] + [("citation_author", f"{last}, {first}") for last, first in AUTHORS] + [("citation_publication_date", DATE.replace("-", "/")), ("citation_online_date", DATE.replace("-", "/")), ("citation_language", "en"), ("citation_public_url", URL), ("citation_fulltext_html_url", URL)]
+    pairs = [("citation_title", TITLE)] + [("citation_author", f"{last}, {first}") for last, first in AUTHORS] + [("citation_publication_date", DATE.replace("-", "/")), ("citation_online_date", DATE.replace("-", "/")), ("citation_language", "en"), ("citation_technical_report_institution", field("institution")), ("citation_pdf_url", URL)]
     return "\n  ".join(f'<meta name="{k}" content="{html.escape(v)}">' for k, v in pairs)
 
 
@@ -18,7 +18,7 @@ def section():
     names = [f"{first} {last}" for last, first in AUTHORS]
     return f'''<section id="citation">
       <h2>Citation</h2>
-      <div class="copy"><p>Both pages and the code are one work. Please cite it as {", ".join(names[:-1])} and {names[-1]}, “{html.escape(TITLE)}”, {field("year")}, <a href="{URL}">{re.sub("^https://|/$", "", URL)}</a>. In BibTeX:</p>
+      <div class="copy"><p>Both pages, the code and the technical report are one work. Please cite the report: {", ".join(names[:-1])} and {names[-1]}, “{html.escape(TITLE)}”, {field("year")}, <a href="{URL}">{re.sub("^https://|/$", "", URL)}</a>. In BibTeX:</p>
 <pre class="use"><code id="bibtex">{html.escape(BIB)}</code></pre>
       <p><button id="copy-bibtex">Copy BibTeX</button></p></div>
     </section>'''

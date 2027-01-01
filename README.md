@@ -21,9 +21,9 @@ Finished runs on motions that the agents never saw, six random draws each. The h
 
 | | X2: program | X2: harder test | X2: SuperMimic | X2: SuperMimic, harder test | T2: program | T2: harder test |
 |---|---|---|---|---|---|---|
-| LAFAN1 (walking, running, jumping, fighting) | 242 of 282 | 218 of 282 | 273 of 282 | 269 of 282 | 268 of 282 | 247 of 282 |
-| Everyday motions | 531 of 552 | 526 of 552 | 539 of 552 | 539 of 552 | 441 of 492 | 416 of 492 |
-| Crawling, rolling, getting up | 282 of 288 | 274 of 288 | 278 of 288 | 280 of 288 | 271 of 288 | 265 of 288 |
+| LAFAN1 (walking, running, jumping, fighting) | 242 of 282 | 222 of 282 | 273 of 282 | 274 of 282 | 268 of 282 | 247 of 282 |
+| Everyday motions | 531 of 552 | 529 of 552 | 539 of 552 | 539 of 552 | 441 of 492 | 416 of 492 |
+| Crawling, rolling, getting up | 282 of 288 | 279 of 288 | 278 of 288 | 282 of 288 | 271 of 288 | 265 of 288 |
 
 ## Cross-embodiment
 
@@ -92,13 +92,13 @@ The dance is code too: [`choreography.py`](code/demos/choreography.py) writes it
 The code and both pages are one work. Please cite it as
 
 ```bibtex
-@misc{xie2026heuristic,
-  title  = {Heuristic learning for humanoid whole-body tracking},
-  author = {Xie, Fengze and Wang, Yuyang and Yue, Yisong},
-  year   = {2026},
-  month  = dec,
-  url    = {https://fxxie2.github.io/cbwbt_blog/},
-  note   = {Project page with code}
+@techreport{xie2027foresight,
+  title       = {Foresight and Heuristics: What Model-Based Whole-Body Humanoid Tracking Was Missing},
+  author      = {Xie, Fengze and Wang, Yuyang and Yue, Yisong},
+  institution = {California Institute of Technology},
+  year        = {2027},
+  month       = jan,
+  url         = {https://fxxie2.github.io/cbwbt_blog/report.pdf}
 }
 ```
 
