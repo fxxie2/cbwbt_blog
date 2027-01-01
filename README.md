@@ -1,6 +1,6 @@
 # Heuristic learning for humanoid whole-body tracking
 
-Fengze Xie, Yuyang Wang, Yisong Yue
+Fengze Xie, Yuyang Wang, Lizhi Yang, Yisong Yue
 
 **No neural network. No sampling. No GPU.** Rules and a physics model.
 
@@ -94,7 +94,7 @@ The code and both pages are one work. Please cite it as
 ```bibtex
 @techreport{xie2027foresight,
   title       = {Foresight and Heuristics: What Model-Based Whole-Body Humanoid Tracking Was Missing},
-  author      = {Xie, Fengze and Wang, Yuyang and Yue, Yisong},
+  author      = {Xie, Fengze and Wang, Yuyang and Yang, Lizhi and Yue, Yisong},
   institution = {California Institute of Technology},
   year        = {2027},
   month       = jan,
